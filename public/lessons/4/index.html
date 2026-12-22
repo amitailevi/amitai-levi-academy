@@ -3,55 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>שיעור 4: בונים אתר וכלי | ללמוד וללמד</title>
+<title>מערך שיעור 4: בונים אתר וכלי | ללמוד וללמד</title>
 <meta name="description" content="בונים דף נחיתה לעסק ומעלים אותו לאינטרנט באותו שיעור. בסוף יש לכם קישור שאפשר לשלוח.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css">
+<link rel="stylesheet" href="/lessons/lesson.css?v=2">
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
-  <a class="btn btn-s sm" href="/#syllabus">לכל השיעורים</a>
+  <a class="btn btn-s sm" href="/#lesson-4">חזרה לסילבוס</a>
 </div></header>
 <main class="wrap">
-  <section class="top">
+  <section>
     <span class="tag">חודש 1 · שולטים בכלים</span>
-    <h1><small>שיעור 4 מתוך 12</small>בונים אתר וכלי</h1>
+    <h1><small>מערך שיעור 4 מתוך 12</small>בונים אתר וכלי</h1>
     <p class="lead">בונים דף נחיתה לעסק ומעלים אותו לאינטרנט באותו שיעור. בסוף יש לכם קישור שאפשר לשלוח.</p>
-    <div class="out"><b>יוצאים עם:</b> דף נחיתה חי</div>
+    <dl class="facts"><div><dt>תחום</dt><dd>בנייה דיגיטלית</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>דף נחיתה חי</dd></div></dl>
+    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מה לומדים</h2><ul><li>לתאר דף במילים כך ש־AI יבנה אותו נכון</li><li>לתקן עיצוב וטקסט בלי לכתוב קוד</li><li>להעלות לאוויר ולבדוק בטלפון</li></ul></section>
-  <details id="plan">
-    <summary><span class="show">לראות את מערך השיעור המלא</span><span class="hide">לסגור את מערך השיעור</span></summary>
-    <div class="plan">
-      <section><h2>מהלך השיעור <small>90 דקות</small></h2><ol class="flow"><li><span class="min"><b>10</b> דק׳</span><div><b>פתיחה</b><p>מה הדבר האחד שמבקר בדף צריך לעשות?</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>הדגמה</b><p>בונים דף מאפס מול הכיתה, מהבקשה ועד המסך.</p></div></li><li><span class="min"><b>30</b> דק׳</span><div><b>תרגול</b><p>כל אחד בונה: כותרת, 3 יתרונות, הוכחה וכפתור אחד.</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>העלאה לאוויר</b><p>מעלים לאירוח חינמי ומקבלים קישור.</p></div></li><li><span class="min"><b>10</b> דק׳</span><div><b>בדיקה בטלפון</b><p>סורקים, לוחצים על הכפתור, מתקנים מה שלא נוח.</p></div></li><li><span class="min"><b>10</b> דק׳</span><div><b>סיכום</b><p>מחליפים קישורים בין התלמידים ונותנים הערה אחת.</p></div></li></ol></section>
-      <section><h2>מה מביאים</h2><ul><li>מחשב נייד עם Claude Code או Cursor מותקנים (נשלח הסבר מראש)</li><li>לוגו, 2–3 תמונות שלכם וטקסט קצר על העסק</li></ul></section>
-      <section><h2>בקשה לתרגול</h2><blockquote id="prompt">בנה דף נחיתה בעברית, מימין לשמאל, לעסק: [תיאור]. המטרה: שהמבקר ישלח הודעה בוואטסאפ. מבנה: כותרת, 3 יתרונות, המלצה, כפתור. עיצוב נקי, צבע ראשי [צבע], מותאם לטלפון. אל תמציא נתונים או המלצות. השאר מקום ריק וסמן אותו.</blockquote>
-        <button class="btn btn-s sm" id="copy" type="button">להעתיק את הבקשה</button></section>
-      <div class="three">
-        <section><h3>טעות נפוצה</h3><p>לשים בקוד סיסמה או מפתח סודי. כל מה שבדף גלוי לכולם.</p></section>
-        <section><h3>משימה לבית</h3><p>לשלוח את הקישור לשלושה אנשים ולתקן לפי מה שלא הבינו.</p></section>
-        <section><h3>איך יודעים שהצלחנו</h3><p>הקישור נפתח בטלפון של מישהו אחר, והכפתור עובד.</p></section>
-      </div>
-      <section><h2>התאמה לסוג הכיתה</h2><ul>
-        <li><b>כיתה גדולה (10):</b> תרגול בזוגות, ומציגים חלק מהתוצרים.</li>
-        <li><b>כיתה קטנה (3–5):</b> כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li>
-        <li><b>אחד על אחד:</b> מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-    </div>
-  </details>
+  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>לתאר דף במילים כך ש־AI יבנה אותו נכון</li><li>לתקן עיצוב וטקסט בלי לכתוב קוד</li><li>להעלות לאוויר ולבדוק בטלפון</li></ul></section>
+  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>דף נחיתה</dt><dd>דף אחד עם מטרה אחת.</dd></div><div><dt>קריאה לפעולה</dt><dd>הכפתור שאומר למבקר מה לעשות עכשיו.</dd></div><div><dt>אירוח</dt><dd>המקום באינטרנט שבו הדף יושב.</dd></div></dl></section>
+  <section class="three">
+    <div><h3>ציוד ומה מביאים</h3><ul><li>מחשב נייד עם Claude Code או Cursor מותקנים (נשלח הסבר מראש)</li><li>לוגו, 2–3 תמונות שלכם וטקסט קצר על העסק</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>שלד טקסט לדף נחיתה, מודפס</li><li>דף עבודה 4: הדף שלי</li><li>חשבון אירוח חינמי שנפתח מראש</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>למידה תוך עשייה</li><li>הדגמה צעד אחרי צעד</li><li>סיור גלריה בין התוצרים</li></ul></div>
+  </section>
+  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״נכנסתם לחנות והמוכר מדבר עשר דקות ולא אומר מה הוא מוכר. מה תעשו?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> נצא. כך מבקר מתנהג באתר. מה הוא חייב להבין מיד? מה זה, למי זה, ומה עושים עכשיו.</p><p><b>ממשיכים:</b> מה הדבר האחד שמבקר בדף צריך לעשות?</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>בונים דף מאפס מול הכיתה, מהבקשה ועד המסך.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>כותבים את הטקסט לפני העיצוב.</li><li>סדר הדף: כותרת, 3 יתרונות, הוכחה, כפתור.</li><li>מתארים ל־AI מטרה, קהל, מבנה וסגנון, ומבקשים גרסה ראשונה.</li><li>מתקנים דבר אחד בכל פעם ובודקים.</li><li>מה שבדף גלוי לכולם. לא שמים בו סיסמאות ומפתחות.</li></ul></div></li><li><div class="stage"><span class="min"><b>30</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול</h3></div><p>כל אחד בונה: כותרת, 3 יתרונות, הוכחה וכפתור אחד.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>העלאה לאוויר</h3></div><p>מעלים לאירוח חינמי ומקבלים קישור.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>בדיקה בטלפון</h3></div><p>סורקים, לוחצים על הכפתור, מתקנים מה שלא נוח.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>מחליפים קישורים בין התלמידים ונותנים הערה אחת.</p><div class="box game"><b>פעילות: סיור גלריה</b><p>הדפים פתוחים על המסכים. עוברים ביניהם, וכל אחד משאיר פתק: מה הבנתי תוך 5 שניות.</p></div><p><b>סוגרים את השיעור:</b> פותחים את כל הקישורים על המסך הגדול. כל אחד מציג במשפט אחד.</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מה הדבר האחד שהמבקר צריך לעשות?</b><span>כיוון: תשובה אחת בלבד.</span></li><li><b>למה שיאמין לכם?</b><span>כיוון: הוכחה אמיתית: תמונה, המלצה, ניסיון.</span></li><li><b>איך זה נראה בטלפון?</b><span>כיוון: בודקים על מכשיר אמיתי.</span></li><li><b>מה אפשר למחוק?</b><span>כיוון: כל מה שלא עוזר למטרה.</span></li></ul></section>
+  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">בנה דף נחיתה בעברית, מימין לשמאל, לעסק: [תיאור]. המטרה: שהמבקר ישלח הודעה בוואטסאפ. מבנה: כותרת, 3 יתרונות, המלצה, כפתור. עיצוב נקי, צבע ראשי [צבע], מותאם לטלפון. אל תמציא נתונים או המלצות. השאר מקום ריק וסמן אותו.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>נתקעים בצבעים</b><span>קובעים: קודם תוכן, עיצוב רק בעשר הדקות האחרונות.</span></li><li><b>הודעת שגיאה מפחידה</b><span>מעתיקים אותה ל־AI ומבקשים הסבר פשוט ותיקון.</span></li><li><b>טעות נפוצה</b><span>לשים בקוד סיסמה או מפתח סודי. כל מה שבדף גלוי לכולם.</span></li></ul></section>
+  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
+  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>הקישור נפתח בטלפון של מישהו אחר, והכפתור עובד.</p></div><div><h3>משימה לבית</h3><p>לשלוח את הקישור לשלושה אנשים ולתקן לפי מה שלא הבינו.</p></div></section>
+  <section class="sheet"><h2>דף עבודה 4 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>למי הדף מיועד</b><i></i></div><div class="ln"><b>הפעולה האחת</b><i></i></div><div class="ln"><b>הכותרת</b><i></i></div><div class="ln"><b>שלושה יתרונות</b><i></i></div><div class="ln"><b>ההוכחה שלי</b><i></i></div><div class="ln"><b>מה כתבו לי בסיור</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 4: בונים אתר וכלי.
+היום יצאנו עם: דף נחיתה חי.
+המשימה לבית: לשלוח את הקישור לשלושה אנשים ולתקן לפי מה שלא הבינו.
+במפגש הבא: יסודות האוטומציה. להביא: חשבון Google; חשבון בכלי אוטומציה (נשלח קישור מראש); תהליך אחד אצלכם שמתחיל בפנייה של לקוח.
+נתקעתם? כתבו לי.
+אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
   <div class="end"><a class="btn btn-s" href="/lessons/3/">→ שיעור 3</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/5/">שיעור 5 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-const plan=document.getElementById('plan'), openPlan=()=>{if(location.hash==='#plan')plan.open=true};
-openPlan();addEventListener('hashchange',openPlan);addEventListener('beforeprint',()=>plan.open=true);
-document.getElementById('copy').addEventListener('click',async e=>{
-  try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='הועתק ✓'}
-  catch{getSelection().selectAllChildren(document.getElementById('prompt'));e.target.textContent='הטקסט מסומן, אפשר להעתיק'}
-});
+document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
+  try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>
 </body>
 </html>

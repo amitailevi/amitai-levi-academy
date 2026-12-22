@@ -3,55 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>שיעור 3: נתונים ודשבורדים | ללמוד וללמד</title>
+<title>מערך שיעור 3: נתונים ודשבורדים | ללמוד וללמד</title>
 <meta name="description" content="לוקחים טבלה מהעסק ומוציאים ממנה תמונה אחת שרואים בה מה קורה. בלי לכתוב נוסחאות.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css">
+<link rel="stylesheet" href="/lessons/lesson.css?v=2">
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
-  <a class="btn btn-s sm" href="/#syllabus">לכל השיעורים</a>
+  <a class="btn btn-s sm" href="/#lesson-3">חזרה לסילבוס</a>
 </div></header>
 <main class="wrap">
-  <section class="top">
+  <section>
     <span class="tag">חודש 1 · שולטים בכלים</span>
-    <h1><small>שיעור 3 מתוך 12</small>נתונים ודשבורדים</h1>
+    <h1><small>מערך שיעור 3 מתוך 12</small>נתונים ודשבורדים</h1>
     <p class="lead">לוקחים טבלה מהעסק ומוציאים ממנה תמונה אחת שרואים בה מה קורה. בלי לכתוב נוסחאות.</p>
-    <div class="out"><b>יוצאים עם:</b> דשבורד מנתוני אמת</div>
+    <dl class="facts"><div><dt>תחום</dt><dd>נתונים · קבלת החלטות</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>דשבורד מנתוני אמת</dd></div></dl>
+    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מה לומדים</h2><ul><li>לנקות טבלה מבולגנת</li><li>לשאול את הנתונים שאלה עסקית</li><li>לבחור גרף שמתאים לשאלה</li></ul></section>
-  <details id="plan">
-    <summary><span class="show">לראות את מערך השיעור המלא</span><span class="hide">לסגור את מערך השיעור</span></summary>
-    <div class="plan">
-      <section><h2>מהלך השיעור <small>90 דקות</small></h2><ol class="flow"><li><span class="min"><b>10</b> דק׳</span><div><b>פתיחה</b><p>איזה מספר אתם בודקים כל בוקר? ואיזה הייתם צריכים לבדוק?</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>הדגמה</b><p>מעלים טבלה, מנקים כפילויות ותאריכים, ומוצאים חריגה אחת.</p></div></li><li><span class="min"><b>20</b> דק׳</span><div><b>תרגול ראשון</b><p>מנקים את הטבלה שלכם ובודקים שהסכום לא השתנה.</p></div></li><li><span class="min"><b>25</b> דק׳</span><div><b>תרגול שני</b><p>בונים דשבורד: 3 מספרים גדולים וגרף אחד או שניים.</p></div></li><li><span class="min"><b>10</b> דק׳</span><div><b>בדיקה</b><p>בוחרים מספר אחד ומחשבים אותו ידנית.</p></div></li><li><span class="min"><b>10</b> דק׳</span><div><b>סיכום</b><p>כל אחד אומר איזו החלטה הוא יקבל לפי הדשבורד.</p></div></li></ol></section>
-      <section><h2>מה מביאים</h2><ul><li>טבלת מכירות, לידים או הוצאות, בלי שמות וטלפונים</li><li>שאלה אחת שאתם רוצים שהטבלה תענה עליה</li></ul></section>
-      <section><h2>בקשה לתרגול</h2><blockquote id="prompt">צירפתי טבלה של [מה יש בה]. קודם תאר לי את העמודות ומה נראה לא תקין. אל תתקן כלום לפני שאאשר. אחרי זה ענה: [השאלה העסקית], והראה איך חישבת.</blockquote>
-        <button class="btn btn-s sm" id="copy" type="button">להעתיק את הבקשה</button></section>
-      <div class="three">
-        <section><h3>טעות נפוצה</h3><p>דשבורד עם 15 גרפים. אם אי אפשר להבין אותו ב־10 שניות, יש בו יותר מדי.</p></section>
-        <section><h3>משימה לבית</h3><p>לעדכן את הדשבורד בנתונים של השבוע ולהראות אותו לשותף או לעובד.</p></section>
-        <section><h3>איך יודעים שהצלחנו</h3><p>מספר אחד לפחות נבדק ידנית ויצא זהה.</p></section>
-      </div>
-      <section><h2>התאמה לסוג הכיתה</h2><ul>
-        <li><b>כיתה גדולה (10):</b> תרגול בזוגות, ומציגים חלק מהתוצרים.</li>
-        <li><b>כיתה קטנה (3–5):</b> כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li>
-        <li><b>אחד על אחד:</b> מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-    </div>
-  </details>
+  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>לנקות טבלה מבולגנת</li><li>לשאול את הנתונים שאלה עסקית</li><li>לבחור גרף שמתאים לשאלה</li></ul></section>
+  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>נתון חריג</dt><dd>מספר שלא מתאים לשאר: טעות, או סיפור חשוב.</dd></div><div><dt>מדד</dt><dd>מספר אחד שעוקבים אחריו לאורך זמן.</dd></div><div><dt>דשבורד</dt><dd>מסך אחד שמראה את המצב במבט.</dd></div></dl></section>
+  <section class="three">
+    <div><h3>ציוד ומה מביאים</h3><ul><li>טבלת מכירות, לידים או הוצאות, בלי שמות וטלפונים</li><li>שאלה אחת שאתם רוצים שהטבלה תענה עליה</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>טבלת תרגול מבולגנת, למי שלא הביא נתונים</li><li>דף עבודה 3: מהשאלה לגרף</li><li>כרטיסיות של סוגי גרפים</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>למידה מבעיה אמיתית</li><li>חשיבה בקול של המורה</li><li>מבחן 10 השניות</li></ul></div>
+  </section>
+  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״בעל חנות אומר לי: החודש היה מצוין. איך אבדוק אם הוא צודק?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> מכירות, רווח, השוואה לחודש קודם. מחדדים: ״מצוין״ זו הרגשה, צריך מספר ונקודת השוואה.</p><p><b>ממשיכים:</b> איזה מספר אתם בודקים כל בוקר? ואיזה הייתם צריכים לבדוק?</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>מעלים טבלה, מנקים כפילויות ותאריכים, ומוצאים חריגה אחת.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>קודם שאלה, אחר כך גרף.</li><li>מנקים: כפילויות, תאריכים בצורות שונות, תאים ריקים.</li><li>אחרי ניקוי בודקים שהסכום הכולל עדיין הגיוני.</li><li>איזה גרף מתי: קו לשינוי בזמן, עמודות להשוואה, מספר גדול למצב נוכחי.</li><li>מוחקים שמות וטלפונים לפני שמעלים קובץ.</li></ul></div></li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול ראשון</h3></div><p>מנקים את הטבלה שלכם ובודקים שהסכום לא השתנה.</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול שני</h3></div><p>בונים דשבורד: 3 מספרים גדולים וגרף אחד או שניים.</p><div class="box game"><b>פעילות: מבחן 10 השניות</b><p>מקרינים דשבורד ל־10 שניות ומכבים. הכיתה אומרת מה הבינה. אם לא הבינו, היוצר מוריד משהו ומנסים שוב.</p></div></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>בדיקה</h3></div><p>בוחרים מספר אחד ומחשבים אותו ידנית.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>כל אחד אומר איזו החלטה הוא יקבל לפי הדשבורד.</p><p><b>סוגרים את השיעור:</b> כל תלמיד אומר: ״לפי הנתונים שלי, השבוע אני…״</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>איזו החלטה המספר הזה משרת?</b><span>כיוון: אם אין החלטה, המספר מיותר.</span></li><li><b>למה דווקא בשבוע הזה יש קפיצה?</b><span>כיוון: מחפשים אירוע, ולא רק טעות.</span></li><li><b>למה משווים?</b><span>כיוון: לחודש קודם, ליעד או לשנה שעברה.</span></li><li><b>איך בדקתם שהחישוב נכון?</b><span>כיוון: חישוב ידני של מספר אחד.</span></li></ul></section>
+  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">צירפתי טבלה של [מה יש בה]. קודם תאר לי את העמודות ומה נראה לא תקין. אל תתקן כלום לפני שאאשר. אחרי זה ענה: [השאלה העסקית], והראה איך חישבת.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>פחד ממספרים</b><span>עובדים עם מספר אחד מוכר מהעסק.</span></li><li><b>רצון להראות הכול</b><span>מרשים שלושה מספרים בלבד.</span></li><li><b>טעות נפוצה</b><span>דשבורד עם 15 גרפים. אם אי אפשר להבין אותו ב־10 שניות, יש בו יותר מדי.</span></li></ul></section>
+  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
+  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>מספר אחד לפחות נבדק ידנית ויצא זהה.</p></div><div><h3>משימה לבית</h3><p>לעדכן את הדשבורד בנתונים של השבוע ולהראות אותו לשותף או לעובד.</p></div></section>
+  <section class="sheet"><h2>דף עבודה 3 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>השאלה העסקית שלי</b><i></i></div><div class="ln"><b>העמודות שצריך</b><i></i></div><div class="ln"><b>מה ניקיתי</b><i></i></div><div class="ln"><b>שלושת המספרים הגדולים</b><i></i></div><div class="ln"><b>סוג הגרף ולמה</b><i></i></div><div class="ln"><b>ההחלטה שאקבל</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 3: נתונים ודשבורדים.
+היום יצאנו עם: דשבורד מנתוני אמת.
+המשימה לבית: לעדכן את הדשבורד בנתונים של השבוע ולהראות אותו לשותף או לעובד.
+במפגש הבא: בונים אתר וכלי. להביא: מחשב נייד עם Claude Code או Cursor מותקנים (נשלח הסבר מראש); לוגו, 2–3 תמונות שלכם וטקסט קצר על העסק.
+נתקעתם? כתבו לי.
+אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
   <div class="end"><a class="btn btn-s" href="/lessons/2/">→ שיעור 2</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/4/">שיעור 4 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-const plan=document.getElementById('plan'), openPlan=()=>{if(location.hash==='#plan')plan.open=true};
-openPlan();addEventListener('hashchange',openPlan);addEventListener('beforeprint',()=>plan.open=true);
-document.getElementById('copy').addEventListener('click',async e=>{
-  try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='הועתק ✓'}
-  catch{getSelection().selectAllChildren(document.getElementById('prompt'));e.target.textContent='הטקסט מסומן, אפשר להעתיק'}
-});
+document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
+  try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>
 </body>
 </html>

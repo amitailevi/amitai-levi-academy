@@ -3,55 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>שיעור 6: סוכני AI | ללמוד וללמד</title>
+<title>מערך שיעור 6: סוכני AI | ללמוד וללמד</title>
 <meta name="description" content="סוכן הוא עוזר שמקבל משימה, מבצע כמה צעדים ומחזיר תוצאה. בונים אחד למשימה שאתם עושים שוב ושוב.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css">
+<link rel="stylesheet" href="/lessons/lesson.css?v=2">
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
-  <a class="btn btn-s sm" href="/#syllabus">לכל השיעורים</a>
+  <a class="btn btn-s sm" href="/#lesson-6">חזרה לסילבוס</a>
 </div></header>
 <main class="wrap">
-  <section class="top">
+  <section>
     <span class="tag">חודש 2 · אוטומציה ותוכן</span>
-    <h1><small>שיעור 6 מתוך 12</small>סוכני AI</h1>
+    <h1><small>מערך שיעור 6 מתוך 12</small>סוכני AI</h1>
     <p class="lead">סוכן הוא עוזר שמקבל משימה, מבצע כמה צעדים ומחזיר תוצאה. בונים אחד למשימה שאתם עושים שוב ושוב.</p>
-    <div class="out"><b>יוצאים עם:</b> סוכן לתהליך חוזר</div>
+    <dl class="facts"><div><dt>תחום</dt><dd>סוכני AI · ניהול עבודה</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>סוכן לתהליך חוזר</dd></div></dl>
+    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מה לומדים</h2><ul><li>לפרק משימה לצעדים ברורים</li><li>לכתוב לסוכן הוראות וגבולות</li><li>לבדוק את העבודה שלו כמו שבודקים עובד חדש</li></ul></section>
-  <details id="plan">
-    <summary><span class="show">לראות את מערך השיעור המלא</span><span class="hide">לסגור את מערך השיעור</span></summary>
-    <div class="plan">
-      <section><h2>מהלך השיעור <small>90 דקות</small></h2><ol class="flow"><li><span class="min"><b>10</b> דק׳</span><div><b>פתיחה</b><p>מה הייתם נותנים לעובד חדש ביום הראשון?</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>הדגמה</b><p>סוכן שמכין סיכום פגישה ורשימת משימות.</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>תכנון</b><p>כותבים כרטיס סוכן: מטרה, צעדים, מה אסור, מתי לעצור ולשאול.</p></div></li><li><span class="min"><b>25</b> דק׳</span><div><b>תרגול</b><p>בונים את הסוכן ומריצים אותו על דוגמה ראשונה.</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>בקרת איכות</b><p>מריצים על עוד 2 דוגמאות, נותנים ציון ומתקנים את ההוראות.</p></div></li><li><span class="min"><b>10</b> דק׳</span><div><b>סיכום</b><p>איזו החלטה תמיד נשארת אצלכם?</p></div></li></ol></section>
-      <section><h2>מה מביאים</h2><ul><li>משימה שחוזרת לפחות פעם בשבוע</li><li>3 דוגמאות לתוצאה טובה של המשימה</li></ul></section>
-      <section><h2>בקשה לתרגול</h2><blockquote id="prompt">אתה הסוכן שלי למשימה: [שם המשימה]. הצעדים: 1… 2… 3… כך נראית תוצאה טובה: [דוגמה]. אסור לך: לשלוח הודעות, למחוק או להמציא נתונים. אם משהו לא ברור, עצור ושאל. בסוף, בדוק את עצמך מול הדוגמה.</blockquote>
-        <button class="btn btn-s sm" id="copy" type="button">להעתיק את הבקשה</button></section>
-      <div class="three">
-        <section><h3>טעות נפוצה</h3><p>לתת לסוכן הרשאה לשלוח או למחוק כבר ביום הראשון.</p></section>
-        <section><h3>משימה לבית</h3><p>להפעיל את הסוכן שבוע שלם ולרשום כל תיקון שעשיתם.</p></section>
-        <section><h3>איך יודעים שהצלחנו</h3><p>3 הרצות ברצף נתנו תוצאה שהייתם שולחים.</p></section>
-      </div>
-      <section><h2>התאמה לסוג הכיתה</h2><ul>
-        <li><b>כיתה גדולה (10):</b> תרגול בזוגות, ומציגים חלק מהתוצרים.</li>
-        <li><b>כיתה קטנה (3–5):</b> כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li>
-        <li><b>אחד על אחד:</b> מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-    </div>
-  </details>
+  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>לפרק משימה לצעדים ברורים</li><li>לכתוב לסוכן הוראות וגבולות</li><li>לבדוק את העבודה שלו כמו שבודקים עובד חדש</li></ul></section>
+  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>סוכן</dt><dd>AI שמבצע משימה בכמה צעדים לפי הוראות.</dd></div><div><dt>הרשאה</dt><dd>מה הסוכן יכול לראות ולעשות.</dd></div><div><dt>בקרת איכות</dt><dd>בדיקת התוצאה מול דוגמה טובה.</dd></div></dl></section>
+  <section class="three">
+    <div><h3>ציוד ומה מביאים</h3><ul><li>משימה שחוזרת לפחות פעם בשבוע</li><li>3 דוגמאות לתוצאה טובה של המשימה</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>כרטיס סוכן, מודפס</li><li>דף עבודה 6: מחוון ציון</li><li>שלוש דוגמאות של סיכום פגישה</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>אנלוגיה מעולם הניהול</li><li>משוב לפי מחוון</li><li>הדרגתיות: עוזר, מציע, מבצע</li></ul></div>
+  </section>
+  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״מחר מגיע עובד חדש. הוא חרוץ, מהיר, ולא מכיר אתכם בכלל. מה תכתבו לו?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> מה לעשות, איך נראית עבודה טובה, מה אסור ואת מי שואלים. זה בדיוק כרטיס סוכן.</p><p><b>ממשיכים:</b> מה הייתם נותנים לעובד חדש ביום הראשון?</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>סוכן שמכין סיכום פגישה ורשימת משימות.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>צ׳אט עונה. סוכן עובד לפי צעדים.</li><li>כרטיס סוכן: מטרה, צעדים, דוגמה טובה, איסורים, מתי לעצור.</li><li>מתחילים בהרשאה הקטנה ביותר: לקרוא ולהציע.</li><li>בודקים שלוש הרצות לפני שסומכים.</li><li>האחריות נשארת אצל האדם.</li></ul></div></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תכנון</h3></div><p>כותבים כרטיס סוכן: מטרה, צעדים, מה אסור, מתי לעצור ולשאול.</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול</h3></div><p>בונים את הסוכן ומריצים אותו על דוגמה ראשונה.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>בקרת איכות</h3></div><p>מריצים על עוד 2 דוגמאות, נותנים ציון ומתקנים את ההוראות.</p><div class="box game"><b>פעילות: ועדת קבלה</b><p>הכיתה היא ועדת קבלה לסוכן. כל תוצר מקבל ציון 1–5 בדיוק, בשלמות ובטון, ומחליטים: מתקבל, ניסיון או לא.</p></div></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>איזו החלטה תמיד נשארת אצלכם?</p><p><b>סוגרים את השיעור:</b> סבב: את איזו משימה הסוכן לוקח ממני, ומה אעשה בזמן שהתפנה?</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מה הסוכן לא יודע?</b><span>כיוון: ידע שנמצא רק בראש שלכם.</span></li><li><b>מה הנזק הכי גדול שהוא יכול לעשות?</b><span>כיוון: לפי זה קובעים הרשאות.</span></li><li><b>איך נראית תוצאה טובה?</b><span>כיוון: מראים דוגמה, לא מתארים.</span></li><li><b>איזו החלטה לא תתנו לו?</b><span>כיוון: אין תשובה אחת. דורשים נימוק.</span></li></ul></section>
+  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">אתה הסוכן שלי למשימה: [שם המשימה]. הצעדים: 1… 2… 3… כך נראית תוצאה טובה: [דוגמה]. אסור לך: לשלוח הודעות, למחוק או להמציא נתונים. אם משהו לא ברור, עצור ושאל. בסוף, בדוק את עצמך מול הדוגמה.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>הוראות כלליות מדי</b><span>מבקשים מתלמיד אחר לבצע לפיהן, ורואים איפה נתקע.</span></li><li><b>אמון מהיר מדי</b><span>דורשים שלוש הרצות עם ציון.</span></li><li><b>טעות נפוצה</b><span>לתת לסוכן הרשאה לשלוח או למחוק כבר ביום הראשון.</span></li></ul></section>
+  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
+  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>3 הרצות ברצף נתנו תוצאה שהייתם שולחים.</p></div><div><h3>משימה לבית</h3><p>להפעיל את הסוכן שבוע שלם ולרשום כל תיקון שעשיתם.</p></div></section>
+  <section class="sheet"><h2>דף עבודה 6 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>שם הסוכן והמטרה</b><i></i></div><div class="ln"><b>הצעדים</b><i></i></div><div class="ln"><b>דוגמה לתוצאה טובה</b><i></i></div><div class="ln"><b>אסור לו</b><i></i></div><div class="ln"><b>מתי הוא עוצר ושואל</b><i></i></div><div class="ln"><b>ציון בשלוש הרצות</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 6: סוכני AI.
+היום יצאנו עם: סוכן לתהליך חוזר.
+המשימה לבית: להפעיל את הסוכן שבוע שלם ולרשום כל תיקון שעשיתם.
+במפגש הבא: וואטסאפ עסקי. להביא: 20 פניות אחרונות מלקוחות, בלי שמות וטלפונים; WhatsApp Business בטלפון, אם יש.
+נתקעתם? כתבו לי.
+אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
   <div class="end"><a class="btn btn-s" href="/lessons/5/">→ שיעור 5</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/7/">שיעור 7 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-const plan=document.getElementById('plan'), openPlan=()=>{if(location.hash==='#plan')plan.open=true};
-openPlan();addEventListener('hashchange',openPlan);addEventListener('beforeprint',()=>plan.open=true);
-document.getElementById('copy').addEventListener('click',async e=>{
-  try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='הועתק ✓'}
-  catch{getSelection().selectAllChildren(document.getElementById('prompt'));e.target.textContent='הטקסט מסומן, אפשר להעתיק'}
-});
+document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
+  try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>
 </body>
 </html>

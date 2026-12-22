@@ -3,55 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>שיעור 1: לדבר עם AI נכון | ללמוד וללמד</title>
+<title>מערך שיעור 1: לדבר עם AI נכון | ללמוד וללמד</title>
 <meta name="description" content="לומדים איך לבקש מ־AI משהו ולקבל תשובה שאפשר להשתמש בה. משווים בין שלושה כלים על אותה משימה, ובונים מאגר בקשות לעבודה שלכם.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css">
+<link rel="stylesheet" href="/lessons/lesson.css?v=2">
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
-  <a class="btn btn-s sm" href="/#syllabus">לכל השיעורים</a>
+  <a class="btn btn-s sm" href="/#lesson-1">חזרה לסילבוס</a>
 </div></header>
 <main class="wrap">
-  <section class="top">
+  <section>
     <span class="tag">חודש 1 · שולטים בכלים</span>
-    <h1><small>שיעור 1 מתוך 12</small>לדבר עם AI נכון</h1>
+    <h1><small>מערך שיעור 1 מתוך 12</small>לדבר עם AI נכון</h1>
     <p class="lead">לומדים איך לבקש מ־AI משהו ולקבל תשובה שאפשר להשתמש בה. משווים בין שלושה כלים על אותה משימה, ובונים מאגר בקשות לעבודה שלכם.</p>
-    <div class="out"><b>יוצאים עם:</b> מאגר פרומפטים אישי</div>
+    <dl class="facts"><div><dt>תחום</dt><dd>יסודות AI · כתיבת בקשות</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>מאגר פרומפטים אישי</dd></div></dl>
+    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מה לומדים</h2><ul><li>לכתוב בקשה עם ארבעה חלקים: תפקיד, רקע, משימה, צורת התשובה</li><li>לתקן תשובה חלשה במקום להתחיל מהתחלה</li><li>לדעת מה לא מעלים לכלי AI: סיסמאות, פרטי לקוחות ומידע רפואי</li></ul></section>
-  <details id="plan">
-    <summary><span class="show">לראות את מערך השיעור המלא</span><span class="hide">לסגור את מערך השיעור</span></summary>
-    <div class="plan">
-      <section><h2>מהלך השיעור <small>90 דקות</small></h2><ol class="flow"><li><span class="min"><b>10</b> דק׳</span><div><b>פתיחה</b><p>כל אחד מספר על משימה אחת שגוזלת לו זמן. רושמים על הלוח.</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>הדגמה</b><p>אותה בקשה, פעם במשפט אחד ופעם עם ארבעת החלקים. משווים.</p></div></li><li><span class="min"><b>20</b> דק׳</span><div><b>תרגול ראשון</b><p>כותבים בקשה למשימה אמיתית ומריצים אותה בשלושת הכלים.</p></div></li><li><span class="min"><b>20</b> דק׳</span><div><b>תרגול שני</b><p>משפרים את התשובה בשלוש הודעות המשך: לקצר, לתת דוגמה, לשנות טון.</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>המאגר</b><p>שומרים 5 בקשות במסמך אחד עם שם ברור לכל אחת.</p></div></li><li><span class="min"><b>10</b> דק׳</span><div><b>סיכום</b><p>כל אחד מראה בקשה אחת שעבדה.</p></div></li></ol></section>
-      <section><h2>מה מביאים</h2><ul><li>מחשב נייד לכל תלמיד</li><li>חשבון חינמי ב־ChatGPT, ב־Claude וב־Gemini</li><li>3 משימות שחוזרות אצלכם כל שבוע</li></ul></section>
-      <section><h2>בקשה לתרגול</h2><blockquote id="prompt">אתה מנהל שירות לקוחות מנוסה. יש לי [סוג העסק]. לקוח כתב לי: [ההודעה]. כתוב תשובה אדיבה וקצרה, עד 4 שורות, שמסתיימת בצעד הבא. אם חסר לך מידע, שאל אותי לפני שאתה כותב.</blockquote>
-        <button class="btn btn-s sm" id="copy" type="button">להעתיק את הבקשה</button></section>
-      <div class="three">
-        <section><h3>טעות נפוצה</h3><p>לוותר אחרי תשובה אחת. התשובה הטובה מגיעה בדרך כלל בהודעה השנייה או השלישית.</p></section>
-        <section><h3>משימה לבית</h3><p>להשתמש בשלוש בקשות מהמאגר בעבודה, ולרשום מה עבד ומה לא.</p></section>
-        <section><h3>איך יודעים שהצלחנו</h3><p>יש מסמך עם 5 בקשות, וכל אחת נוסתה לפחות פעם אחת.</p></section>
-      </div>
-      <section><h2>התאמה לסוג הכיתה</h2><ul>
-        <li><b>כיתה גדולה (10):</b> תרגול בזוגות, ומציגים חלק מהתוצרים.</li>
-        <li><b>כיתה קטנה (3–5):</b> כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li>
-        <li><b>אחד על אחד:</b> מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-    </div>
-  </details>
+  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>לכתוב בקשה עם ארבעה חלקים: תפקיד, רקע, משימה, צורת התשובה</li><li>לתקן תשובה חלשה במקום להתחיל מהתחלה</li><li>מה לא מעלים לכלי AI: סיסמאות, פרטי לקוחות ומידע רפואי</li></ul></section>
+  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>פרומפט</dt><dd>הבקשה שכותבים ל־AI. ככל שהיא ברורה יותר, התשובה טובה יותר.</dd></div><div><dt>הקשר</dt><dd>המידע שה־AI צריך כדי לעזור: מי אנחנו, למי זה מיועד ומה כבר ניסינו.</dd></div><div><dt>הזיה</dt><dd>תשובה שנשמעת בטוחה אבל אינה נכונה.</dd></div></dl></section>
+  <section class="three">
+    <div><h3>ציוד ומה מביאים</h3><ul><li>מחשב נייד לכל תלמיד</li><li>חשבון חינמי ב־ChatGPT, ב־Claude וב־Gemini</li><li>3 משימות שחוזרות אצלכם כל שבוע</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>כרטיס ארבעת החלקים, מודפס לכל תלמיד</li><li>דף עבודה 1: המאגר שלי</li><li>קישורים לשלושת הכלים</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>הדגמה על המסך</li><li>השוואה של לפני ואחרי</li><li>עבודה אישית ואחריה זוגות</li></ul></div>
+  </section>
+  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״אני רוצה שתבקשו ממני להכין לכם כריך. מה תגידו לי?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> ״תכין כריך״, ״עם גבינה״. מכינים בדיוק מה שנאמר, בלי להשלים לבד, עד שהכיתה מבינה: מי שמבקש חייב לפרט.</p><p><b>ממשיכים:</b> כל אחד מספר על משימה אחת שגוזלת לו זמן. רושמים על הלוח.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>אותה בקשה, פעם במשפט אחד ופעם עם ארבעת החלקים. משווים.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>AI עובד לפי מה שכתבנו, לא לפי מה שהתכוונו.</li><li>ארבעת החלקים: מי אתה (תפקיד), מה המצב (רקע), מה לעשות (משימה), איך זה ייראה (צורה).</li><li>כותבים על הלוח ״תכתוב לי מייל ללקוח״, מריצים, ואז מוסיפים חלק אחרי חלק ומריצים שוב.</li><li>אם התשובה לא טובה, אומרים מה לא טוב ומבקשים תיקון.</li><li>כלל ברזל: סיסמאות, פרטי לקוחות ומידע רפואי לא נכנסים לצ׳אט.</li></ul></div></li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול ראשון</h3></div><p>כותבים בקשה למשימה אמיתית ומריצים אותה בשלושת הכלים.</p></li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול שני</h3></div><p>משפרים את התשובה בשלוש הודעות המשך: לקצר, לתת דוגמה, לשנות טון.</p><div class="box game"><b>פעילות: טלפון שבור הפוך</b><p>בזוגות. תלמיד א׳ מראה רק את התשובה שקיבל. תלמיד ב׳ מנחש מה הייתה הבקשה. ככל שהניחוש רחוק יותר, הבקשה הייתה פחות ברורה.</p></div></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>המאגר</h3></div><p>שומרים 5 בקשות במסמך אחד עם שם ברור לכל אחת.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>כל אחד מראה בקשה אחת שעבדה.</p><p><b>סוגרים את השיעור:</b> כל תלמיד משלים משפט: ״מהיום, כשאני מבקש משהו מ־AI, אני תמיד…״</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מה היה חסר בבקשה הראשונה שלי?</b><span>כיוון: בדרך כלל רקע או צורת התשובה.</span></li><li><b>איך תדעו שהתשובה טובה?</b><span>כיוון: אפשר להשתמש בה כמעט בלי לערוך.</span></li><li><b>מתי עדיף לא להשתמש ב־AI?</b><span>כיוון: כשיש מידע רגיש, או כשאי אפשר לבדוק את התשובה.</span></li><li><b>איזה כלי התאים לכם ולמה?</b><span>כיוון: אין תשובה אחת. מבקשים נימוק.</span></li></ul></section>
+  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">אתה מנהל שירות לקוחות מנוסה. יש לי [סוג העסק]. לקוח כתב לי: [ההודעה]. כתוב תשובה אדיבה וקצרה, עד 4 שורות, שמסתיימת בצעד הבא. אם חסר לך מידע, שאל אותי לפני שאתה כותב.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>״אני לא יודע מה לבקש״</b><span>מתחילים ממשימה שעשו השבוע, ולא מהכלי.</span></li><li><b>בקשה ארוכה ומבולבלת</b><span>מסמנים בצבע את ארבעת החלקים ומוחקים את השאר.</span></li><li><b>טעות נפוצה</b><span>לוותר אחרי תשובה אחת. התשובה הטובה מגיעה בדרך כלל בהודעה השנייה או השלישית.</span></li></ul></section>
+  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
+  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>יש מסמך עם 5 בקשות, וכל אחת נוסתה לפחות פעם אחת.</p></div><div><h3>משימה לבית</h3><p>להשתמש בשלוש בקשות מהמאגר בעבודה, ולרשום מה עבד ומה לא.</p></div></section>
+  <section class="sheet"><h2>דף עבודה 1 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>משימה שגוזלת לי זמן</b><i></i></div><div class="ln"><b>תפקיד: מי ה־AI צריך להיות</b><i></i></div><div class="ln"><b>רקע: מה הוא צריך לדעת</b><i></i></div><div class="ln"><b>משימה: מה הוא צריך לעשות</b><i></i></div><div class="ln"><b>צורה: איך התשובה תיראה</b><i></i></div><div class="ln"><b>מה תיקנתי בסיבוב השני</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 1: לדבר עם AI נכון.
+היום יצאנו עם: מאגר פרומפטים אישי.
+המשימה לבית: להשתמש בשלוש בקשות מהמאגר בעבודה, ולרשום מה עבד ומה לא.
+במפגש הבא: מחקר ומסמכים. להביא: 2–3 מסמכים מהעסק, בלי פרטים אישיים; נושא אחד שרציתם לבדוק ולא היה זמן.
+נתקעתם? כתבו לי.
+אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
   <div class="end"><span></span><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/2/">שיעור 2 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-const plan=document.getElementById('plan'), openPlan=()=>{if(location.hash==='#plan')plan.open=true};
-openPlan();addEventListener('hashchange',openPlan);addEventListener('beforeprint',()=>plan.open=true);
-document.getElementById('copy').addEventListener('click',async e=>{
-  try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='הועתק ✓'}
-  catch{getSelection().selectAllChildren(document.getElementById('prompt'));e.target.textContent='הטקסט מסומן, אפשר להעתיק'}
-});
+document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
+  try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>
 </body>
 </html>

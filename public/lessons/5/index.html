@@ -3,55 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>שיעור 5: יסודות האוטומציה | ללמוד וללמד</title>
+<title>מערך שיעור 5: יסודות האוטומציה | ללמוד וללמד</title>
 <meta name="description" content="בונים תהליך שעובד לבד: מישהו ממלא טופס, הפרטים נשמרים בטבלה ואתם מקבלים מייל.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css">
+<link rel="stylesheet" href="/lessons/lesson.css?v=2">
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
-  <a class="btn btn-s sm" href="/#syllabus">לכל השיעורים</a>
+  <a class="btn btn-s sm" href="/#lesson-5">חזרה לסילבוס</a>
 </div></header>
 <main class="wrap">
-  <section class="top">
+  <section>
     <span class="tag">חודש 2 · אוטומציה ותוכן</span>
-    <h1><small>שיעור 5 מתוך 12</small>יסודות האוטומציה</h1>
+    <h1><small>מערך שיעור 5 מתוך 12</small>יסודות האוטומציה</h1>
     <p class="lead">בונים תהליך שעובד לבד: מישהו ממלא טופס, הפרטים נשמרים בטבלה ואתם מקבלים מייל.</p>
-    <div class="out"><b>יוצאים עם:</b> אוטומציה מקצה לקצה</div>
+    <dl class="facts"><div><dt>תחום</dt><dd>אוטומציה · תהליכי עבודה</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>אוטומציה מקצה לקצה</dd></div></dl>
+    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מה לומדים</h2><ul><li>להבין מה מפעיל תהליך ומה קורה אחריו</li><li>להוסיף תנאי: אם כך, עושים אחרת</li><li>לדעת מה קורה כשמשהו נכשל</li></ul></section>
-  <details id="plan">
-    <summary><span class="show">לראות את מערך השיעור המלא</span><span class="hide">לסגור את מערך השיעור</span></summary>
-    <div class="plan">
-      <section><h2>מהלך השיעור <small>90 דקות</small></h2><ol class="flow"><li><span class="min"><b>10</b> דק׳</span><div><b>פתיחה</b><p>מציירים על דף תהליך אחד מהעסק, שלב אחרי שלב.</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>הדגמה</b><p>טופס, שורה בטבלה, מייל. רואים את זה קורה בזמן אמת.</p></div></li><li><span class="min"><b>25</b> דק׳</span><div><b>תרגול ראשון</b><p>כל אחד בונה את אותו תהליך עם הטופס שלו.</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>תרגול שני</b><p>מוסיפים תנאי, למשל: פנייה דחופה מקבלת מייל אחר.</p></div></li><li><span class="min"><b>15</b> דק׳</span><div><b>שוברים בכוונה</b><p>שולחים טופס ריק וטלפון שגוי, ומתקנים.</p></div></li><li><span class="min"><b>10</b> דק׳</span><div><b>סיכום</b><p>כמה דקות בשבוע זה חוסך?</p></div></li></ol></section>
-      <section><h2>מה מביאים</h2><ul><li>חשבון Google</li><li>חשבון בכלי אוטומציה (נשלח קישור מראש)</li><li>תהליך אחד אצלכם שמתחיל בפנייה של לקוח</li></ul></section>
-      <section><h2>בקשה לתרגול</h2><blockquote id="prompt">אני רוצה להפוך את התהליך הזה לאוטומטי: [תיאור השלבים]. פרק אותו לטריגר, תנאים ופעולות בטבלה. סמן איפה חייב להיות אישור של אדם, ומה עלול להיכשל בכל שלב.</blockquote>
-        <button class="btn btn-s sm" id="copy" type="button">להעתיק את הבקשה</button></section>
-      <div class="three">
-        <section><h3>טעות נפוצה</h3><p>לבנות אוטומציה לתהליך שעוד לא עובד ידנית.</p></section>
-        <section><h3>משימה לבית</h3><p>להפעיל את האוטומציה על 5 פניות אמיתיות ולבדוק שאף אחת לא הלכה לאיבוד.</p></section>
-        <section><h3>איך יודעים שהצלחנו</h3><p>פנייה חדשה מגיעה לטבלה ולמייל בלי שנגעתם.</p></section>
-      </div>
-      <section><h2>התאמה לסוג הכיתה</h2><ul>
-        <li><b>כיתה גדולה (10):</b> תרגול בזוגות, ומציגים חלק מהתוצרים.</li>
-        <li><b>כיתה קטנה (3–5):</b> כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li>
-        <li><b>אחד על אחד:</b> מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-    </div>
-  </details>
+  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>מה מפעיל תהליך ומה קורה אחריו</li><li>להוסיף תנאי: אם כך, עושים אחרת</li><li>מה קורה כשמשהו נכשל</li></ul></section>
+  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>טריגר</dt><dd>מה שמפעיל את התהליך.</dd></div><div><dt>תנאי</dt><dd>הבדיקה שמחליטה לאן ממשיכים.</dd></div><div><dt>פעולה</dt><dd>מה שקורה לבד בעקבות הטריגר.</dd></div></dl></section>
+  <section class="three">
+    <div><h3>ציוד ומה מביאים</h3><ul><li>חשבון Google</li><li>חשבון בכלי אוטומציה (נשלח קישור מראש)</li><li>תהליך אחד אצלכם שמתחיל בפנייה של לקוח</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>פתקיות בשלושה צבעים: טריגר, תנאי, פעולה</li><li>דף עבודה 5: מפת התהליך</li><li>טופס לדוגמה מוכן</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>המחשה בגוף (שרשרת אנושית)</li><li>מיפוי ויזואלי</li><li>למידה מטעויות</li></ul></div>
+  </section>
+  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״מה קורה אצלכם מהרגע שלקוח משאיר פרטים ועד שחוזרים אליו?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> תיאורים שונים, לפעמים ״תלוי״. כותבים כל שלב על הלוח ושואלים: איפה זה נופל?</p><p><b>ממשיכים:</b> מציירים על דף תהליך אחד מהעסק, שלב אחרי שלב.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>טופס, שורה בטבלה, מייל. רואים את זה קורה בזמן אמת.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>כל אוטומציה היא משפט: כש… אם… אז…</li><li>קודם מסדרים את התהליך ידנית, ורק אחר כך מחברים.</li><li>מחברים מול הכיתה: טופס, שורה בטבלה, מייל.</li><li>מוסיפים אדם במקום שבו טעות עולה ביוקר.</li><li>לכל תהליך צריך להיות מישהו שמקבל הודעה כשמשהו נכשל.</li></ul></div></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול ראשון</h3></div><p>כל אחד בונה את אותו תהליך עם הטופס שלו.</p><div class="box game"><b>פעילות: שרשרת אנושית</b><p>כל תלמיד הוא שלב. מעבירים פתק של לקוח מיד ליד לפי התנאים. בסיבוב השני המורה מוציא תלמיד אחד, ורואים מה נשבר.</p></div></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול שני</h3></div><p>מוסיפים תנאי, למשל: פנייה דחופה מקבלת מייל אחר.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>שוברים בכוונה</h3></div><p>שולחים טופס ריק וטלפון שגוי, ומתקנים.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>כמה דקות בשבוע זה חוסך?</p><p><b>סוגרים את השיעור:</b> כל תלמיד קורא את המשפט שלו: ״כש… אם… אז…״</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מה מפעיל את התהליך?</b><span>כיוון: אירוע ברור אחד.</span></li><li><b>מה קורה אם חסר טלפון?</b><span>כיוון: צריך דרך לטפל בזה.</span></li><li><b>איפה חייב להיות אדם?</b><span>כיוון: כסף, תלונות והחלטות חריגות.</span></li><li><b>איך תדעו שזה הפסיק לעבוד?</b><span>כיוון: התראה או בדיקה יומית.</span></li></ul></section>
+  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">אני רוצה להפוך את התהליך הזה לאוטומטי: [תיאור השלבים]. פרק אותו לטריגר, תנאים ופעולות בטבלה. סמן איפה חייב להיות אישור של אדם, ומה עלול להיכשל בכל שלב.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>רוצים לחבר הכול בבת אחת</b><span>שלושה שלבים בלבד בשיעור.</span></li><li><b>תהליך לא ברור</b><span>חוזרים לפתקיות לפני המחשב.</span></li><li><b>טעות נפוצה</b><span>לבנות אוטומציה לתהליך שעוד לא עובד ידנית.</span></li></ul></section>
+  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
+  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>פנייה חדשה מגיעה לטבלה ולמייל בלי שנגעתם.</p></div><div><h3>משימה לבית</h3><p>להפעיל את האוטומציה על 5 פניות אמיתיות ולבדוק שאף אחת לא הלכה לאיבוד.</p></div></section>
+  <section class="sheet"><h2>דף עבודה 5 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>התהליך שבחרתי</b><i></i></div><div class="ln"><b>כש… (טריגר)</b><i></i></div><div class="ln"><b>אם… (תנאי)</b><i></i></div><div class="ln"><b>אז… (פעולה)</b><i></i></div><div class="ln"><b>איפה נשאר אדם</b><i></i></div><div class="ln"><b>מה ניסיתי לשבור ומה קרה</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 5: יסודות האוטומציה.
+היום יצאנו עם: אוטומציה מקצה לקצה.
+המשימה לבית: להפעיל את האוטומציה על 5 פניות אמיתיות ולבדוק שאף אחת לא הלכה לאיבוד.
+במפגש הבא: סוכני AI. להביא: משימה שחוזרת לפחות פעם בשבוע; 3 דוגמאות לתוצאה טובה של המשימה.
+נתקעתם? כתבו לי.
+אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
   <div class="end"><a class="btn btn-s" href="/lessons/4/">→ שיעור 4</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/6/">שיעור 6 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-const plan=document.getElementById('plan'), openPlan=()=>{if(location.hash==='#plan')plan.open=true};
-openPlan();addEventListener('hashchange',openPlan);addEventListener('beforeprint',()=>plan.open=true);
-document.getElementById('copy').addEventListener('click',async e=>{
-  try{await navigator.clipboard.writeText(document.getElementById('prompt').textContent);e.target.textContent='הועתק ✓'}
-  catch{getSelection().selectAllChildren(document.getElementById('prompt'));e.target.textContent='הטקסט מסומן, אפשר להעתיק'}
-});
+document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
+  try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>
 </body>
 </html>
