@@ -149,6 +149,7 @@ main = f'''  <section><span class="tag">סילבוס</span><h1>{e(C['name'].spli
   <section><h2>פרויקט הגמר</h2><p>{PROJ}</p></section>
   <section><h2>ציון ותנאי סיום</h2>{row(C['grade'])}<p class="pre" style="margin-top:12px"><b>כדי לסיים:</b> {DONE}</p></section>
   <section><h2>הכלים בקורס</h2>{row(C['tools'])}<p class="pre" style="margin-top:12px">מתחילים בגרסאות חינמיות. כלים משתנים, ולכן הרשימה מתעדכנת לפני כל מחזור.</p></section>
+  <section class="three two"><div><h3>ומה אחר כך?</h3><p>קורס המשך למי שרוצה להטמיע AI בארגונים.</p></div><div><h3>מטמיעי AI לארגונים</h3><p><a class="btn btn-s sm" href="/syllabus/implementers/">לסילבוס קורס ההמשך</a></p></div></section>
   <div class="end"><span></span><a class="btn btn-p" href="/#join">להרשמה</a><span></span></div>'''
 (root/'public/syllabus').mkdir(exist_ok=True)
 (root/'public/syllabus/index.html').write_text(shell('הסילבוס המלא: יסודות הבינה המלאכותית', 'קורס בסיס למתחילים: 12 מפגשים, 36 שעות אקדמיות. נושאים, מטרות, תוצרים ומערך שיעור לכל מפגש.', ('/#syllabus', 'לדף הבית'), main), 'utf-8')
@@ -161,4 +162,29 @@ for i, x in enumerate(L, 1):
     md += f"\n### {i}. {x['t']}\n{x['about']}\n\n{b(x['topics'])}\n\n**תוצר:** {x['out']}  \n**לבית:** {x['home']}\n"
 md += f"\n## פרויקט גמר\n{PROJ}\n\n## ציון\n" + b(f'{a}: {t}' for a, t in C['grade']) + f'\n\nתנאי סיום: {DONE}\n'
 (root/'docs/course-syllabus.md').write_text(md, 'utf-8')
-print('built', N)
+
+# follow-up course for implementers
+from course_advanced import A
+jump = ''.join(f'<li><a href="#s{i}"><i>{i}</i>{e(x["t"])}</a></li>' for i, x in enumerate(A['L'], 1))
+secs = ''
+for u, (name, sub) in A['units'].items():
+    secs += f'<section class="unit"><h2>חלק {u} · {e(name)}</h2><p class="pre">{e(sub)}</p>'
+    for i, x in enumerate(A['L'], 1):
+        if x['u'] == u:
+            secs += (f'<article id="s{i}"><h3><i>{i}</i>{e(x["t"])}</h3><p>{e(x["about"])}</p>'
+              f'<div class="cols"><div><b>נושאים</b>{ul(x["topics"])}</div><div><b>בסוף המפגש המשתתף ידע</b>{ul(x["goals"])}</div></div>'
+              f'<dl class="line"><div><dt>מתרגלים</dt><dd>{e(x["p"])}</dd></div><div><dt>תוצר</dt><dd>{e(x["out"])}</dd></div><div><dt>בשטח</dt><dd>{e(x["field"])}</dd></div></dl></article>')
+    secs += '</section>'
+main = f'''  <section><span class="tag">סילבוס · קורס המשך</span><h1>{e(A['name'])}<small class="after">{e(A['sub'])}</small></h1><p class="lead">{e(A['why'])}</p>
+    <dl class="facts">{''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in A['facts'])}</dl>
+    <button class="btn btn-s sm print" type="button">להדפסה או שמירה כ־PDF</button></section>
+  <section><h2>10 המפגשים במבט אחד</h2><ol class="jump">{jump}</ol></section>
+  <section><h2>בסוף הקורס כל משתתף:</h2>{ul(A['outcomes'])}</section>
+  <section class="three two"><div><h3>למי זה מתאים</h3>{ul(A['who'])}</div><div><h3>איך לומדים</h3>{ul(A['method'])}</div></section>
+  {secs}
+  <section><h2>ציון ותנאי סיום</h2>{row(A['grade'])}<p class="pre" style="margin-top:12px"><b>כדי לסיים:</b> {e(A['done'])}</p></section>
+  <section><h2>מתי יוצאים לארגון לבד</h2><p class="pre">סיום הקורס לא מספיק. צריך גם:</p>{ul(A['gate'])}</section>
+  <div class="end"><a class="btn btn-s" href="/syllabus/">לקורס היסודות</a><a class="btn btn-p" href="/#join">להשאיר פרטים</a></div>'''
+(root/'public/syllabus/implementers').mkdir(exist_ok=True)
+(root/'public/syllabus/implementers/index.html').write_text(shell('סילבוס: מטמיעי AI לארגונים', 'קורס המשך: 10 מפגשים, 30 שעות אקדמיות ועבודת שטח בארגון אמיתי.', ('/syllabus/', 'לקורס היסודות'), main), 'utf-8')
+print('built', N, '+', len(A['L']))
