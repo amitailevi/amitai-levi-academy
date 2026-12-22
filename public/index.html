@@ -97,6 +97,9 @@ h1 em::after{content:"";position:absolute;right:0;left:0;bottom:.06em;height:.22
 .les i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue-l);color:var(--blue);font-style:normal;font-weight:800;display:grid;place-items:center}
 .les b{display:block;font-weight:700}
 .les span{color:var(--mute);font-size:15px}
+.les em{display:block;font-style:normal;font-weight:700;font-size:14px;color:var(--blue);margin-top:4px}
+.les:hover b,.les:hover em{color:var(--blue-d);text-decoration:underline;text-underline-offset:3px}
+.les:hover i{background:var(--blue);color:#fff}
 .out{margin-top:16px;background:var(--pink-l);border-radius:14px;padding:12px 14px;font-weight:500;font-size:15px}
 .out b{color:#a12458}
 @media(max-width:900px){.months{grid-template-columns:1fr}}
@@ -260,30 +263,30 @@ footer{padding:34px 0 90px;color:var(--mute);font-size:14px;text-align:center}
   <div class="wrap">
     <span class="tag">הסילבוס</span>
     <h2>12 מפגשים. בכל מפגש יוצאים עם משהו ביד.</h2>
-    <p class="lead">בלי תיאוריה מיותרת. כל שיעור נגמר בתוצר אמיתי שאפשר להראות.</p>
+    <p class="lead">בלי תיאוריה מיותרת. כל שיעור נגמר בתוצר אמיתי שאפשר להראות. לוחצים על שיעור כדי לראות מה עושים בו.</p>
     <div class="months">
       <div class="month">
         <h3>חודש 1</h3><h4>שולטים בכלים</h4>
-        <div class="les"><i>1</i><div><b>לדבר עם AI נכון</b><span>ChatGPT, Claude, Gemini ופרומפטים שעובדים</span></div></div>
-        <div class="les"><i>2</i><div><b>מחקר ומסמכים</b><span>סיכום, הצלבת מקורות ובסיס ידע</span></div></div>
-        <div class="les"><i>3</i><div><b>נתונים ודשבורדים</b><span>מטבלה לתובנות בדקות</span></div></div>
-        <div class="les"><i>4</i><div><b>בונים אתר וכלי</b><span>Claude Code ו־Cursor, מהרעיון לאוויר</span></div></div>
+        <a class="les" href="/lessons/1/"><i>1</i><div><b>לדבר עם AI נכון</b><span>ChatGPT, Claude, Gemini ופרומפטים שעובדים</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/2/"><i>2</i><div><b>מחקר ומסמכים</b><span>סיכום, הצלבת מקורות ובסיס ידע</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/3/"><i>3</i><div><b>נתונים ודשבורדים</b><span>מטבלה לתובנות בדקות</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/4/"><i>4</i><div><b>בונים אתר וכלי</b><span>Claude Code ו־Cursor, מהרעיון לאוויר</span><em>לשיעור המלא ←</em></div></a>
         <div class="out"><b>התוצר:</b> דף נחיתה חי משלכם</div>
       </div>
       <div class="month">
         <h3>חודש 2</h3><h4>אוטומציה ותוכן</h4>
-        <div class="les"><i>5</i><div><b>יסודות האוטומציה</b><span>טופס ← מייל ← גיליון, בלי לגעת</span></div></div>
-        <div class="les"><i>6</i><div><b>סוכני AI</b><span>סוכן שעושה משימה חוזרת במקומכם</span></div></div>
-        <div class="les"><i>7</i><div><b>וואטסאפ עסקי</b><span>בוט, ניתוב פניות ותסריטי מענה</span></div></div>
-        <div class="les"><i>8</i><div><b>וידאו ותוכן שיווקי</b><span>תסריט, עריכה, קול וכתוביות</span></div></div>
+        <a class="les" href="/lessons/5/"><i>5</i><div><b>יסודות האוטומציה</b><span>טופס ← מייל ← גיליון, בלי לגעת</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/6/"><i>6</i><div><b>סוכני AI</b><span>סוכן שעושה משימה חוזרת במקומכם</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/7/"><i>7</i><div><b>וואטסאפ עסקי</b><span>בוט, ניתוב פניות ותסריטי מענה</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/8/"><i>8</i><div><b>וידאו ותוכן שיווקי</b><span>תסריט, עריכה, קול וכתוביות</span><em>לשיעור המלא ←</em></div></a>
         <div class="out"><b>התוצר:</b> אוטומציה עובדת + סרטון מוכן</div>
       </div>
       <div class="month">
         <h3>חודש 3</h3><h4>יוצאים לשטח</h4>
-        <div class="les"><i>9</i><div><b>דמו חי מול לקוח</b><span>מצלמה, מסך ותוכנית גיבוי</span></div></div>
-        <div class="les"><i>10</i><div><b>אבחון עסק</b><span>איפה צוואר הבקבוק ומה שווה לפתור</span></div></div>
-        <div class="les"><i>11</i><div><b>תמחור והצעת מחיר</b><span>חבילות, פיילוט ומסירה ללקוח</span></div></div>
-        <div class="les"><i>12</i><div><b>פרויקט גמר</b><span>מציגים מול קהל, 3 דקות</span></div></div>
+        <a class="les" href="/lessons/9/"><i>9</i><div><b>דמו חי מול לקוח</b><span>מצלמה, מסך ותוכנית גיבוי</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/10/"><i>10</i><div><b>אבחון עסק</b><span>איפה צוואר הבקבוק ומה שווה לפתור</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/11/"><i>11</i><div><b>תמחור והצעת מחיר</b><span>חבילות, פיילוט ומסירה ללקוח</span><em>לשיעור המלא ←</em></div></a>
+        <a class="les" href="/lessons/12/"><i>12</i><div><b>פרויקט גמר</b><span>מציגים מול קהל, 3 דקות</span><em>לשיעור המלא ←</em></div></a>
         <div class="out"><b>התוצר:</b> תיק עבודות + הצעת מחיר מוכנה</div>
       </div>
     </div>
