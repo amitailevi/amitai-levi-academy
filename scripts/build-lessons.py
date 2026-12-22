@@ -25,7 +25,7 @@ def shell(title, desc, back, main, script=''):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=4">
+<link rel="stylesheet" href="/lessons/lesson.css?v=5">
 </head>
 <body>
 <header><div class="wrap nav">

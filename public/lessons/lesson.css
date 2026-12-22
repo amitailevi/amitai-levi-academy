@@ -63,3 +63,5 @@ ul.plain li{background:var(--soft);border-radius:12px;padding:10px 16px} ul.plai
 .line{display:grid;gap:6px;background:var(--soft);border-radius:14px;padding:14px 18px} .line div{display:flex;gap:12px} .line dt{flex:none;width:92px;font-weight:800} .unit .btn{justify-self:start}
 @media(max-width:700px){.con.c2,.jump,.cols{grid-template-columns:1fr}.unit article{padding:18px}.line div{display:block}.at{margin:0}.rub th:not(:first-child),.rub td:not(:first-child){width:58px;padding:8px 4px;font-size:14px}}
 @media print{.jump,.apx details{break-inside:avoid}.unit article{break-inside:avoid;border-radius:8px}.steps li,tr{break-inside:avoid}}
+@media print{h2,h3,.unit .pre{break-after:avoid}.unit{display:block}.unit article{margin-top:14px}}
+@media print{.unit .pre{margin:4px 0 0}}
