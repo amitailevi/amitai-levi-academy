@@ -43,12 +43,12 @@ for i, x in enumerate(L, 1):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=2">
+<link rel="stylesheet" href="/lessons/lesson.css?v=3">
 </head>
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
-  <a class="btn btn-s sm" href="/#lesson-{i}">חזרה לסילבוס</a>
+  <a class="btn btn-s sm" href="/syllabus/#lesson-{i}">לסילבוס המלא</a>
 </div></header>
 <main class="wrap">
   <section>
@@ -86,11 +86,37 @@ document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{{const t=docum
 '''
     d = root/f'public/lessons/{i}'; d.mkdir(parents=True, exist_ok=True)
     (d/'index.html').write_text(page, 'utf-8')
-    cards[i] = (f'<details class="les" id="lesson-{i}"><summary><i>{i}</i><div><b>{e(x["t"])}</b><span>{e(x["s"])}</span></div></summary>'
+    cards[i] = (f'<details class="les" id="lesson-{i}"><summary><i>{i}</i><div><b>{e(x["t"])}</b><span>{e(x["s"])}</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary>'
       f'<div class="in"><p>{e(x["about"])}</p><b>מה לומדים</b>{ul(x["goals"])}<p><b>יוצאים עם:</b> {e(x["out"])}</p>'
       f'<a class="btn btn-p" href="/lessons/{i}/">למערך השיעור המלא</a></div></details>')
 # the syllabus on the home page is filled from the same data
 home, n = re.subn(r'<(a|details) class="les".*?</\1>', lambda m, c=iter(range(1, 13)): cards[next(c)], home, flags=re.S)
 assert n == 12, n
 (root/'public/index.html').write_text(home, 'utf-8')
+# the full syllabus on one page, each session linking to its plan
+secs = ''
+for m in (1, 2, 3):
+    secs += f'<section><h2>{MONTH[m]}</h2><div class="syl">'
+    for i, x in enumerate(L, 1):
+        if x['m'] == m:
+            secs += (f'<article id="lesson-{i}"><h3><i>{i}</i><a href="/lessons/{i}/">{e(x["t"])}</a></h3><p>{e(x["about"])}</p>{ul(x["goals"])}'
+              f'<p class="gets"><b>יוצאים עם:</b> {e(x["out"])}</p><a class="btn btn-p sm" href="/lessons/{i}/" aria-label="למערך השיעור: {e(x["t"])}">למערך השיעור ←</a></article>')
+    secs += '</div></section>'
+head = page[:page.index('<title>')]
+rest = page[page.index('<link rel="icon"'):page.index('<body>')]
+(root/'public/syllabus').mkdir(exist_ok=True)
+(root/'public/syllabus/index.html').write_text(head + '<title>הסילבוס המלא | ללמוד וללמד</title>\n<meta name="description" content="12 מפגשים, 3 חודשים. התוכן של כל מפגש וקישור למערך השיעור.">\n' + rest + f'''<body>
+<header><div class="wrap nav">
+  <a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
+  <a class="btn btn-s sm" href="/#syllabus">לדף הבית</a>
+</div></header>
+<main class="wrap">
+  <section><h1>הסילבוס המלא</h1><p class="lead">12 מפגשים, 3 חודשים. לוחצים על מפגש ונכנסים למערך השיעור.</p></section>
+  {secs}
+  <div class="end"><span></span><a class="btn btn-p" href="/#join">להרשמה</a><span></span></div>
+</main>
+<footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
+</body>
+</html>
+''', 'utf-8')
 print('built', len(L))
