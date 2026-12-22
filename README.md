@@ -5,7 +5,7 @@
 | תיקייה | מה יש בה |
 |---|---|
 | `public/` | האתר (עברית). `public/lessons/1…12/` = עמוד לכל שיעור עם המערך המלא |
-| `scripts/lessons.json` | התוכן של השיעורים. אחרי שינוי: `python3 scripts/build-lessons.py` |
+| `scripts/course.py` | התוכן של השיעורים. אחרי שינוי: `python3 scripts/build-lessons.py` |
 | `docs/syllabus.md` | סילבוס, 3 סוגי כיתות, מסלול מורים, לוח שבועי |
 | `marketing/marketing.md` | פוסטים, וואטסאפ, מייל למנהלים, רעיונות לסרטונים |
 | `marketing/flyer.png` | פלייר לרשתות |

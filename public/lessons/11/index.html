@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>מערך שיעור 11: תמחור והצעת מחיר | ללמוד וללמד</title>
-<meta name="description" content="הופכים את האבחון להצעה שהלקוח יכול לאשר: מה הוא מקבל, כמה זה עולה ומה לא כלול.">
+<title>מערך שיעור 11: אוטומציה ראשונה | ללמוד וללמד</title>
+<meta name="description" content="מחברים שני כלים בלי תכנות: אדם ממלא טופס, הפרטים נשמרים בטבלה ואתם מקבלים הודעה. מבינים מתי כדאי ומתי לא.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=3">
+<link rel="stylesheet" href="/lessons/lesson.css?v=4">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -18,38 +18,40 @@
 </div></header>
 <main class="wrap">
   <section>
-    <span class="tag">חודש 3 · יוצאים לשטח</span>
-    <h1><small>מערך שיעור 11 מתוך 12</small>תמחור והצעת מחיר</h1>
-    <p class="lead">הופכים את האבחון להצעה שהלקוח יכול לאשר: מה הוא מקבל, כמה זה עולה ומה לא כלול.</p>
-    <dl class="facts"><div><dt>תחום</dt><dd>תמחור · מכירה</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>הצעת מחיר מוכנה</dd></div></dl>
-    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
+    <span class="tag">יחידה 3 · יצירה ובנייה</span>
+    <h1><small>מערך שיעור 11 מתוך 12</small>אוטומציה ראשונה</h1>
+    <p class="lead">מחברים שני כלים בלי תכנות: אדם ממלא טופס, הפרטים נשמרים בטבלה ואתם מקבלים הודעה. מבינים מתי כדאי ומתי לא.</p>
+    <dl class="facts"><div><dt>משך</dt><dd>3 שעות אקדמיות והפסקה</dd></div><div><dt>רמה</dt><dd>מתחילים</dd></div><div><dt>תוצר</dt><dd>אוטומציה אחת: טופס, טבלה והתראה</dd></div></dl>
+    <button class="btn btn-s sm print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>לתמחר לפי ערך ולא רק לפי שעות</li><li>לבנות 3 חבילות ופיילוט קטן</li><li>לכתוב גבולות ברורים: מה כלול, מה לא, מתי משלמים</li></ul></section>
-  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>מחיר רצפה</dt><dd>הסכום שמתחתיו מפסידים.</dd></div><div><dt>פיילוט</dt><dd>ניסיון קצר וקטן לפני עבודה מלאה.</dd></div><div><dt>היקף</dt><dd>מה כלול בעבודה ומה לא.</dd></div></dl></section>
+  <section><h2>מטרות</h2><p class="pre">בסוף המפגש התלמיד ידע:</p><ul><li>לתאר תהליך במשפט ״כש… אם… אז…״</li><li>להקים אוטומציה פשוטה ולבדוק אותה</li><li>לזהות איפה חייב להישאר אדם</li></ul></section>
+  <section><h2>מה נלמד</h2><ul><li>טריגר, תנאי ופעולה</li><li>למפות תהליך על נייר</li><li>טופס, גיליון ומייל</li><li>להוסיף צעד של AI</li><li>תקלות, הרשאות ואישור אנושי</li></ul></section>
+  <section><h2>מושגים</h2><dl class="con c2"><div><dt>טריגר</dt><dd>האירוע שמתחיל את התהליך.</dd></div><div><dt>תנאי</dt><dd>בדיקה שמחליטה לאן ממשיכים.</dd></div><div><dt>פעולה</dt><dd>מה שקורה לבד.</dd></div><div><dt>חיבור</dt><dd>הרשאה שנותנים לכלי אחד לגשת לאחר.</dd></div></dl></section>
   <section class="three">
-    <div><h3>ציוד ומה מביאים</h3><ul><li>מסמך האבחון משיעור 10</li><li>העלויות שלכם: כלים, זמן, ספקים</li></ul></div>
-    <div><h3>כלים נלווים</h3><ul><li>תבנית הצעת מחיר של עמוד אחד</li><li>דף עבודה 11: חישוב וחבילות</li><li>הצעה לדוגמה עם פרטים בדויים</li></ul></div>
-    <div><h3>אמצעים פדגוגיים</h3><ul><li>סימולציית משא ומתן</li><li>דוגמה מודרכת</li><li>עבודה אישית עם ליווי</li></ul></div>
+    <div><h3>מה מביאים</h3><ul><li>חשבון Google</li><li>חשבון חינמי ב־Make או ב־Zapier</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>Google Forms</li><li>Google Sheets</li><li>Make או Zapier</li><li>נספח ודף עבודה, בסוף המערך</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>שרשרת אנושית</li><li>מיפוי בפתקיות</li><li>שוברים בכוונה</li></ul></div>
   </section>
-  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״שני אנשים תיקנו את אותה נזילה. אחד עבד שעה ואחד חמש שעות. מי צריך לקבל יותר?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> ויכוח טוב. מגיעים להבחנה בין מחיר לפי זמן לבין מחיר לפי תוצאה.</p><p><b>ממשיכים:</b> כמה הייתם לוקחים על זה? משווים תשובות.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>מאבחון להצעה, צעד אחרי צעד.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>מחיר רצפה: כלים, ספקים, שעות עבודה ומיסים.</li><li>מעל הרצפה, המחיר נגזר מהערך ללקוח.</li><li>שלוש חבילות עוזרות ללקוח לבחור ״איזו״ ולא ״אם״.</li><li>פיילוט: זמן קצר, מדד אחד, מחיר ברור.</li><li>כותבים מה לא כלול, מתי משלמים ומה קורה בשינויים.</li></ul></div></li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול ראשון</h3></div><p>מחשבים מחיר רצפה, ואז בונים 3 חבילות.</p></li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול שני</h3></div><p>כותבים הצעה של עמוד אחד, כולל פיילוט ותנאי תשלום.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>משא ומתן</h3></div><p>בזוגות: הלקוח אומר ״יקר לי״. מתרגלים תשובה.</p><div class="box game"><b>פעילות: יקר לי</b><p>הלקוח מנסה להוריד מחיר בשלוש דרכים. למוכר אסור להגיד ״בסדר״. מותר לו לשאול, להקטין היקף או להציע פיילוט.</p></div></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>מתי עוצרים ומוותרים על לקוח.</p><p><b>סוגרים את השיעור:</b> כל תלמיד אומר את המחיר שלו בקול ושותק שלוש שניות.</p></li></ol></section>
-  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>כמה עולה ללקוח להשאיר את המצב?</b><span>כיוון: העוגן להצעה.</span></li><li><b>מה תורידו אם יבקש הנחה?</b><span>כיוון: יורדים בהיקף, לא רק במחיר.</span></li><li><b>איך הלקוח יידע שהצליח?</b><span>כיוון: מדד אחד שסוכם מראש.</span></li><li><b>מתי תגידו לא?</b><span>כיוון: מתחת לרצפה, או כשאין אמון.</span></li></ul></section>
-  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">זה האבחון: [האבחון]. כתוב הצעת מחיר של עמוד אחד עם 3 חבילות: בסיס, מומלצת ומלאה. לכל חבילה: מה מקבלים, לוח זמנים ומה לא כלול. השאר את המחירים ריקים, אני ממלא. הוסף פיילוט של שבועיים עם מדד הצלחה אחד.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
-  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>מתמחרים נמוך מפחד</b><span>מחשבים רצפה בכתב לפני שמדברים.</span></li><li><b>הצעה ארוכה</b><span>עמוד אחד. השאר בנספח.</span></li><li><b>טעות נפוצה</b><span>לשכוח לכתוב מה לא כלול. החוזה עצמו נבדק אצל עורך דין.</span></li></ul></section>
-  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>אדם זר קורא את ההצעה ויודע מה הוא מקבל ומה הצעד הבא.</p></div><div><h3>משימה לבית</h3><p>לשלוח הצעה אחת אמיתית, או להציג אותה לבעל עסק ולקבל תגובה.</p></div></section>
-  <section class="sheet"><h2>דף עבודה 11 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>מחיר הרצפה שלי</b><i></i></div><div class="ln"><b>הערך ללקוח</b><i></i></div><div class="ln"><b>חבילת בסיס</b><i></i></div><div class="ln"><b>חבילה מומלצת</b><i></i></div><div class="ln"><b>חבילה מלאה</b><i></i></div><div class="ln"><b>מה לא כלול</b><i></i></div></section>
-  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
-תודה על מפגש 11: תמחור והצעת מחיר.
-היום יצאנו עם: הצעת מחיר מוכנה.
-המשימה לבית: לשלוח הצעה אחת אמיתית, או להציג אותה לבעל עסק ולקבל תגובה.
-במפגש הבא: פרויקט גמר. להביא: כל התוצרים מהקורס, מסודרים בקישורים; מצגת קצרה או דמו חי, וגיבוי.
+  <section><h2>מהלך המפגש</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span><span class="at">דקה <bdi dir="ltr">0–10</bdi></span></div><p><b>חוזרים למשימה (3 דק׳):</b> להשתמש בעוזר חמש פעמים בשבוע ולתקן את ההוראות פעם אחת. שני תלמידים מספרים מה קרה.</p><p class="say"><b>המורה שואל:</b> מהרגע שמישהו משאיר לכם פרטים ועד שחוזרים אליו: מה קורה, ומי עושה?</p><p><b>תשובות צפויות ומה עושים איתן:</b> שרשרת של שלבים ידניים, ותמיד מקום אחד שבו ״נופלים בין הכיסאות״. מסמנים אותו בעיגול.</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">הקניה</span><h3>כש… אם… אז…</h3><span class="at">דקה <bdi dir="ltr">10–35</bdi></span></div><ul><li>כל אוטומציה מתחילה במשפט: ״כשמגיע טופס, אם סימנו דחוף, אז שלח לי הודעה״.</li><li>קודם התהליך עובד ידנית. אוטומציה של בלגן היא בלגן מהיר.</li><li>מדביקים פתקיות: ירוק לטריגר, צהוב לתנאי, כחול לפעולה.</li><li>מסמנים בוורוד איפה אדם חייב לאשר: כסף, תלונה, מחיקה או שליחה ללקוח.</li></ul></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">הדגמה</span><h3>המורה מראה, הכיתה מנחה</h3><span class="at">דקה <bdi dir="ltr">35–50</bdi></span></div><ol class="steps"><li>פותחים טופס עם שלוש שאלות ומקשרים לגיליון.</li><li>ב־Make או ב־Zapier בוחרים טריגר: שורה חדשה.</li><li>מוסיפים פעולה: שלח לי מייל עם הפרטים.</li><li>ממלאים את הטופס בטלפון ורואים את המייל מגיע.</li></ol></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">תרגול</span><h3>שרשרת אנושית</h3><span class="at">דקה <bdi dir="ltr">50–75</bdi></span></div><ol class="steps"><li>כל תלמיד הוא שלב, לפי תרחיש מהנספח.</li><li>מעבירים פתק של לקוח מיד ליד לפי התנאים.</li><li>המורה מוציא שלב אחד. מה נשבר?</li><li>מציירים את התהליך המתוקן בפתקיות.</li></ol><p class="ok"><b>סימן להצלחה:</b> לתהליך יש טריגר אחד, תנאי אחד ואחראי לתקלה.</p></li><li class="brk">הפסקה · 15 דקות</li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">הקניה</span><h3>AI בתוך התהליך, ובטיחות</h3><span class="at">דקה <bdi dir="ltr">90–110</bdi></span></div><ul><li>אפשר להוסיף צעד: ״סווג את הפנייה: מכירה, שירות או אחר״.</li><li>AI מציע ואדם מאשר, לפחות בחודש הראשון.</li><li>נותנים לכלי רק את ההרשאות שהוא צריך.</li><li>בודקים שלושה מצבים: רגיל, חסר פרט, וכפול.</li><li>רושמים איפה מכבים את האוטומציה.</li></ul></li><li><div class="stage"><span class="min"><b>30</b> דק׳</span><span class="ph p1">תרגול</span><h3>מקימים ושוברים</h3><span class="at">דקה <bdi dir="ltr">110–140</bdi></span></div><ol class="steps"><li>בונים טופס, גיליון והתראה.</li><li>ממלאים פנייה רגילה, פנייה חסרה ופנייה כפולה.</li><li>מתקנים: שדה חובה, תנאי או הודעה.</li><li>כותבים כרטיס תפעול: מה זה עושה, מי אחראי ואיך מכבים.</li></ol><p class="ok"><b>סימן להצלחה:</b> שלוש הפניות טופלו נכון ויש כרטיס תפעול.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span><span class="at">דקה <bdi dir="ltr">140–150</bdi></span></div><p>כל תלמיד קורא את המשפט שלו: ״כש… אם… אז…״</p><p><b>משימה לבית:</b> להפעיל את האוטומציה על שלוש פניות אמיתיות, או לתכנן פרויקט גמר.</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>כמה פעמים בחודש זה קורה?</b><span>כיוון: אם פעמיים, אולי לא צריך אוטומציה.</span></li><li><b>מה יקרה אם זה יפסיק לעבוד?</b><span>כיוון: מי יגלה, ומתי?</span></li><li><b>איפה חייב להיות אדם?</b><span>כיוון: כסף, תלונות והחלטות חריגות.</span></li><li><b>אילו הרשאות נתתם?</b><span>כיוון: בודקים ומבטלים מה שלא צריך.</span></li></ul></section>
+  <section><h2>בקשה מוכנה לתרגול</h2><blockquote id="prompt">סווג את הפנייה הבאה לאחת מהקטגוריות: מכירה, שירות, אחר. ענה במילה אחת בלבד. אם אינך בטוח, כתוב ״אחר״. הפנייה: [טקסט].</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>מסך החיבור מבלבל</b><span>עובדים צעד אחרי צעד יחד, עם עצירות.</span></li><li><b>רוצים לחבר הכול</b><span>שלושה שלבים בלבד במפגש הזה.</span></li><li><b>החיבור נכשל</b><span>מפעילים את הקישור המובנה של הטופס לגיליון ומראים את ההתראה בהדגמה.</span></li></ul></section>
+  <section><h2>התאמה לתלמידים</h2><ul class="qa"><li><b>מתקדם מהר</b><span>להוסיף צעד AI שמסווג את הפנייה, ולשמור את הסיווג בעמודה חדשה.</span></li><li><b>כיתה גדולה, עד 10</b><span>תרגול בזוגות. חלק מהתוצרים מוצגים.</span></li><li><b>כיתה קטנה, 3–5</b><span>כל אחד עובד על המשימה שלו ומקבל תיקון אישי.</span></li><li><b>אחד על אחד</b><span>מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.</span></li></ul></section>
+  <section><h2>הערכה</h2><p class="pre">המורה מסמן לכל תלמיד בסוף המפגש.</p><div class="scroll"><table class="rub"><tr><th>מה בודקים</th><th>לבד</th><th>בעזרה</th><th>עוד לא</th></tr><tr><td>משפט ״כש אם אז״ ברור</td><td></td><td></td><td></td></tr><tr><td>שלושה מצבים נבדקו</td><td></td><td></td><td></td></tr><tr><td>יש כרטיס תפעול</td><td></td><td></td><td></td></tr></table></div></section>
+  <section class="apx"><h2>נספח: תרחישים לשרשרת</h2><ul class=plain><li>הורה מבקש לרשום ילד לחוג.</li><li>לקוח מבקש הצעת מחיר. אם מעל 5,000 ש״ח, מנהל מאשר.</li><li>תקלה בכיתה. אם דחוף, להתקשר מיד.</li><li>מועמד שולח קורות חיים.</li></ul></section>
+  <section class="sheet"><h2>דף עבודה 11 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>כש… (טריגר)</b><i></i></div><div class="ln"><b>אם… (תנאי)</b><i></i></div><div class="ln"><b>אז… (פעולה)</b><i></i></div><div class="ln"><b>איפה נשאר אדם</b><i></i></div><div class="ln"><b>שלוש הבדיקות</b><i></i></div><div class="ln"><b>כרטיס תפעול: אחראי ואיך מכבים</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי המפגש</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 11: אוטומציה ראשונה.
+יצאנו עם: אוטומציה אחת: טופס, טבלה והתראה.
+המשימה לבית: להפעיל את האוטומציה על שלוש פניות אמיתיות, או לתכנן פרויקט גמר.
+במפגש הבא: פרויקט גמר והצגה. להביא: הפרויקט מוכן, עם צילומי מסך לגיבוי; משפט פתיחה כתוב.
 נתקעתם? כתבו לי.
 אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
-  <div class="end"><a class="btn btn-s" href="/lessons/10/">→ שיעור 10</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/12/">שיעור 12 ←</a></div>
+  <div class="end"><a class="btn btn-s" href="/lessons/10/">→ מפגש 10</a><a class="btn btn-p" href="/syllabus/#lesson-11">לסילבוס</a><a class="btn btn-s" href="/lessons/12/">מפגש 12 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.print').forEach(b=>b.onclick=()=>print());
 document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
   try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>

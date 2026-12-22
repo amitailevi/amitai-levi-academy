@@ -44,3 +44,22 @@ blockquote{background:var(--soft);border-radius:16px;padding:20px;font-size:17px
 footer{text-align:center;color:var(--mute);font-size:14px;padding:26px 22px 40px}
 @media(max-width:700px){.three,.two,.facts,.con,.syl{grid-template-columns:1fr}.flow>li{padding:16px}.sheet{padding:18px}.end .btn{padding:12px 16px;font-size:15px}}
 @media print{header,footer,.end,.btn{display:none!important}main.wrap{padding:0;gap:20px}.flow>li,.qa li,.three>div,.con div{break-inside:avoid}.sheet{break-before:page}}
+/* syllabus and lesson plans, version 4 */
+h1 small.after{color:var(--mute);font-size:22px;margin:8px 0 0}
+.con.c2{grid-template-columns:1fr 1fr}
+.at{margin-inline-start:auto;color:var(--mute);font-size:13px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:8px} .steps li{counter-increment:s;padding-inline-start:36px} .steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:1px;width:24px;height:24px;border-radius:50%;background:var(--blue-l);color:var(--blue);font-weight:800;font-size:14px;display:grid;place-items:center}
+.ok{background:var(--pink-l);border-radius:12px;padding:8px 14px}
+.flow>li.brk{border-style:dashed;text-align:center;color:var(--mute);font-weight:700;padding:10px}
+.scroll{overflow-x:auto} table{width:100%;border-collapse:collapse} th,td{text-align:start;padding:11px 14px;border:1px solid var(--line);vertical-align:top} th{background:var(--soft);font-weight:800}
+.rub th:not(:first-child),.rub td:not(:first-child){width:84px;text-align:center}
+ul.plain li{background:var(--soft);border-radius:12px;padding:10px 16px} ul.plain li::before{content:none}
+.apx details{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:12px 16px} .apx summary{cursor:pointer;font-weight:800;color:var(--blue)} .apx details p{margin-top:8px}
+.jump{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px} .jump a{display:flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;font-weight:700} .jump a:hover{border-color:var(--blue);color:var(--blue)} .jump i{flex:none;font-style:normal;font-weight:900;color:var(--blue);width:22px;text-align:center}
+.unit{display:grid;gap:16px} .unit h2{margin:0} .unit .pre{margin:-10px 0 0}
+.unit article{border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;gap:16px;scroll-margin-top:90px} .unit article:target{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-l)}
+.unit h3{display:flex;align-items:center;gap:12px;font-size:23px;margin:0} .unit h3 i{flex:none;width:40px;height:40px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;font-size:18px;display:grid;place-items:center} .unit h3 a:hover{color:var(--blue)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px} .cols b{display:block;margin-bottom:8px;color:var(--blue)}
+.line{display:grid;gap:6px;background:var(--soft);border-radius:14px;padding:14px 18px} .line div{display:flex;gap:12px} .line dt{flex:none;width:92px;font-weight:800} .unit .btn{justify-self:start}
+@media(max-width:700px){.con.c2,.jump,.cols{grid-template-columns:1fr}.unit article{padding:18px}.line div{display:block}.at{margin:0}.rub th:not(:first-child),.rub td:not(:first-child){width:58px;padding:8px 4px;font-size:14px}}
+@media print{.jump,.apx details{break-inside:avoid}.unit article{break-inside:avoid;border-radius:8px}.steps li,tr{break-inside:avoid}}

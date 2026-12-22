@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>מערך שיעור 5: יסודות האוטומציה | ללמוד וללמד</title>
-<meta name="description" content="בונים תהליך שעובד לבד: מישהו ממלא טופס, הפרטים נשמרים בטבלה ואתם מקבלים מייל.">
+<title>מערך שיעור 5: חיפוש, מחקר ובדיקת עובדות | ללמוד וללמד</title>
+<meta name="description" content="עוברים מ״שאלתי את הצ׳אט״ ל״בדקתי״. לומדים לחקור נושא מהר, ולדעת על מה אפשר לסמוך.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=3">
+<link rel="stylesheet" href="/lessons/lesson.css?v=4">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -18,38 +18,40 @@
 </div></header>
 <main class="wrap">
   <section>
-    <span class="tag">חודש 2 · אוטומציה ותוכן</span>
-    <h1><small>מערך שיעור 5 מתוך 12</small>יסודות האוטומציה</h1>
-    <p class="lead">בונים תהליך שעובד לבד: מישהו ממלא טופס, הפרטים נשמרים בטבלה ואתם מקבלים מייל.</p>
-    <dl class="facts"><div><dt>תחום</dt><dd>אוטומציה · תהליכי עבודה</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>אוטומציה מקצה לקצה</dd></div></dl>
-    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
+    <span class="tag">יחידה 2 · עבודה חכמה</span>
+    <h1><small>מערך שיעור 5 מתוך 12</small>חיפוש, מחקר ובדיקת עובדות</h1>
+    <p class="lead">עוברים מ״שאלתי את הצ׳אט״ ל״בדקתי״. לומדים לחקור נושא מהר, ולדעת על מה אפשר לסמוך.</p>
+    <dl class="facts"><div><dt>משך</dt><dd>3 שעות אקדמיות והפסקה</dd></div><div><dt>רמה</dt><dd>מתחילים</dd></div><div><dt>תוצר</dt><dd>דף מחקר מבוסס מקורות</dd></div></dl>
+    <button class="btn btn-s sm print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>מה מפעיל תהליך ומה קורה אחריו</li><li>להוסיף תנאי: אם כך, עושים אחרת</li><li>מה קורה כשמשהו נכשל</li></ul></section>
-  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>טריגר</dt><dd>מה שמפעיל את התהליך.</dd></div><div><dt>תנאי</dt><dd>הבדיקה שמחליטה לאן ממשיכים.</dd></div><div><dt>פעולה</dt><dd>מה שקורה לבד בעקבות הטריגר.</dd></div></dl></section>
+  <section><h2>מטרות</h2><p class="pre">בסוף המפגש התלמיד ידע:</p><ul><li>לנסח שאלת מחקר ממוקדת</li><li>לבדוק טענה בשני מקורות בלתי תלויים</li><li>להפיק דף מחקר שכל נתון בו נבדק</li></ul></section>
+  <section><h2>מה נלמד</h2><ul><li>צ׳אט, חיפוש ומחקר מעמיק: מה ההבדל</li><li>לנסח שאלת מחקר</li><li>לקרוא מקור: מי כתב, מתי ולמה</li><li>הצלבה ושיטת הרמזור</li><li>להציג ממצאים עם מקורות</li></ul></section>
+  <section><h2>מושגים</h2><dl class="con c2"><div><dt>מקור ראשוני</dt><dd>המקום שבו המידע נולד: חוק, מחקר, דוח רשמי.</dd></div><div><dt>הצלבה</dt><dd>בדיקת אותה טענה בשני מקורות שונים.</dd></div><div><dt>מחקר מעמיק</dt><dd>מצב שבו הכלי קורא אתרים רבים וכותב דוח.</dd></div><div><dt>הטיה</dt><dd>נטייה של מקור לצד אחד, לפעמים בגלל אינטרס.</dd></div></dl></section>
   <section class="three">
-    <div><h3>ציוד ומה מביאים</h3><ul><li>חשבון Google</li><li>חשבון בכלי אוטומציה (נשלח קישור מראש)</li><li>תהליך אחד אצלכם שמתחיל בפנייה של לקוח</li></ul></div>
-    <div><h3>כלים נלווים</h3><ul><li>פתקיות בשלושה צבעים: טריגר, תנאי, פעולה</li><li>דף עבודה 5: מפת התהליך</li><li>טופס לדוגמה מוכן</li></ul></div>
-    <div><h3>אמצעים פדגוגיים</h3><ul><li>המחשה בגוף (שרשרת אנושית)</li><li>מיפוי ויזואלי</li><li>למידה מטעויות</li></ul></div>
+    <div><h3>מה מביאים</h3><ul><li>שאלה אחת שמעניינת אתכם באמת</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>Perplexity</li><li>מצב מחקר בכלי הראשי</li><li>דפדפן</li><li>נספח ודף עבודה, בסוף המערך</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>חקר מודרך</li><li>תחרות גילוי טעויות</li><li>שיטת הרמזור</li></ul></div>
   </section>
-  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״מה קורה אצלכם מהרגע שלקוח משאיר פרטים ועד שחוזרים אליו?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> תיאורים שונים, לפעמים ״תלוי״. כותבים כל שלב על הלוח ושואלים: איפה זה נופל?</p><p><b>ממשיכים:</b> מציירים על דף תהליך אחד מהעסק, שלב אחרי שלב.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>טופס, שורה בטבלה, מייל. רואים את זה קורה בזמן אמת.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>כל אוטומציה היא משפט: כש… אם… אז…</li><li>קודם מסדרים את התהליך ידנית, ורק אחר כך מחברים.</li><li>מחברים מול הכיתה: טופס, שורה בטבלה, מייל.</li><li>מוסיפים אדם במקום שבו טעות עולה ביוקר.</li><li>לכל תהליך צריך להיות מישהו שמקבל הודעה כשמשהו נכשל.</li></ul></div></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול ראשון</h3></div><p>כל אחד בונה את אותו תהליך עם הטופס שלו.</p><div class="box game"><b>פעילות: שרשרת אנושית</b><p>כל תלמיד הוא שלב. מעבירים פתק של לקוח מיד ליד לפי התנאים. בסיבוב השני המורה מוציא תלמיד אחד, ורואים מה נשבר.</p></div></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול שני</h3></div><p>מוסיפים תנאי, למשל: פנייה דחופה מקבלת מייל אחר.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>שוברים בכוונה</h3></div><p>שולחים טופס ריק וטלפון שגוי, ומתקנים.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>כמה דקות בשבוע זה חוסך?</p><p><b>סוגרים את השיעור:</b> כל תלמיד קורא את המשפט שלו: ״כש… אם… אז…״</p></li></ol></section>
-  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מה מפעיל את התהליך?</b><span>כיוון: אירוע ברור אחד.</span></li><li><b>מה קורה אם חסר טלפון?</b><span>כיוון: צריך דרך לטפל בזה.</span></li><li><b>איפה חייב להיות אדם?</b><span>כיוון: כסף, תלונות והחלטות חריגות.</span></li><li><b>איך תדעו שזה הפסיק לעבוד?</b><span>כיוון: התראה או בדיקה יומית.</span></li></ul></section>
-  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">אני רוצה להפוך את התהליך הזה לאוטומטי: [תיאור השלבים]. פרק אותו לטריגר, תנאים ופעולות בטבלה. סמן איפה חייב להיות אישור של אדם, ומה עלול להיכשל בכל שלב.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
-  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>רוצים לחבר הכול בבת אחת</b><span>שלושה שלבים בלבד בשיעור.</span></li><li><b>תהליך לא ברור</b><span>חוזרים לפתקיות לפני המחשב.</span></li><li><b>טעות נפוצה</b><span>לבנות אוטומציה לתהליך שעוד לא עובד ידנית.</span></li></ul></section>
-  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>פנייה חדשה מגיעה לטבלה ולמייל בלי שנגעתם.</p></div><div><h3>משימה לבית</h3><p>להפעיל את האוטומציה על 5 פניות אמיתיות ולבדוק שאף אחת לא הלכה לאיבוד.</p></div></section>
-  <section class="sheet"><h2>דף עבודה 5 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>התהליך שבחרתי</b><i></i></div><div class="ln"><b>כש… (טריגר)</b><i></i></div><div class="ln"><b>אם… (תנאי)</b><i></i></div><div class="ln"><b>אז… (פעולה)</b><i></i></div><div class="ln"><b>איפה נשאר אדם</b><i></i></div><div class="ln"><b>מה ניסיתי לשבור ומה קרה</b><i></i></div></section>
-  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
-תודה על מפגש 5: יסודות האוטומציה.
-היום יצאנו עם: אוטומציה מקצה לקצה.
-המשימה לבית: להפעיל את האוטומציה על 5 פניות אמיתיות ולבדוק שאף אחת לא הלכה לאיבוד.
-במפגש הבא: סוכני AI. להביא: משימה שחוזרת לפחות פעם בשבוע; 3 דוגמאות לתוצאה טובה של המשימה.
+  <section><h2>מהלך המפגש</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span><span class="at">דקה <bdi dir="ltr">0–10</bdi></span></div><p><b>חוזרים למשימה (3 דק׳):</b> לשלוח השבוע שלושה מיילים שנכתבו עם התבניות, ולסכם פגישה או שיחה אחת. שני תלמידים מספרים מה קרה.</p><p class="say"><b>המורה שואל:</b> אומר שלוש עובדות על העיר שלנו. אחת המצאתי. איזו, ואיך תוכיחו?</p><p><b>תשובות צפויות ומה עושים איתן:</b> ניחושים, ואז ״נחפש״. שואלים איפה, ומה נחשב הוכחה. האתר הראשון בגוגל? העירייה? שכן?</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">הקניה</span><h3>לחקור כמו שצריך</h3><span class="at">דקה <bdi dir="ltr">10–35</bdi></span></div><ul><li>שאלה טובה היא צרה: לא ״ספר לי על חשמליות״ אלא ״כמה עולה לטעון בבית רכב חשמלי לנסיעה של 1,000 ק״מ בחודש?״</li><li>בצ׳אט רגיל מקבלים ידע כללי. בחיפוש מקבלים קישורים. במחקר מעמיק מקבלים דוח, וגם אותו בודקים.</li><li>שלוש שאלות לכל מקור: מי כתב? מתי? מה יוצא לו מזה?</li><li>קישור הוא לא הוכחה. פותחים ומוודאים שהמשפט באמת שם.</li></ul></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">הדגמה</span><h3>המורה מראה, הכיתה מנחה</h3><span class="at">דקה <bdi dir="ltr">35–50</bdi></span></div><ol class="steps"><li>שואלים שאלה רחבה ואז מצמצמים אותה יחד.</li><li>מריצים ב־Perplexity ופותחים שני מקורות.</li><li>מחפשים בעמוד את הנתון שהוצג. נמצא, דומה או לא קיים.</li><li>מבקשים: ״אילו מקורות חולקים על זה?״</li></ol></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">תרגול</span><h3>ציד הטעות</h3><span class="at">דקה <bdi dir="ltr">50–75</bdi></span></div><ol class="steps"><li>קוראים את קטע המקור ואת ״הסיכום של AI״ שבנספח.</li><li>מוצאים את שלוש הטעויות שהוכנסו בכוונה.</li><li>מסבירים איזו מהן מסוכנת ביותר ולמה.</li><li>הזוג הראשון שמוכיח מהטקסט מנצח.</li></ol><p class="ok"><b>סימן להצלחה:</b> שלוש הטעויות נמצאו, עם ציטוט מהמקור.</p></li><li class="brk">הפסקה · 15 דקות</li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">הקניה</span><h3>שיטת הרמזור</h3><span class="at">דקה <bdi dir="ltr">90–110</bdi></span></div><ul><li>ירוק: נמצא במקור אמין, מילה במילה או במספר מדויק.</li><li>צהוב: נכון בערך, ישן, או ממקור אחד בלבד.</li><li>אדום: לא נמצא. מוחקים או כותבים ״לא נמצא״.</li><li>בריאות, כסף וחוק: תמיד מקור רשמי ואיש מקצוע.</li><li>מבנה הדף: שאלה, תשובה בשלוש שורות, ממצאים, מקורות, מה לא יודעים.</li></ul></li><li><div class="stage"><span class="min"><b>30</b> דק׳</span><span class="ph p1">תרגול</span><h3>דף המחקר שלי</h3><span class="at">דקה <bdi dir="ltr">110–140</bdi></span></div><ol class="steps"><li>מנסחים שאלה ומקבלים אישור מהמורה שהיא צרה.</li><li>חוקרים בשני כלים.</li><li>מסמנים כל נתון ברמזור ומתקנים.</li><li>כותבים את הדף לפי המבנה ומצרפים קישורים.</li></ol><p class="ok"><b>סימן להצלחה:</b> אין נתון אדום בדף, ולפחות שני מקורות נפתחו ונבדקו.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span><span class="at">דקה <bdi dir="ltr">140–150</bdi></span></div><p>כל אחד: ״מה כמעט האמנתי לו היום״.</p><p><b>משימה לבית:</b> לבדוק ברמזור שמועה אחת שקיבלתם בוואטסאפ.</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מאיפה אתה יודע?</b><span>כיוון: השאלה שחוזרת בכל המפגש.</span></li><li><b>מה עושים כשמקורות סותרים?</b><span>כיוון: מציגים את שניהם ומחפשים מקור ראשוני.</span></li><li><b>למה התאריך חשוב?</b><span>כיוון: מחירים, חוקים ונתונים משתנים.</span></li><li><b>מתי מפסיקים לחפש?</b><span>כיוון: כשיש מספיק כדי להחליט.</span></li></ul></section>
+  <section><h2>בקשה מוכנה לתרגול</h2><blockquote id="prompt">שאלת המחקר שלי: [שאלה צרה], כדי להחליט [החלטה]. חפש מקורות, תן לכל טענה קישור ותאריך, הפרד בין עובדה להערכה, וכתוב במפורש מה לא מצאת.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>שאלה רחבה מדי</b><span>משלימים: ״אני רוצה לדעת… כדי להחליט…״</span></li><li><b>אמון בקישור בלי לפתוח</b><span>מבקשים להראות את המשפט על המסך.</span></li><li><b>מקורות באנגלית</b><span>מבקשים תרגום ומוודאים את המספרים במקור.</span></li></ul></section>
+  <section><h2>התאמה לתלמידים</h2><ul class="qa"><li><b>מתקדם מהר</b><span>להריץ אותה שאלה במחקר מעמיק, ולסמן מה הדוח פספס.</span></li><li><b>כיתה גדולה, עד 10</b><span>תרגול בזוגות. חלק מהתוצרים מוצגים.</span></li><li><b>כיתה קטנה, 3–5</b><span>כל אחד עובד על המשימה שלו ומקבל תיקון אישי.</span></li><li><b>אחד על אחד</b><span>מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.</span></li></ul></section>
+  <section><h2>הערכה</h2><p class="pre">המורה מסמן לכל תלמיד בסוף המפגש.</p><div class="scroll"><table class="rub"><tr><th>מה בודקים</th><th>לבד</th><th>בעזרה</th><th>עוד לא</th></tr><tr><td>שאלה צרה</td><td></td><td></td><td></td></tr><tr><td>שני מקורות בלתי תלויים</td><td></td><td></td><td></td></tr><tr><td>כל נתון סומן</td><td></td><td></td><td></td></tr></table></div></section>
+  <section class="apx"><h2>נספח: ציד הטעות (הטקסט בדוי)</h2><ul class=plain><li>המקור: ״ספריית השכונה נפתחה ב־2019. היא פתוחה 5 ימים בשבוע, ובימי חמישי עד 20:00. ההרשמה חינם לתושבי העיר, ולאחרים עולה 40 ש״ח בשנה. אפשר לשאול עד 4 ספרים ל־3 שבועות.״</li><li>הסיכום של AI: ״הספרייה נפתחה ב־2019 ופתוחה 6 ימים בשבוע. ההרשמה חינם לכולם. אפשר לשאול עד 4 ספרים לחודש.״</li></ul><details><summary>תשובות למורה</summary><p>הטעויות הן 6 ימים במקום 5, חינם לכולם במקום לתושבי העיר, וחודש במקום 3 שבועות.</p></details></section>
+  <section class="sheet"><h2>דף עבודה 5 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>שאלת המחקר</b><i></i></div><div class="ln"><b>מקור 1: מי, מתי, מה כתוב</b><i></i></div><div class="ln"><b>מקור 2: מי, מתי, מה כתוב</b><i></i></div><div class="ln"><b>ירוק, צהוב, אדום</b><i></i></div><div class="ln"><b>התשובה בשלוש שורות</b><i></i></div><div class="ln"><b>מה עדיין לא ידוע</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי המפגש</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 5: חיפוש, מחקר ובדיקת עובדות.
+יצאנו עם: דף מחקר מבוסס מקורות.
+המשימה לבית: לבדוק ברמזור שמועה אחת שקיבלתם בוואטסאפ.
+במפגש הבא: עבודה עם מסמכים ובסיס ידע. להביא: 3 מסמכים על אותו נושא, שמותר לכם להעלות; לדוגמה: חוברת, נהלים, מצגת.
 נתקעתם? כתבו לי.
 אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
-  <div class="end"><a class="btn btn-s" href="/lessons/4/">→ שיעור 4</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/6/">שיעור 6 ←</a></div>
+  <div class="end"><a class="btn btn-s" href="/lessons/4/">→ מפגש 4</a><a class="btn btn-p" href="/syllabus/#lesson-5">לסילבוס</a><a class="btn btn-s" href="/lessons/6/">מפגש 6 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.print').forEach(b=>b.onclick=()=>print());
 document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
   try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>

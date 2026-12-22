@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>מערך שיעור 7: וואטסאפ עסקי | ללמוד וללמד</title>
-<meta name="description" content="מתכננים איך העסק עונה בוואטסאפ: מי עונה למה, מה אוטומטי ומתי עוברים לאדם.">
+<title>מערך שיעור 7: טבלאות ונתונים בלי פחד | ללמוד וללמד</title>
+<meta name="description" content="לא צריך להיות אנשי אקסל. לומדים לתת ל־AI טבלה, לנקות אותה, לשאול שאלה ולבדוק שהמספר נכון.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=3">
+<link rel="stylesheet" href="/lessons/lesson.css?v=4">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -18,38 +18,40 @@
 </div></header>
 <main class="wrap">
   <section>
-    <span class="tag">חודש 2 · אוטומציה ותוכן</span>
-    <h1><small>מערך שיעור 7 מתוך 12</small>וואטסאפ עסקי</h1>
-    <p class="lead">מתכננים איך העסק עונה בוואטסאפ: מי עונה למה, מה אוטומטי ומתי עוברים לאדם.</p>
-    <dl class="facts"><div><dt>תחום</dt><dd>שירות לקוחות · וואטסאפ</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>תרשים ותסריט מענה</dd></div></dl>
-    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
+    <span class="tag">יחידה 2 · עבודה חכמה</span>
+    <h1><small>מערך שיעור 7 מתוך 12</small>טבלאות ונתונים בלי פחד</h1>
+    <p class="lead">לא צריך להיות אנשי אקסל. לומדים לתת ל־AI טבלה, לנקות אותה, לשאול שאלה ולבדוק שהמספר נכון.</p>
+    <dl class="facts"><div><dt>משך</dt><dd>3 שעות אקדמיות והפסקה</dd></div><div><dt>רמה</dt><dd>מתחילים</dd></div><div><dt>תוצר</dt><dd>סיכום נתונים עם גרף אחד ומסקנה</dd></div></dl>
+    <button class="btn btn-s sm print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>למיין פניות לפי סוג ולנתב לאדם הנכון</li><li>לכתוב תשובות מוכנות שנשמעות אנושיות</li><li>את כללי וואטסאפ: הסכמה של הלקוח, חלון של 24 שעות ותבניות</li></ul></section>
-  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>ניתוב</dt><dd>העברת הפנייה לאדם הנכון.</dd></div><div><dt>חלון 24 שעות</dt><dd>הזמן מההודעה האחרונה של הלקוח שבו אפשר לענות לו בחופשיות דרך המערכת העסקית.</dd></div><div><dt>תבנית</dt><dd>הודעה שאושרה מראש, לפנייה ללקוח אחרי שהחלון נסגר.</dd></div></dl></section>
+  <section><h2>מטרות</h2><p class="pre">בסוף המפגש התלמיד ידע:</p><ul><li>לזהות ארבע בעיות נפוצות בטבלה</li><li>לקבל תשובה מספרית ולאמת אותה</li><li>להציג ממצא בגרף ובמשפט אחד</li></ul></section>
+  <section><h2>מה נלמד</h2><ul><li>איך נראית טבלה טובה</li><li>ניקוי: כפילויות, תאריכים, תאים ריקים וחריגים</li><li>לשאול שאלה עסקית במילים</li><li>לבחור גרף מתאים</li><li>בדיקה ידנית של מספר אחד</li></ul></section>
+  <section><h2>מושגים</h2><dl class="con c2"><div><dt>שורה ועמודה</dt><dd>שורה היא מקרה אחד. עמודה היא סוג מידע אחד.</dd></div><div><dt>נתון חריג</dt><dd>מספר שלא מתאים לשאר. לפעמים טעות ולפעמים הסיפור.</dd></div><div><dt>מדד</dt><dd>מספר אחד שעוקבים אחריו.</dd></div><div><dt>נוסחה</dt><dd>חישוב שהגיליון עושה לבד.</dd></div></dl></section>
   <section class="three">
-    <div><h3>ציוד ומה מביאים</h3><ul><li>20 פניות אחרונות מלקוחות, בלי שמות וטלפונים</li><li>WhatsApp Business בטלפון, אם יש</li></ul></div>
-    <div><h3>כלים נלווים</h3><ul><li>20 כרטיסיות של פניות לדוגמה</li><li>דף עבודה 7: תרשים מענה</li><li>מרכזייה עם עסק לדוגמה, להדגמה</li></ul></div>
-    <div><h3>אמצעים פדגוגיים</h3><ul><li>משחק תפקידים</li><li>מיון כרטיסיות</li><li>ניתוח מקרים אמיתיים</li></ul></div>
+    <div><h3>מה מביאים</h3><ul><li>טבלה קטנה משלכם, בלי שמות וטלפונים. לא חובה</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>Google Sheets או Excel</li><li>הכלי הראשי</li><li>נספח ודף עבודה, בסוף המערך</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>פתרון תעלומה</li><li>חשיבה בקול</li><li>מבחן 10 השניות</li></ul></div>
   </section>
-  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״מתי בפעם האחרונה חיכיתם לתשובה מעסק והתייאשתם? מה הרגשתם?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> כעס, זלזול, עברנו למתחרה. מסקנה: זמן התשובה הוא חלק מהשירות.</p><p><b>ממשיכים:</b> כמה זמן לקוח מחכה אצלכם לתשובה?</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>מיון</h3></div><p>ממיינים את 20 הפניות ל־4–5 סוגים.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>מרכזייה אמיתית עם עסק לדוגמה: פנייה נכנסת, מועברת ונענית.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>רוב הפניות שייכות לכמה סוגים שחוזרים על עצמם.</li><li>לכל סוג: מי אחראי, מה עונים ותוך כמה זמן.</li><li>תשובה מוכנה היא בסיס. תמיד מוסיפים שם ופרט אישי.</li><li>כללי וואטסאפ: פונים רק למי שהסכים, ומכבדים בקשה להפסיק.</li><li>לקוח כועס עובר תמיד לאדם.</li></ul></div></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול</h3></div><p>מציירים תרשים מענה וכותבים תשובה מוכנה לכל סוג.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>משחק תפקידים</h3></div><p>אחד לקוח, אחד עסק. בודקים איפה התסריט נתקע.</p><div class="box game"><b>פעילות: הלקוח הקשה</b><p>תלמיד אחד מקבל כרטיס סודי: לקוח כועס, לקוח מבולבל או לקוח ממהר. השני עונה לפי התסריט. הכיתה מסמנת איפה התסריט לא הספיק.</p></div></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>מה נשאר לאדם ומה אוטומטי.</p><p><b>סוגרים את השיעור:</b> כל תלמיד מקריא תשובה מוכנה אחת, והכיתה אומרת אם היא נשמעת אנושית.</p></li></ol></section>
-  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מי אחראי לפנייה הזאת?</b><span>כיוון: שם אחד, לא ״כולנו״.</span></li><li><b>מה הלקוח רוצה באמת?</b><span>כיוון: לפעמים תשובה, לפעמים הקשבה.</span></li><li><b>מתי בוט מזיק?</b><span>כיוון: כשהלקוח כועס או כשהמקרה מיוחד.</span></li><li><b>איך מודדים שירות?</b><span>כיוון: זמן לתשובה ראשונה, וכמה פניות נסגרו.</span></li></ul></section>
-  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">אלה 20 פניות מלקוחות של [סוג העסק]: [הפניות]. מיין אותן לסוגים, ספור כמה יש מכל סוג, וכתוב לכל סוג תשובה של עד 3 שורות. סמן אילו פניות חייבות להגיע לאדם.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
-  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>תשובות רובוטיות</b><span>קוראים בקול. אם לא הייתם אומרים את זה, משכתבים.</span></li><li><b>יותר מדי סוגים</b><span>מאחדים עד שנשארים חמישה.</span></li><li><b>טעות נפוצה</b><span>בוט בלי דרך להגיע לאדם.</span></li></ul></section>
-  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>לכל סוג פנייה יש תשובה ואחראי.</p></div><div><h3>משימה לבית</h3><p>להכניס 3 תשובות מוכנות לוואטסאפ ולמדוד זמן תגובה במשך שבוע.</p></div></section>
-  <section class="sheet"><h2>דף עבודה 7 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>סוגי הפניות אצלי</b><i></i></div><div class="ln"><b>מי אחראי לכל סוג</b><i></i></div><div class="ln"><b>תשובה מוכנה 1</b><i></i></div><div class="ln"><b>תשובה מוכנה 2</b><i></i></div><div class="ln"><b>מתי עובר לאדם</b><i></i></div><div class="ln"><b>היעד שלי לזמן תגובה</b><i></i></div></section>
-  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
-תודה על מפגש 7: וואטסאפ עסקי.
-היום יצאנו עם: תרשים ותסריט מענה.
-המשימה לבית: להכניס 3 תשובות מוכנות לוואטסאפ ולמדוד זמן תגובה במשך שבוע.
-במפגש הבא: וידאו ותוכן שיווקי. להביא: טלפון טעון עם מקום פנוי; אפליקציית עריכה מותקנת (נשלח קישור); נושא אחד שלקוחות תמיד שואלים עליו.
+  <section><h2>מהלך המפגש</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span><span class="at">דקה <bdi dir="ltr">0–10</bdi></span></div><p><b>חוזרים למשימה (3 דק׳):</b> להוסיף למחברת שני מקורות ולתת לאדם נוסף לשאול אותה שלוש שאלות. שני תלמידים מספרים מה קרה.</p><p class="say"><b>המורה שואל:</b> בעל מאפייה אומר: ״החודש מכרתי ב־10,300 שקלים!״ אתם מאמינים?</p><p><b>תשובות צפויות ומה עושים איתן:</b> ״תלוי״, ״צריך לראות״. מחלקים את הטבלה מהנספח. בסוף המפגש יתברר שהמספר האמיתי הוא 2,050.</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">הקניה</span><h3>קודם מנקים</h3><span class="at">דקה <bdi dir="ltr">10–35</bdi></span></div><ul><li>טבלה טובה: כותרת אחת לכל עמודה, מקרה אחד בכל שורה, בלי תאים ממוזגים.</li><li>ארבע בעיות: שורה כפולה, תאריך בצורות שונות, תא ריק ומספר לא הגיוני.</li><li>לא מוחקים מיד. קודם מבקשים: ״תאר מה נראה לא תקין. אל תשנה כלום״.</li><li>עובדים תמיד על עותק. המקור נשמר.</li></ul></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">הדגמה</span><h3>המורה מראה, הכיתה מנחה</h3><span class="at">דקה <bdi dir="ltr">35–50</bdi></span></div><ol class="steps"><li>מעלים את טבלת המאפייה ומבקשים רשימת בעיות בלבד.</li><li>מחליטים יחד על כל תיקון: האם 9,000 הוא טעות הקלדה? עשר עוגות במחיר 90.</li><li>מבקשים טבלה נקייה וסכום כולל.</li><li>בודקים את הסכום במחשבון.</li></ol></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">תרגול</span><h3>תעלומת המאפייה</h3><span class="at">דקה <bdi dir="ltr">50–75</bdi></span></div><ol class="steps"><li>כל זוג מנקה את הטבלה בעזרת AI.</li><li>רושמים כל שינוי: מה היה, מה עכשיו ולמה.</li><li>משלימים את הכמות החסרה לפי המחיר ליחידה.</li><li>מגיעים לסכום ומשווים עם זוג אחר.</li></ol><p class="ok"><b>סימן להצלחה:</b> הסכום הנקי הוא 2,050 ויש יומן שינויים.</p></li><li class="brk">הפסקה · 15 דקות</li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">הקניה</span><h3>לשאול ולהראות</h3><span class="at">דקה <bdi dir="ltr">90–110</bdi></span></div><ul><li>שאלה טובה מובילה להחלטה: ״איזה מוצר כדאי לקדם?״</li><li>קו מראה שינוי בזמן. עמודות משוות. עוגה מתאימה לשניים או שלושה חלקים בלבד.</li><li>כותרת הגרף היא המסקנה: ״עוגות הביאו 70% מההכנסות״.</li><li>מבקשים מהכלי להראות איך חישב. אם אי אפשר להסביר, לא מציגים.</li></ul></li><li><div class="stage"><span class="min"><b>30</b> דק׳</span><span class="ph p1">תרגול</span><h3>מהנתון להחלטה</h3><span class="at">דקה <bdi dir="ltr">110–140</bdi></span></div><ol class="steps"><li>שואלים את הטבלה הנקייה איזה מוצר מוביל ובכמה.</li><li>מחשבים ידנית מוצר אחד.</li><li>בונים גרף אחד עם כותרת שהיא מסקנה.</li><li>מי שהביא נתונים משלו חוזר על התהליך איתם.</li></ol><p class="ok"><b>סימן להצלחה:</b> גרף אחד שמובן תוך 10 שניות, ומספר אחד שנבדק ידנית.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span><span class="at">דקה <bdi dir="ltr">140–150</bdi></span></div><p>כל זוג: ״לפי הנתונים, הייתי מציע למאפייה…״</p><p><b>משימה לבית:</b> לאסוף נתון אחד מהחיים במשך שבוע, למשל הוצאות, ולהציג אותו בגרף אחד.</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מה הטעות ששינתה הכי הרבה?</b><span>כיוון: מספר אחד עם אפס מיותר.</span></li><li><b>מתי חריג הוא לא טעות?</b><span>כיוון: הזמנה גדולה אמיתית, חג, תקלה.</span></li><li><b>איזו החלטה הגרף משרת?</b><span>כיוון: אם אין החלטה, לא צריך גרף.</span></li><li><b>למה לבדוק ידנית?</b><span>כיוון: כדי לדעת שהכלי הבין את השאלה.</span></li></ul></section>
+  <section><h2>בקשה מוכנה לתרגול</h2><blockquote id="prompt">הנה טבלה. שלב א׳: כתוב רק מה נראה לא תקין (כפילויות, תאריכים, תאים ריקים, מספרים חריגים). אל תשנה כלום. חכה לאישור שלי לפני כל תיקון.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>פחד ממספרים</b><span>מתחילים משאלה של כן או לא על הטבלה.</span></li><li><b>גרף עמוס</b><span>מוחקים עד שנשאר רעיון אחד.</span></li><li><b>תיקון בלי תיעוד</b><span>אין תיקון בלי שורה ביומן השינויים.</span></li></ul></section>
+  <section><h2>התאמה לתלמידים</h2><ul class="qa"><li><b>מתקדם מהר</b><span>לבקש מהכלי נוסחה ל־Sheets שמחשבת סכום לכל מוצר, ולהפעיל אותה.</span></li><li><b>כיתה גדולה, עד 10</b><span>תרגול בזוגות. חלק מהתוצרים מוצגים.</span></li><li><b>כיתה קטנה, 3–5</b><span>כל אחד עובד על המשימה שלו ומקבל תיקון אישי.</span></li><li><b>אחד על אחד</b><span>מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.</span></li></ul></section>
+  <section><h2>הערכה</h2><p class="pre">המורה מסמן לכל תלמיד בסוף המפגש.</p><div class="scroll"><table class="rub"><tr><th>מה בודקים</th><th>לבד</th><th>בעזרה</th><th>עוד לא</th></tr><tr><td>כל ארבע הבעיות זוהו</td><td></td><td></td><td></td></tr><tr><td>הסכום נבדק ידנית</td><td></td><td></td><td></td></tr><tr><td>כותרת הגרף היא מסקנה</td><td></td><td></td><td></td></tr></table></div></section>
+  <section class="apx"><h2>נספח: טבלת המאפייה (נתונים בדויים)</h2><div class="scroll"><table><tr><th>תאריך</th><th>מוצר</th><th>כמות</th><th>סכום</th></tr><tr><td>1.11</td><td>עוגה</td><td>2</td><td>180 ש״ח</td></tr><tr><td>2/11</td><td>עוגיות</td><td>5</td><td>150 ש״ח</td></tr><tr><td>2/11</td><td>עוגיות</td><td>5</td><td>150 ש״ח</td></tr><tr><td>3.11</td><td>עוגה</td><td>1</td><td>90 ש״ח</td></tr><tr><td>4 בנובמבר</td><td>עוגה</td><td>3</td><td>270 ש״ח</td></tr><tr><td>5.11</td><td>קינוח</td><td></td><td>240 ש״ח</td></tr><tr><td>6.11</td><td>עוגיות</td><td>2</td><td>60 ש״ח</td></tr><tr><td>7.11</td><td>עוגה</td><td>10</td><td>9,000 ש״ח</td></tr><tr><td>8.11</td><td>קינוח</td><td>2</td><td>160 ש״ח</td></tr></table></div><details><summary>תשובות למורה</summary><p>שורה כפולה, תאריכים לא אחידים, כמות חסרה (3 קינוחים במחיר 80), ו־9,000 במקום 900. סכום נקי: 2,050. עוגות 1,440, עוגיות 210, קינוחים 400.</p></details></section>
+  <section class="sheet"><h2>דף עבודה 7 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>השאלה שלי</b><i></i></div><div class="ln"><b>הבעיות שמצאתי</b><i></i></div><div class="ln"><b>יומן שינויים</b><i></i></div><div class="ln"><b>הסכום לפני ואחרי</b><i></i></div><div class="ln"><b>החישוב הידני</b><i></i></div><div class="ln"><b>המסקנה במשפט</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי המפגש</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 7: טבלאות ונתונים בלי פחד.
+יצאנו עם: סיכום נתונים עם גרף אחד ומסקנה.
+המשימה לבית: לאסוף נתון אחד מהחיים במשך שבוע, למשל הוצאות, ולהציג אותו בגרף אחד.
+במפגש הבא: מצגות ועיצוב. להביא: דף המחקר או סיכום הנתונים שלכם.
 נתקעתם? כתבו לי.
 אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
-  <div class="end"><a class="btn btn-s" href="/lessons/6/">→ שיעור 6</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/8/">שיעור 8 ←</a></div>
+  <div class="end"><a class="btn btn-s" href="/lessons/6/">→ מפגש 6</a><a class="btn btn-p" href="/syllabus/#lesson-7">לסילבוס</a><a class="btn btn-s" href="/lessons/8/">מפגש 8 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.print').forEach(b=>b.onclick=()=>print());
 document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
   try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>

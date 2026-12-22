@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>מערך שיעור 6: סוכני AI | ללמוד וללמד</title>
-<meta name="description" content="סוכן הוא עוזר שמקבל משימה, מבצע כמה צעדים ומחזיר תוצאה. בונים אחד למשימה שאתם עושים שוב ושוב.">
+<title>מערך שיעור 6: עבודה עם מסמכים ובסיס ידע | ללמוד וללמד</title>
+<meta name="description" content="במקום לחפש בעשרה קבצים, שואלים אותם. בונים מחברת שעונה רק מתוך החומר שלכם ומראה מאיפה.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=3">
+<link rel="stylesheet" href="/lessons/lesson.css?v=4">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -18,38 +18,40 @@
 </div></header>
 <main class="wrap">
   <section>
-    <span class="tag">חודש 2 · אוטומציה ותוכן</span>
-    <h1><small>מערך שיעור 6 מתוך 12</small>סוכני AI</h1>
-    <p class="lead">סוכן הוא עוזר שמקבל משימה, מבצע כמה צעדים ומחזיר תוצאה. בונים אחד למשימה שאתם עושים שוב ושוב.</p>
-    <dl class="facts"><div><dt>תחום</dt><dd>סוכני AI · ניהול עבודה</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>סוכן לתהליך חוזר</dd></div></dl>
-    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
+    <span class="tag">יחידה 2 · עבודה חכמה</span>
+    <h1><small>מערך שיעור 6 מתוך 12</small>עבודה עם מסמכים ובסיס ידע</h1>
+    <p class="lead">במקום לחפש בעשרה קבצים, שואלים אותם. בונים מחברת שעונה רק מתוך החומר שלכם ומראה מאיפה.</p>
+    <dl class="facts"><div><dt>משך</dt><dd>3 שעות אקדמיות והפסקה</dd></div><div><dt>רמה</dt><dd>מתחילים</dd></div><div><dt>תוצר</dt><dd>מחברת ידע שעונה מתוך המסמכים שלי</dd></div></dl>
+    <button class="btn btn-s sm print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>לפרק משימה לצעדים ברורים</li><li>לכתוב לסוכן הוראות וגבולות</li><li>לבדוק את העבודה שלו כמו שבודקים עובד חדש</li></ul></section>
-  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>סוכן</dt><dd>AI שמבצע משימה בכמה צעדים לפי הוראות.</dd></div><div><dt>הרשאה</dt><dd>מה הסוכן יכול לראות ולעשות.</dd></div><div><dt>בקרת איכות</dt><dd>בדיקת התוצאה מול דוגמה טובה.</dd></div></dl></section>
+  <section><h2>מטרות</h2><p class="pre">בסוף המפגש התלמיד ידע:</p><ul><li>לבנות מחברת עם שלושה מקורות לפחות</li><li>לשאול שאלות ולאמת את ההפניה</li><li>להפיק מהחומר תוצר חדש</li></ul></section>
+  <section><h2>מה נלמד</h2><ul><li>להעלות PDF, מסמך וקישור</li><li>לשאול שאלות ולקבל הפניה למקור</li><li>להשוות בין מסמכים</li><li>להפוך חומר למדריך, שאלות או תרגול</li><li>מה מותר להעלות ועם מי משתפים</li></ul></section>
+  <section><h2>מושגים</h2><dl class="con c2"><div><dt>בסיס ידע</dt><dd>אוסף מקורות שהכלי עונה מתוכו.</dd></div><div><dt>הפניה</dt><dd>סימון שמראה מאיזה מקום במקור נלקחה התשובה.</dd></div><div><dt>פרויקט</dt><dd>תיקייה בתוך הצ׳אט עם קבצים והוראות קבועות.</dd></div><div><dt>הרשאה</dt><dd>מי יכול לראות את החומר.</dd></div></dl></section>
   <section class="three">
-    <div><h3>ציוד ומה מביאים</h3><ul><li>משימה שחוזרת לפחות פעם בשבוע</li><li>3 דוגמאות לתוצאה טובה של המשימה</li></ul></div>
-    <div><h3>כלים נלווים</h3><ul><li>כרטיס סוכן, מודפס</li><li>דף עבודה 6: מחוון ציון</li><li>שלוש דוגמאות של סיכום פגישה</li></ul></div>
-    <div><h3>אמצעים פדגוגיים</h3><ul><li>אנלוגיה מעולם הניהול</li><li>משוב לפי מחוון</li><li>הדרגתיות: עוזר, מציע, מבצע</li></ul></div>
+    <div><h3>מה מביאים</h3><ul><li>3 מסמכים על אותו נושא, שמותר לכם להעלות</li><li>לדוגמה: חוברת, נהלים, מצגת</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>NotebookLM (Gemini Notebook)</li><li>פרויקטים ב־Claude או ב־ChatGPT</li><li>נספח ודף עבודה, בסוף המערך</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>הדגמה מודרכת</li><li>למידה בזוגות</li><li>בניית שאלון זה לזה</li></ul></div>
   </section>
-  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״מחר מגיע עובד חדש. הוא חרוץ, מהיר, ולא מכיר אתכם בכלל. מה תכתבו לו?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> מה לעשות, איך נראית עבודה טובה, מה אסור ואת מי שואלים. זה בדיוק כרטיס סוכן.</p><p><b>ממשיכים:</b> מה הייתם נותנים לעובד חדש ביום הראשון?</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>סוכן שמכין סיכום פגישה ורשימת משימות.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>צ׳אט עונה. סוכן עובד לפי צעדים.</li><li>כרטיס סוכן: מטרה, צעדים, דוגמה טובה, איסורים, מתי לעצור.</li><li>מתחילים בהרשאה הקטנה ביותר: לקרוא ולהציע.</li><li>בודקים שלוש הרצות לפני שסומכים.</li><li>האחריות נשארת אצל האדם.</li></ul></div></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תכנון</h3></div><p>כותבים כרטיס סוכן: מטרה, צעדים, מה אסור, מתי לעצור ולשאול.</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול</h3></div><p>בונים את הסוכן ומריצים אותו על דוגמה ראשונה.</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>בקרת איכות</h3></div><p>מריצים על עוד 2 דוגמאות, נותנים ציון ומתקנים את ההוראות.</p><div class="box game"><b>פעילות: ועדת קבלה</b><p>הכיתה היא ועדת קבלה לסוכן. כל תוצר מקבל ציון 1–5 בדיוק, בשלמות ובטון, ומחליטים: מתקבל, ניסיון או לא.</p></div></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>איזו החלטה תמיד נשארת אצלכם?</p><p><b>סוגרים את השיעור:</b> סבב: את איזו משימה הסוכן לוקח ממני, ומה אעשה בזמן שהתפנה?</p></li></ol></section>
-  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מה הסוכן לא יודע?</b><span>כיוון: ידע שנמצא רק בראש שלכם.</span></li><li><b>מה הנזק הכי גדול שהוא יכול לעשות?</b><span>כיוון: לפי זה קובעים הרשאות.</span></li><li><b>איך נראית תוצאה טובה?</b><span>כיוון: מראים דוגמה, לא מתארים.</span></li><li><b>איזו החלטה לא תתנו לו?</b><span>כיוון: אין תשובה אחת. דורשים נימוק.</span></li></ul></section>
-  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">אתה הסוכן שלי למשימה: [שם המשימה]. הצעדים: 1… 2… 3… כך נראית תוצאה טובה: [דוגמה]. אסור לך: לשלוח הודעות, למחוק או להמציא נתונים. אם משהו לא ברור, עצור ושאל. בסוף, בדוק את עצמך מול הדוגמה.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
-  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>הוראות כלליות מדי</b><span>מבקשים מתלמיד אחר לבצע לפיהן, ורואים איפה נתקע.</span></li><li><b>אמון מהיר מדי</b><span>דורשים שלוש הרצות עם ציון.</span></li><li><b>טעות נפוצה</b><span>לתת לסוכן הרשאה לשלוח או למחוק כבר ביום הראשון.</span></li></ul></section>
-  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>3 הרצות ברצף נתנו תוצאה שהייתם שולחים.</p></div><div><h3>משימה לבית</h3><p>להפעיל את הסוכן שבוע שלם ולרשום כל תיקון שעשיתם.</p></div></section>
-  <section class="sheet"><h2>דף עבודה 6 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>שם הסוכן והמטרה</b><i></i></div><div class="ln"><b>הצעדים</b><i></i></div><div class="ln"><b>דוגמה לתוצאה טובה</b><i></i></div><div class="ln"><b>אסור לו</b><i></i></div><div class="ln"><b>מתי הוא עוצר ושואל</b><i></i></div><div class="ln"><b>ציון בשלוש הרצות</b><i></i></div></section>
-  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
-תודה על מפגש 6: סוכני AI.
-היום יצאנו עם: סוכן לתהליך חוזר.
-המשימה לבית: להפעיל את הסוכן שבוע שלם ולרשום כל תיקון שעשיתם.
-במפגש הבא: וואטסאפ עסקי. להביא: 20 פניות אחרונות מלקוחות, בלי שמות וטלפונים; WhatsApp Business בטלפון, אם יש.
+  <section><h2>מהלך המפגש</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span><span class="at">דקה <bdi dir="ltr">0–10</bdi></span></div><p><b>חוזרים למשימה (3 דק׳):</b> לבדוק ברמזור שמועה אחת שקיבלתם בוואטסאפ. שני תלמידים מספרים מה קרה.</p><p class="say"><b>המורה שואל:</b> איפה כתוב אצלכם מה עושים כשעובד חולה? כמה זמן ייקח למצוא?</p><p><b>תשובות צפויות ומה עושים איתן:</b> ״במייל ישן״, ״שואלים את דנה״. שואלים: ומה אם דנה בחופש? מכאן הצורך במקום אחד שעונה.</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">הקניה</span><h3>לשאול את המסמכים</h3><span class="at">דקה <bdi dir="ltr">10–35</bdi></span></div><ul><li>בצ׳אט רגיל התשובה מגיעה מהידע הכללי. במחברת היא נבנית מהמקורות שהעליתם.</li><li>לכן קודם בוחרים מקורות טובים. מסמך ישן ייתן תשובה ישנה.</li><li>כל תשובה מגיעה עם הפניה. לוחצים ובודקים.</li><li>שאלות שעובדות: מה ההבדל בין שני המסמכים? מה חסר? מה דורש החלטה? מה סותר?</li></ul></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">הדגמה</span><h3>המורה מראה, הכיתה מנחה</h3><span class="at">דקה <bdi dir="ltr">35–50</bdi></span></div><ol class="steps"><li>פותחים מחברת חדשה ומעלים שני מסמכים על אותו נושא.</li><li>שואלים שאלה שהתשובה עליה קיימת. לוחצים על ההפניה.</li><li>שואלים שאלה שהתשובה עליה לא קיימת, ובודקים אם הכלי אומר זאת.</li><li>מבקשים דף הסבר של עמוד אחד לעובד חדש.</li></ol></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">תרגול</span><h3>המחברת הראשונה</h3><span class="at">דקה <bdi dir="ltr">50–75</bdi></span></div><ol class="steps"><li>מעלים שלושה מקורות.</li><li>כותבים חמש שאלות שאתם כבר יודעים את התשובה עליהן.</li><li>שואלים ומסמנים: נכון, חלקי, שגוי.</li><li>פותחים את ההפניה בכל תשובה.</li></ol><p class="ok"><b>סימן להצלחה:</b> ארבע מתוך חמש נכונות, וכל הפניה נבדקה.</p></li><li class="brk">הפסקה · 15 דקות</li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">הקניה</span><h3>מחומר לתוצר, ובזהירות</h3><span class="at">דקה <bdi dir="ltr">90–110</bdi></span></div><ul><li>מאותו חומר אפשר להפיק: דף הסבר, שאלות נפוצות, מבחן קצר, לוח זמנים, תסריט הדרכה.</li><li>לפני שמעלים: האם זה שלי? יש בזה שמות? מותר לי לשתף?</li><li>חומר עם זכויות יוצרים: לשימוש לימודי אישי, לא להפצה.</li><li>מסמך מתעדכן? מחליפים את המקור ורושמים תאריך.</li></ul></li><li><div class="stage"><span class="min"><b>30</b> דק׳</span><span class="ph p1">תרגול</span><h3>תוצר מהחומר</h3><span class="at">דקה <bdi dir="ltr">110–140</bdi></span></div><ol class="steps"><li>בוחרים קהל: עובד חדש, תלמיד, לקוח או הורה.</li><li>מפיקים דף הסבר ושש שאלות בדיקה.</li><li>השותף עונה על השאלות לפי הדף בלבד.</li><li>מתקנים כל מקום שבו נתקע.</li></ol><p class="ok"><b>סימן להצלחה:</b> השותף ענה נכון על חמש מתוך שש.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span><span class="at">דקה <bdi dir="ltr">140–150</bdi></span></div><p>שלושה תלמידים מדגימים שאלה אחת מהמחברת שלהם.</p><p><b>משימה לבית:</b> להוסיף למחברת שני מקורות ולתת לאדם נוסף לשאול אותה שלוש שאלות.</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>מה עושים כשהתשובה לא במסמכים?</b><span>כיוון: מוסיפים מקור או שואלים אדם. לא מנחשים.</span></li><li><b>איך תדעו שהמחברת מעודכנת?</b><span>כיוון: תאריך על כל מקור.</span></li><li><b>מי אצלכם היה נעזר בזה?</b><span>כיוון: חושבים על שאלה שחוזרת כל שבוע.</span></li><li><b>איזה מסמך לא תעלו?</b><span>כיוון: כל מה שיש בו פרטים אישיים.</span></li></ul></section>
+  <section><h2>בקשה מוכנה לתרגול</h2><blockquote id="prompt">ענה רק מתוך המקורות שצירפתי. לכל תשובה הוסף מאיזה מסמך היא נלקחה. אם התשובה לא נמצאת, כתוב ״לא נמצא במסמכים״. השאלה: [שאלה].</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>אין לתלמיד מסמכים</b><span>משתמשים בערכת התקנון שבנספח.</span></li><li><b>קובץ סרוק שלא נקרא</b><span>מצלמים מחדש או ממירים לטקסט.</span></li><li><b>תשובות כלליות</b><span>מבקשים: ״ענה רק מתוך המקורות וצטט״.</span></li></ul></section>
+  <section><h2>התאמה לתלמידים</h2><ul class="qa"><li><b>מתקדם מהר</b><span>לבנות פרויקט עם הוראות קבועות: ״אתה המדריך לעובדים חדשים. אם אין תשובה, הפנה למנהל״.</span></li><li><b>כיתה גדולה, עד 10</b><span>תרגול בזוגות. חלק מהתוצרים מוצגים.</span></li><li><b>כיתה קטנה, 3–5</b><span>כל אחד עובד על המשימה שלו ומקבל תיקון אישי.</span></li><li><b>אחד על אחד</b><span>מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.</span></li></ul></section>
+  <section><h2>הערכה</h2><p class="pre">המורה מסמן לכל תלמיד בסוף המפגש.</p><div class="scroll"><table class="rub"><tr><th>מה בודקים</th><th>לבד</th><th>בעזרה</th><th>עוד לא</th></tr><tr><td>שלושה מקורות מתאימים</td><td></td><td></td><td></td></tr><tr><td>הפניות נבדקו</td><td></td><td></td><td></td></tr><tr><td>התוצר הובן בלי הסבר</td><td></td><td></td><td></td></tr></table></div></section>
+  <section class="apx"><h2>נספח: תקנון לדוגמה (בדוי)</h2><ul class=plain><li>שעות פעילות: א׳–ה׳ 8:00–17:00. בערבי חג עד 12:00.</li><li>עובד שחולה מודיע למנהל עד 7:30 ושולח אישור מהיום השני.</li><li>חופשה מבקשים שבועיים מראש, בכתב.</li><li>שאלות שאפשר לענות: מתי מודיעים על מחלה? עד מתי עובדים בערב חג?</li><li>שאלה שאין לה תשובה בתקנון: כמה ימי חופשה מגיעים לי?</li></ul></section>
+  <section class="sheet"><h2>דף עבודה 6 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>הנושא והמקורות</b><i></i></div><div class="ln"><b>חמש שאלות בדיקה</b><i></i></div><div class="ln"><b>מה היה שגוי ולמה</b><i></i></div><div class="ln"><b>הקהל והתוצר</b><i></i></div><div class="ln"><b>איפה השותף נתקע</b><i></i></div><div class="ln"><b>מה אסור להעלות</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי המפגש</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 6: עבודה עם מסמכים ובסיס ידע.
+יצאנו עם: מחברת ידע שעונה מתוך המסמכים שלי.
+המשימה לבית: להוסיף למחברת שני מקורות ולתת לאדם נוסף לשאול אותה שלוש שאלות.
+במפגש הבא: טבלאות ונתונים בלי פחד. להביא: טבלה קטנה משלכם, בלי שמות וטלפונים. לא חובה.
 נתקעתם? כתבו לי.
 אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
-  <div class="end"><a class="btn btn-s" href="/lessons/5/">→ שיעור 5</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/7/">שיעור 7 ←</a></div>
+  <div class="end"><a class="btn btn-s" href="/lessons/5/">→ מפגש 5</a><a class="btn btn-p" href="/syllabus/#lesson-6">לסילבוס</a><a class="btn btn-s" href="/lessons/7/">מפגש 7 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.print').forEach(b=>b.onclick=()=>print());
 document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
   try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>

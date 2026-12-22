@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>מערך שיעור 3: נתונים ודשבורדים | ללמוד וללמד</title>
-<meta name="description" content="לוקחים טבלה מהעסק ומוציאים ממנה תמונה אחת שרואים בה מה קורה. בלי לכתוב נוסחאות.">
+<title>מערך שיעור 3: כתיבת פרומפטים: לבקש ולקבל | ללמוד וללמד</title>
+<meta name="description" content="הלב של הקורס. לומדים מבנה פשוט לבקשה טובה, ואיך לתקן תשובה בכמה סבבים עד שהיא שימושית.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231f5fd6'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3Eל%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=3">
+<link rel="stylesheet" href="/lessons/lesson.css?v=4">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -18,38 +18,40 @@
 </div></header>
 <main class="wrap">
   <section>
-    <span class="tag">חודש 1 · שולטים בכלים</span>
-    <h1><small>מערך שיעור 3 מתוך 12</small>נתונים ודשבורדים</h1>
-    <p class="lead">לוקחים טבלה מהעסק ומוציאים ממנה תמונה אחת שרואים בה מה קורה. בלי לכתוב נוסחאות.</p>
-    <dl class="facts"><div><dt>תחום</dt><dd>נתונים · קבלת החלטות</dd></div><div><dt>משך</dt><dd>90 דקות</dd></div><div><dt>תוצר</dt><dd>דשבורד מנתוני אמת</dd></div></dl>
-    <button class="btn btn-s sm" id="print" type="button">להדפסת המערך</button>
+    <span class="tag">יחידה 1 · יסודות</span>
+    <h1><small>מערך שיעור 3 מתוך 12</small>כתיבת פרומפטים: לבקש ולקבל</h1>
+    <p class="lead">הלב של הקורס. לומדים מבנה פשוט לבקשה טובה, ואיך לתקן תשובה בכמה סבבים עד שהיא שימושית.</p>
+    <dl class="facts"><div><dt>משך</dt><dd>3 שעות אקדמיות והפסקה</dd></div><div><dt>רמה</dt><dd>מתחילים</dd></div><div><dt>תוצר</dt><dd>מאגר אישי של 10 פרומפטים</dd></div></dl>
+    <button class="btn btn-s sm print" type="button">להדפסת המערך</button>
   </section>
-  <section><h2>מטרות השיעור</h2><p class="pre">בסוף השיעור התלמיד ידע:</p><ul><li>לנקות טבלה מבולגנת</li><li>לשאול את הנתונים שאלה עסקית</li><li>לבחור גרף שמתאים לשאלה</li></ul></section>
-  <section><h2>מושגים נלמדים</h2><dl class="con"><div><dt>נתון חריג</dt><dd>מספר שלא מתאים לשאר: טעות, או סיפור חשוב.</dd></div><div><dt>מדד</dt><dd>מספר אחד שעוקבים אחריו לאורך זמן.</dd></div><div><dt>דשבורד</dt><dd>מסך אחד שמראה את המצב במבט.</dd></div></dl></section>
+  <section><h2>מטרות</h2><p class="pre">בסוף המפגש התלמיד ידע:</p><ul><li>לכתוב בקשה שכוללת את ארבעת החלקים</li><li>לשפר תשובה בשלושה סבבים ממוקדים</li><li>להפוך בקשה טובה לתבנית</li></ul></section>
+  <section><h2>מה נלמד</h2><ul><li>ארבעת החלקים: תפקיד, הקשר, משימה, פורמט</li><li>דוגמה אחת שווה אלף הסברים</li><li>שיפור בסבבים במקום להתחיל מחדש</li><li>לבקש מהכלי לשאול אותנו שאלות</li><li>תבניות לשימוש חוזר</li></ul></section>
+  <section><h2>מושגים</h2><dl class="con c2"><div><dt>פרומפט</dt><dd>הבקשה שכותבים ל־AI.</dd></div><div><dt>הקשר</dt><dd>מה שהכלי צריך לדעת עלינו, על הקהל ועל המצב.</dd></div><div><dt>סבב</dt><dd>הודעת המשך שמתקנת את התשובה.</dd></div><div><dt>תבנית</dt><dd>בקשה עם מקומות ריקים שממלאים בכל פעם.</dd></div></dl></section>
   <section class="three">
-    <div><h3>ציוד ומה מביאים</h3><ul><li>טבלת מכירות, לידים או הוצאות, בלי שמות וטלפונים</li><li>שאלה אחת שאתם רוצים שהטבלה תענה עליה</li></ul></div>
-    <div><h3>כלים נלווים</h3><ul><li>טבלת תרגול מבולגנת, למי שלא הביא נתונים</li><li>דף עבודה 3: מהשאלה לגרף</li><li>כרטיסיות של סוגי גרפים</li></ul></div>
-    <div><h3>אמצעים פדגוגיים</h3><ul><li>למידה מבעיה אמיתית</li><li>חשיבה בקול של המורה</li><li>מבחן 10 השניות</li></ul></div>
+    <div><h3>מה מביאים</h3><ul><li>3 משימות שחוזרות אצלכם כל שבוע</li></ul></div>
+    <div><h3>כלים נלווים</h3><ul><li>הכלי הראשי של כל תלמיד</li><li>נספח ודף עבודה, בסוף המערך</li></ul></div>
+    <div><h3>אמצעים פדגוגיים</h3><ul><li>המחשה בגוף</li><li>לפני ואחרי</li><li>משוב עמיתים</li></ul></div>
   </section>
-  <section><h2>מהלך השיעור</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span></div><p class="say"><b>המורה פותח ושואל:</b> ״בעל חנות אומר לי: החודש היה מצוין. איך אבדוק אם הוא צודק?״</p><p><b>תשובות צפויות ומה עושים איתן:</b> מכירות, רווח, השוואה לחודש קודם. מחדדים: ״מצוין״ זו הרגשה, צריך מספר ונקודת השוואה.</p><p><b>ממשיכים:</b> איזה מספר אתם בודקים כל בוקר? ואיזה הייתם צריכים לבדוק?</p></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>הדגמה</h3></div><p>מעלים טבלה, מנקים כפילויות ותאריכים, ומוצאים חריגה אחת.</p><div class="box"><b>הקניה: מה המורה מסביר</b><ul><li>קודם שאלה, אחר כך גרף.</li><li>מנקים: כפילויות, תאריכים בצורות שונות, תאים ריקים.</li><li>אחרי ניקוי בודקים שהסכום הכולל עדיין הגיוני.</li><li>איזה גרף מתי: קו לשינוי בזמן, עמודות להשוואה, מספר גדול למצב נוכחי.</li><li>מוחקים שמות וטלפונים לפני שמעלים קובץ.</li></ul></div></li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול ראשון</h3></div><p>מנקים את הטבלה שלכם ובודקים שהסכום לא השתנה.</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>תרגול שני</h3></div><p>בונים דשבורד: 3 מספרים גדולים וגרף אחד או שניים.</p><div class="box game"><b>פעילות: מבחן 10 השניות</b><p>מקרינים דשבורד ל־10 שניות ומכבים. הכיתה אומרת מה הבינה. אם לא הבינו, היוצר מוריד משהו ומנסים שוב.</p></div></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p1">גוף השיעור</span><h3>בדיקה</h3></div><p>בוחרים מספר אחד ומחשבים אותו ידנית.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span></div><p>כל אחד אומר איזו החלטה הוא יקבל לפי הדשבורד.</p><p><b>סוגרים את השיעור:</b> כל תלמיד אומר: ״לפי הנתונים שלי, השבוע אני…״</p></li></ol></section>
-  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>איזו החלטה המספר הזה משרת?</b><span>כיוון: אם אין החלטה, המספר מיותר.</span></li><li><b>למה דווקא בשבוע הזה יש קפיצה?</b><span>כיוון: מחפשים אירוע, ולא רק טעות.</span></li><li><b>למה משווים?</b><span>כיוון: לחודש קודם, ליעד או לשנה שעברה.</span></li><li><b>איך בדקתם שהחישוב נכון?</b><span>כיוון: חישוב ידני של מספר אחד.</span></li></ul></section>
-  <section><h2>בקשה לתרגול ב־AI</h2><blockquote id="prompt">צירפתי טבלה של [מה יש בה]. קודם תאר לי את העמודות ומה נראה לא תקין. אל תתקן כלום לפני שאאשר. אחרי זה ענה: [השאלה העסקית], והראה איך חישבת.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
-  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>פחד ממספרים</b><span>עובדים עם מספר אחד מוכר מהעסק.</span></li><li><b>רצון להראות הכול</b><span>מרשים שלושה מספרים בלבד.</span></li><li><b>טעות נפוצה</b><span>דשבורד עם 15 גרפים. אם אי אפשר להבין אותו ב־10 שניות, יש בו יותר מדי.</span></li></ul></section>
-  <section><h2>התאמה לסוג הכיתה</h2><ul><li>כיתה גדולה (10): תרגול בזוגות, ומציגים חלק מהתוצרים.</li><li>כיתה קטנה (3–5): כל אחד עובד על העסק שלו ומקבל תיקון אישי.</li><li>אחד על אחד: מדלגים על מה שכבר יודעים, והזמן הולך לתרגול.</li></ul></section>
-  <section class="three two"><div><h3>הערכה: איך יודעים שהצלחנו</h3><p>מספר אחד לפחות נבדק ידנית ויצא זהה.</p></div><div><h3>משימה לבית</h3><p>לעדכן את הדשבורד בנתונים של השבוע ולהראות אותו לשותף או לעובד.</p></div></section>
-  <section class="sheet"><h2>דף עבודה 3 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>השאלה העסקית שלי</b><i></i></div><div class="ln"><b>העמודות שצריך</b><i></i></div><div class="ln"><b>מה ניקיתי</b><i></i></div><div class="ln"><b>שלושת המספרים הגדולים</b><i></i></div><div class="ln"><b>סוג הגרף ולמה</b><i></i></div><div class="ln"><b>ההחלטה שאקבל</b><i></i></div></section>
-  <section><h2>מייל לתלמידים אחרי השיעור</h2><blockquote id="mail">שלום לכולם,
-תודה על מפגש 3: נתונים ודשבורדים.
-היום יצאנו עם: דשבורד מנתוני אמת.
-המשימה לבית: לעדכן את הדשבורד בנתונים של השבוע ולהראות אותו לשותף או לעובד.
-במפגש הבא: בונים אתר וכלי. להביא: מחשב נייד עם Claude Code או Cursor מותקנים (נשלח הסבר מראש); לוגו, 2–3 תמונות שלכם וטקסט קצר על העסק.
+  <section><h2>מהלך המפגש</h2><ol class="flow"><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p0">פתיחה</span><span class="at">דקה <bdi dir="ltr">0–10</bdi></span></div><p><b>חוזרים למשימה (3 דק׳):</b> להשתמש בכלי הראשי כל יום במשך שבוע, ולרשום משימה אחת ביום. שני תלמידים מספרים מה קרה.</p><p class="say"><b>המורה שואל:</b> תנו לי הוראות להכין כריך. אני אעשה בדיוק מה שתגידו.</p><p><b>תשובות צפויות ומה עושים איתן:</b> ״תשים גבינה על הלחם״. המורה מניח את כל הקופסה על הכיכר. צחוק, ואז תיקון ההוראות. מסקנה: מה שברור לי לא ברור למי ששומע.</p></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">הקניה</span><h3>ארבעת החלקים</h3><span class="at">דקה <bdi dir="ltr">10–35</bdi></span></div><ul><li>תפקיד: מי אתה. ״אתה רכז חברתי בבית ספר יסודי״.</li><li>הקשר: מה המצב. ״יש לי 28 תלמידי כיתה ד׳, חצי שעה, בלי תקציב״.</li><li>משימה: מה לעשות, בפועל אחד ברור. ״הצע פעילות פתיחה לשנה״.</li><li>פורמט: איך זה ייראה. ״טבלה: שלב, דקות, ציוד״.</li><li>כותבים את ארבע המילים על הלוח. הן נשארות שם כל המפגש.</li></ul></li><li><div class="stage"><span class="min"><b>15</b> דק׳</span><span class="ph p1">הדגמה</span><h3>המורה מראה, הכיתה מנחה</h3><span class="at">דקה <bdi dir="ltr">35–50</bdi></span></div><ol class="steps"><li>מקלידים: ״תן רעיון לפעילות״. קוראים יחד את התשובה הכללית.</li><li>מוסיפים חלק אחד בכל פעם ומריצים שוב. הכיתה אומרת מה השתפר.</li><li>סבב תיקון: ״קצר בחצי. החלף את שלב 2 במשהו בתנועה״.</li><li>מוסיפים: ״לפני שאתה עונה, שאל אותי שלוש שאלות״.</li></ol></li><li><div class="stage"><span class="min"><b>25</b> דק׳</span><span class="ph p1">תרגול</span><h3>ניתוח ותיקון</h3><span class="at">דקה <bdi dir="ltr">50–75</bdi></span></div><ol class="steps"><li>כל זוג מקבל את חמש הבקשות החלשות מהנספח.</li><li>מסמנים אילו חלקים חסרים.</li><li>משכתבים שתיים מהן ומריצים לפני ואחרי.</li><li>מחליפים עם זוג אחר ונותנים הערה אחת.</li></ol><p class="ok"><b>סימן להצלחה:</b> בבקשה המתוקנת מזהים את ארבעת החלקים.</p></li><li class="brk">הפסקה · 15 דקות</li><li><div class="stage"><span class="min"><b>20</b> דק׳</span><span class="ph p1">הקניה</span><h3>לשפר ולשמור</h3><span class="at">דקה <bdi dir="ltr">90–110</bdi></span></div><ul><li>לא אומרים ״לא טוב״. אומרים מה לשנות: אורך, טון, קהל, סדר, דוגמה.</li><li>מדביקים דוגמה שלכם ומבקשים: ״כתוב באותו סגנון״.</li><li>כשתשובה מצוינת, מבקשים: ״הפוך את השיחה הזאת לתבנית עם סוגריים מרובעים״.</li><li>שומרים במסמך אחד: שם, מתי משתמשים, הבקשה.</li></ul></li><li><div class="stage"><span class="min"><b>30</b> דק׳</span><span class="ph p1">תרגול</span><h3>המאגר שלי</h3><span class="at">דקה <bdi dir="ltr">110–140</bdi></span></div><ol class="steps"><li>בוחרים שלוש משימות אמיתיות.</li><li>לכל אחת כותבים בקשה מלאה ועושים שלושה סבבים.</li><li>הופכים את הגרסה הטובה לתבנית.</li><li>מוסיפים למאגר ונותנים שם ברור.</li></ol><p class="ok"><b>סימן להצלחה:</b> שותף מצליח להשתמש בתבנית שלכם בלי הסבר.</p></li><li><div class="stage"><span class="min"><b>10</b> דק׳</span><span class="ph p2">סיכום</span><span class="at">דקה <bdi dir="ltr">140–150</bdi></span></div><p>כל אחד מקריא תבנית אחת. הכיתה בוחרת שלוש למאגר משותף.</p><p><b>משימה לבית:</b> להשלים את המאגר ל־10 תבניות ולהשתמש בכל אחת פעם אחת.</p></li></ol></section>
+  <section><h2>שאלות מנחות</h2><ul class="qa"><li><b>איזה מהחלקים שינה הכי הרבה?</b><span>כיוון: ברוב המקרים ההקשר.</span></li><li><b>מתי בקשה ארוכה מזיקה?</b><span>כיוון: כשיש בה כמה משימות בבת אחת.</span></li><li><b>למה לתת דוגמה?</b><span>כיוון: היא מעבירה סגנון שקשה לתאר.</span></li><li><b>איך תדעו שהגיע הזמן לעצור?</b><span>כיוון: כשאפשר להשתמש בתשובה בעריכה קלה.</span></li></ul></section>
+  <section><h2>בקשה מוכנה לתרגול</h2><blockquote id="prompt">אתה [תפקיד]. ההקשר: [מי, איפה, כמה זמן, מה התקציב]. המשימה: [פועל אחד ברור]. הפורמט: [טבלה, רשימה או מייל, ואורך]. לפני שאתה מתחיל, שאל אותי שלוש שאלות.</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
+  <section><h2>קשיים צפויים ואיך עוזרים</h2><ul class="qa"><li><b>בקשה בת שתי מילים</b><span>חוזרים ללוח: איזו מילה מהארבע חסרה?</span></li><li><b>ויתור אחרי תשובה אחת</b><span>כלל הכיתה: לא שופטים לפני שלושה סבבים.</span></li><li><b>קושי בהקלדה</b><span>מדברים למיקרופון ואז מסדרים.</span></li></ul></section>
+  <section><h2>התאמה לתלמידים</h2><ul class="qa"><li><b>מתקדם מהר</b><span>לבקש מהכלי לבקר את הבקשה שלכם ולהציע גרסה טובה יותר.</span></li><li><b>כיתה גדולה, עד 10</b><span>תרגול בזוגות. חלק מהתוצרים מוצגים.</span></li><li><b>כיתה קטנה, 3–5</b><span>כל אחד עובד על המשימה שלו ומקבל תיקון אישי.</span></li><li><b>אחד על אחד</b><span>מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.</span></li></ul></section>
+  <section><h2>הערכה</h2><p class="pre">המורה מסמן לכל תלמיד בסוף המפגש.</p><div class="scroll"><table class="rub"><tr><th>מה בודקים</th><th>לבד</th><th>בעזרה</th><th>עוד לא</th></tr><tr><td>ארבעת החלקים בכל בקשה</td><td></td><td></td><td></td></tr><tr><td>שלושה סבבי תיקון ממוקדים</td><td></td><td></td><td></td></tr><tr><td>תבנית ששותף הצליח להפעיל</td><td></td><td></td><td></td></tr></table></div></section>
+  <section class="apx"><h2>נספח: חמש בקשות חלשות לתיקון</h2><ul class=plain><li>תכתוב לי פוסט.</li><li>תעזור לי עם המייל.</li><li>תן רעיונות ליום הולדת.</li><li>תסביר לי משכנתא.</li><li>תכין תוכנית אימונים.</li></ul></section>
+  <section class="sheet"><h2>דף עבודה 3 לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p><div class="ln"><b>המשימה שלי</b><i></i></div><div class="ln"><b>תפקיד</b><i></i></div><div class="ln"><b>הקשר</b><i></i></div><div class="ln"><b>משימה</b><i></i></div><div class="ln"><b>פורמט</b><i></i></div><div class="ln"><b>מה תיקנתי בסבבים 1, 2, 3</b><i></i></div></section>
+  <section><h2>מייל לתלמידים אחרי המפגש</h2><blockquote id="mail">שלום לכולם,
+תודה על מפגש 3: כתיבת פרומפטים: לבקש ולקבל.
+יצאנו עם: מאגר אישי של 10 פרומפטים.
+המשימה לבית: להשלים את המאגר ל־10 תבניות ולהשתמש בכל אחת פעם אחת.
+במפגש הבא: כתיבה, מיילים וסיכומים. להביא: שני מיילים שכתבתם ואהבתם, בלי פרטים אישיים; מאמר או מסמך ארוך.
 נתקעתם? כתבו לי.
 אמיתי</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
-  <div class="end"><a class="btn btn-s" href="/lessons/2/">→ שיעור 2</a><a class="btn btn-p" href="/#join">להרשמה</a><a class="btn btn-s" href="/lessons/4/">שיעור 4 ←</a></div>
+  <div class="end"><a class="btn btn-s" href="/lessons/2/">→ מפגש 2</a><a class="btn btn-p" href="/syllabus/#lesson-3">לסילבוס</a><a class="btn btn-s" href="/lessons/4/">מפגש 4 ←</a></div>
 </main>
 <footer>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד</footer>
 <script>
-document.getElementById('print').onclick=()=>print();
+document.querySelectorAll('.print').forEach(b=>b.onclick=()=>print());
 document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for);
   try{await navigator.clipboard.writeText(t.textContent);b.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(t);b.textContent='הטקסט מסומן, אפשר להעתיק'}});
 </script>
