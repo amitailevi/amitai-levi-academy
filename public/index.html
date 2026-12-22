@@ -156,7 +156,8 @@ form .btn{width:100%}
 .note{font-size:13px;color:var(--mute);text-align:center}
 @media(max-width:860px){.join-g{grid-template-columns:1fr}}
 
-footer{padding:34px 0;color:var(--mute);font-size:14px;text-align:center}
+.wa{position:fixed;bottom:18px;left:18px;z-index:30;background:#25d366;color:#fff;font-weight:800;padding:13px 20px;border-radius:99px;box-shadow:0 10px 26px rgba(0,0,0,.2)}
+footer{padding:34px 0 90px;color:var(--mute);font-size:14px;text-align:center}
 </style>
 </head>
 <body>
@@ -165,11 +166,11 @@ footer{padding:34px 0;color:var(--mute);font-size:14px;text-align:center}
   <div class="wrap nav">
     <a class="logo" href="#top"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
     <nav>
+      <a href="#about">מי אני</a>
       <a href="#tracks">מסלולים</a>
       <a href="#syllabus">סילבוס</a>
       <a href="#org">לארגונים</a>
       <a href="#teachers">למורים</a>
-      <a href="#about">מי אני</a>
     </nav>
     <a class="btn btn-p" href="#join">להרשמה</a>
   </div>
@@ -207,7 +208,20 @@ footer{padding:34px 0;color:var(--mute);font-size:14px;text-align:center}
   </div>
 </section>
 
-<section id="tracks">
+<section id="about">
+  <div class="wrap about">
+    <div class="mono"><b>ל</b><span>ללמוד · וללמד</span></div>
+    <div>
+      <span class="tag">מי אני</span>
+      <h2>אמיתי לוי. קודם כל מורה.</h2>
+      <p><strong>מלמד מאז 2014.</strong> הקמתי וניהלתי רשתות חינוך עם מאות מסגרות, אלפי ילדים ועשרות אנשי צוות.</p>
+      <p><strong>היום אני מלמד את מה שאני עושה כל יום:</strong> בונה אתרים, מערכות ואוטומציות עם AI — ומראה לאנשים איך לעשות את זה בעצמם.</p>
+      <p><strong>למה ״ללמוד וללמד״?</strong> כי בעולם שמשתנה כל שבוע, מי שמלמד חייב להמשיך ללמוד.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tracks" class="soft">
   <div class="wrap">
     <span class="tag">3 דרכים ללמוד</span>
     <h2>בוחרים את הכיתה שמתאימה לכם</h2>
@@ -218,7 +232,7 @@ footer{padding:34px 0;color:var(--mute);font-size:14px;text-align:center}
         <h3>כיתה גדולה</h3>
         <p>המחזור המלא. מסגרת, קהילה ותיק עבודות.</p>
         <ul><li>12 מפגשים שבועיים</li><li>3 חודשים</li><li>לבעלי עסקים, מנהלים ועצמאים</li></ul>
-        <div class="price">החל מ־4,900 ₪ <small>למשתתף</small></div>
+        <div class="price">4,900 ₪ <small>למשתתף</small></div>
         <a class="btn btn-s" href="#join" data-track="כיתה גדולה">אני רוצה מקום</a>
       </article>
       <article class="track hot">
@@ -227,22 +241,22 @@ footer{padding:34px 0;color:var(--mute);font-size:14px;text-align:center}
         <h3>כיתה קטנה</h3>
         <p>ליווי צמוד. עובדים על העסק שלכם בזמן השיעור.</p>
         <ul><li>12 מפגשים שבועיים</li><li>פרויקט אישי לכל תלמיד</li><li>למייסדים וצוותי הנהלה</li></ul>
-        <div class="price">החל מ־7,500 ₪ <small>למשתתף</small></div>
+        <div class="price">7,500 ₪ <small>למשתתף</small></div>
         <a class="btn btn-p" href="#join" data-track="כיתה קטנה">אני רוצה מקום</a>
       </article>
       <article class="track">
         <div class="ppl">1:1 <small>אישי</small></div>
         <h3>אחד על אחד</h3>
-        <p>שעה ממוקדת. בעיה אחת — פתרון עובד ביד.</p>
+        <p>סשן אבחון ופתרון. בעיה אחת — פתרון עובד ביד.</p>
         <ul><li>מפגש בודד או חבילת 3</li><li>במשרד בראש העין או בזום</li><li>למנכ״לים ומקבלי החלטות</li></ul>
-        <div class="price">1,000 ₪ <small>לשעה</small></div>
+        <div class="price">1,000 ₪ <small>לסשן של 60 דקות</small></div>
         <a class="btn btn-s" href="#join" data-track="1 על 1">לקבוע מפגש</a>
       </article>
     </div>
   </div>
 </section>
 
-<section id="syllabus" class="soft">
+<section id="syllabus">
   <div class="wrap">
     <span class="tag">הסילבוס</span>
     <h2>12 מפגשים. בכל מפגש יוצאים עם משהו ביד.</h2>
@@ -276,21 +290,21 @@ footer{padding:34px 0;color:var(--mute);font-size:14px;text-align:center}
   </div>
 </section>
 
-<section id="org">
+<section id="org" class="soft">
   <div class="wrap">
     <span class="tag">לעסקים וארגונים</span>
     <h2>אנחנו גם מלמדים, וגם מטמיעים אצלכם.</h2>
     <p class="lead">אמיתי מאבחן ומרצה. צוות הבוגרים של האקדמיה יושב אצלכם ומחבר הכל.</p>
     <div class="steps">
-      <div class="step"><h3>אבחון</h3><p>פגישה אחת. מבינים מה כואב ומה שווה לפתור קודם.</p></div>
-      <div class="step"><h3>הרצאה לצוות</h3><p>סדנה חיה לעובדים. כולם מבינים מה AI יכול לעשות בשבילם.</p></div>
+      <div class="step"><h3>אבחון</h3><p>אמיתי מגיע לפגישה אחת. מבינים מה כואב ומה שווה לפתור קודם.</p></div>
+      <div class="step"><h3>הרצאה לצוות</h3><p>אמיתי מעביר סדנה חיה לעובדים. כולם מבינים מה AI יכול לעשות בשבילם.</p></div>
       <div class="step"><h3>הטמעה ב־10 מפגשים</h3><p>נציג מטעמנו מגיע אליכם, בונה, מחבר ומלמד את הצוות לעבוד.</p></div>
     </div>
     <div class="cta" style="margin-top:32px"><a class="btn btn-p" href="#join" data-track="הדרכה לארגון">לתאם פגישת אבחון</a></div>
   </div>
 </section>
 
-<section id="teachers" style="padding-top:0">
+<section id="teachers">
   <div class="wrap">
     <div class="teach">
       <div>
@@ -305,19 +319,6 @@ footer{padding:34px 0;color:var(--mute);font-size:14px;text-align:center}
         <div><i>3</i><div><b>המחשה בכיתה</b><span>מצגות, תרשימים וסיפורים לפי גיל</span></div></div>
         <div><i>4</i><div><b>אתיקה ופרטיות</b><span>כללי שימוש ותוכנית פיילוט לצוות</span></div></div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="soft">
-  <div class="wrap about">
-    <div class="mono"><b>ל</b><span>ללמוד · וללמד</span></div>
-    <div>
-      <span class="tag">מי אני</span>
-      <h2>אמיתי לוי. קודם כל מורה.</h2>
-      <p><strong>מלמד מאז 2014.</strong> הקמתי וניהלתי רשתות חינוך עם מאות מסגרות, אלפי ילדים ועשרות אנשי צוות.</p>
-      <p><strong>היום אני מלמד את מה שאני עושה כל יום:</strong> בונה אתרים, מערכות ואוטומציות עם AI — ומראה לאנשים איך לעשות את זה בעצמם.</p>
-      <p><strong>למה ״ללמוד וללמד״?</strong> כי בעולם שמשתנה כל שבוע, מי שמלמד חייב להמשיך ללמוד.</p>
     </div>
   </div>
 </section>
@@ -367,7 +368,8 @@ footer{padding:34px 0;color:var(--mute);font-size:14px;text-align:center}
 </section>
 </main>
 
-<footer><div class="wrap">© 2027 אמיתי לוי · ללמוד וללמד · אקדמיה למקצועות העתיד · ראש העין</div></footer>
+<footer><div class="wrap">© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד · אקדמיה למקצועות העתיד · ראש העין</div></footer>
+<a class="wa" href="#join" aria-label="להרשמה בוואטסאפ">💬 דברו איתי</a>
 
 <script>
 const WA='972523898467';
