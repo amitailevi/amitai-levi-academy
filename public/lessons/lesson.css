@@ -20,7 +20,7 @@ header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.94);backdrop
 .logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px}
 .logo i{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-style:normal;font-size:22px}
 .logo small{display:block;font-weight:500;color:var(--mute);font-size:12.5px;margin-top:-4px}
-main{display:grid;gap:36px;padding-block:48px 40px}
+main.wrap{display:grid;gap:36px;padding-block:44px 40px}
 ul{list-style:none;display:grid;gap:8px} li{position:relative}
 ul li{padding-inline-start:28px} ul li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--blue);font-weight:900}
 .out{display:inline-block;background:var(--pink-l);border-radius:14px;padding:12px 18px;font-weight:500} .out b{color:#a12458}
