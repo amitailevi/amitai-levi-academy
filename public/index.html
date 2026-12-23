@@ -44,7 +44,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper
 .menu{display:none;position:relative}.menu summary{list-style:none;cursor:pointer;min-height:46px;padding:10px 16px;border-radius:14px;background:var(--mint);font-weight:600}.menu summary::-webkit-details-marker{display:none}
 .menu div{position:absolute;inset-inline-end:0;top:54px;background:#fff;border-radius:18px;padding:8px;width:210px;box-shadow:0 18px 50px rgba(8,54,41,.22)}.menu div a{display:block;padding:12px 14px;border-radius:12px;font-weight:500}.menu div a:hover{background:var(--mint)}
 @media(max-width:940px){.nav nav{display:none}.menu{display:block;margin-inline-start:auto}}
-@media(max-width:480px){.nav .btn{display:none}}
+@media(max-width:560px){.nav .btn{display:none}}
 
 /* hero: the board is a real surface with something working on it */
 .hero{padding:0 16px}
@@ -108,7 +108,7 @@ h1 path{fill:none;stroke:var(--coral);stroke-width:7;stroke-linecap:round;stroke
 .track:hover{transform:translateY(-5px)}
 .ppl{font-size:56px;font-weight:800;line-height:1.05;letter-spacing:-.03em}.ppl small{font-size:18px;font-weight:500;letter-spacing:0}
 .track h3{font-size:26px;font-weight:700;margin:14px 0 8px}
-.track ul{list-style:none;margin:18px 0 24px}
+.track ul{list-style:none;margin-block:18px 24px}
 .track li,.les li{padding:6px 0;padding-inline-start:30px;position:relative}
 .track li::before,.les li::before{content:"";position:absolute;inset-inline-start:2px;top:.95em;width:14px;height:7px;border:solid var(--board);border-width:0 0 3px 3px;transform:rotate(-45deg);transform-origin:center}
 .price{margin-top:auto;font-weight:800;font-size:28px;margin-bottom:16px}.price small{font-weight:500;font-size:15px}.price em{display:block;font-style:normal;font-weight:400;font-size:15px}
@@ -174,9 +174,36 @@ form .btn{width:100%}.note{font-size:15px;color:var(--mute);text-align:center}
 .wa{position:fixed;bottom:18px;left:18px;z-index:30;background:var(--ink);color:#fff;font-weight:600;padding:13px 20px;border-radius:16px;box-shadow:0 10px 30px rgba(8,54,41,.3);transition:.2s}.wa.hide{opacity:0;pointer-events:none}
 footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15px;text-align:center}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* living board */
+.nav{height:68px}.hero-g{grid-template-columns:.95fr 1.05fr;padding-block:0;min-height:min(680px,78vh);position:relative}
+.hero-g>div:first-child{padding-block:52px;position:relative;z-index:2}
+.draw{position:absolute;inset-block:0;inset-inline-end:calc(-1*max(24px,(min(100vw - 32px,1400px) - 1180px)/2 + 24px));width:62%;z-index:1;overflow:hidden}
+.draw canvas{position:absolute;inset:0;width:100%;height:100%}
+#hand{position:absolute;left:0;top:0;width:10px;height:10px;overflow:visible;will-change:transform;filter:none}
+.pause{margin-top:18px;background:none;border:0;color:#bfd9ce;font:500 15px "Rubik",Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;min-height:44px;cursor:pointer}
+.strip{border-top:1px solid rgba(255,255,255,.18);padding-block:36px 40px}
+.demo{grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,64px);align-items:center}.demo .chalk{min-height:0;font-size:clamp(28px,3vw,40px)}.demo .ex{margin-top:12px;font-size:15px}
+.res{display:grid;gap:16px}.outs{min-height:150px;align-items:center}.outs>div{display:none;transition:none}.outs>div.on{display:block;animation:pop .4s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(14px)}}
+.demo[data-v="0"] .chalk mark{color:#fff}
+.band{overflow:hidden;padding:34px 0 4px}.band div{display:flex;width:max-content;animation:run 70s linear infinite}
+.band span{font-size:clamp(22px,2.6vw,34px);font-weight:700;letter-spacing:-.02em;white-space:nowrap;padding-inline:22px;display:flex;align-items:center;gap:44px}
+.band span::after{content:"";width:34px;height:10px;border-radius:9px;rotate:-8deg;background:var(--coral)}.band span:nth-child(3n+2)::after{background:#6cc3ec}.band span:nth-child(3n)::after{background:var(--sun)}
+@keyframes run{to{transform:translateX(50%)}}
+.track{background:#fff;padding:0 0 26px;overflow:hidden}.track>*{margin-inline:28px}.track .top{margin:0;padding:26px 28px 24px;background:var(--c);display:flex;flex-direction:column;align-items:flex-start;min-height:184px}
+.track .top h3{font-size:clamp(28px,2.5vw,34px);font-weight:800;margin:0 0 12px;line-height:1.1}.track .ppl{font-size:19px;font-weight:600;letter-spacing:0;margin-top:auto}.track .ppl small{font-size:inherit}
+.track .top+p{margin-top:20px}@media(max-width:940px){.track .top{min-height:0}.track .ppl{margin-top:6px}}.track>.btn{margin-inline:28px}
+/* arrives as you scroll */
+.js .in-v{opacity:0;transform:translateY(34px)}.js .in-v.seen{opacity:1;transform:none;transition:opacity .6s var(--d,0s),transform .7s cubic-bezier(.2,.9,.3,1.15) var(--d,0s)}
+.ul{display:block;width:min(230px,60%);height:14px;margin:-4px 0 16px;overflow:visible}.ul path{fill:none;stroke:var(--coral);stroke-width:6;stroke-linecap:round;stroke-dasharray:240}.js .ul path{stroke-dashoffset:240}.js .seen .ul path,.js .ul.seen path{stroke-dashoffset:0;transition:stroke-dashoffset .9s .25s}
+.still *,.still *::before,.still *::after{animation-play-state:paused!important}
+@media(max-width:940px){.hero-g{display:block;min-height:0}.hero-g>div:first-child{padding-block:34px 0}.draw{position:relative;inset:auto;width:calc(100% + 48px);margin-inline:-24px;height:330px}.demo{grid-template-columns:1fr}.outs{min-height:0}.pause{margin-top:8px}}
+@media(max-width:480px){.nav{height:58px}.logo i{width:40px;height:40px}.menu summary{min-height:44px;padding:9px 14px}.hero p.sub{margin:26px 0 20px}.board .cta .btn-s{box-shadow:none;min-height:44px;padding:4px;text-decoration:underline;text-underline-offset:5px;background:none;color:#fff}.pause{display:block;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){.pause{display:none}.js .in-v{opacity:1;transform:none}.js .ul path{stroke-dashoffset:0}}
 </style>
 </head>
-<body>
+<body><script>document.documentElement.classList.add("js")</script>
 
 <header>
   <div class="wrap nav">
@@ -205,21 +232,25 @@ footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15
         <a class="btn btn-p" href="#tracks">אני רוצה ללמוד AI</a>
         <a class="btn btn-s" href="#org">אני רוצה הכשרה לצוות</a>
       </div>
+      <button class="pause" type="button" aria-pressed="false">עצירת תנועה</button>
     </div>
-    <div class="demo" data-v="1" aria-label="הדגמה: מה עושים עם סיכום ישיבה">
-      <p class="chalk"><mark>דנה שולחת הצעה עד חמישי</mark>, <mark>יוסי בודק תקציב</mark>, ואה! <mark>לקבוע פגישה עם הספק</mark></p>
-      <div class="tabs" role="tablist" aria-label="שלבים">
-        <button role="tab" id="tb0" aria-controls="o0" aria-selected="false" tabindex="-1">סיכום ישיבה</button>
-        <button role="tab" id="tb1" aria-controls="o1" aria-selected="true">חילוץ משימות</button>
+    <div class="draw" aria-hidden="true"><canvas id="cv"></canvas>
+      <svg id="hand" viewBox="0 0 10 10"><path d="M150 196 C190 176 236 190 254 222 L470 650 L196 700 Z" fill="#ff8266"/><path d="M150 196 C166 188 176 186 188 186 L310 690 L196 700 Z" fill="#e4674c"/><path d="M139 205 C160 180 226 172 252 204 C260 214 258 228 248 234 C222 216 184 222 164 240 C152 246 132 222 139 205Z" fill="#ffb3a1"/><path d="M92 92 C122 72 168 82 190 116 C206 142 220 168 232 196 C206 186 176 194 156 216 C140 190 116 176 96 162 C74 146 70 110 92 92Z" fill="#d99a72"/><path d="M70 118 C76 146 116 176 156 216 C160 210 166 205 173 201 C150 178 112 152 96 122 C88 108 74 104 70 118Z" fill="#b97a55"/><path d="M66 104 C54 112 54 128 66 136 C82 146 100 150 112 142 C122 134 116 120 102 116 Z" fill="#c98a63"/><path d="M60 86 C46 94 46 112 60 119 C78 128 104 134 116 124 C126 114 116 100 100 97 Z" fill="#d39369"/><g transform="rotate(46)"><rect x="0" y="-7.5" width="86" height="15" rx="4" fill="#fffdf2"/><rect x="0" y="1.5" width="86" height="6" rx="3" fill="#ddd8c4"/></g><path d="M44 62 C34 68 34 82 44 90 C62 104 96 116 114 106 C126 98 120 84 106 80 C86 76 66 66 58 60 C53 57 48 58 44 62Z" fill="#dea079"/><path d="M30 22 C38 14 50 16 56 24 C70 44 92 56 122 70 C148 82 150 108 128 112 C100 112 66 84 46 58 C36 46 24 32 30 22Z" fill="#e8ae88"/><path d="M30 22 C38 14 50 16 56 24 C64 36 74 45 88 53 C74 52 56 40 46 28 C41 22 35 19 30 22Z" fill="#f6c6a4"/><path d="M31 21 C36 15 44 16 48 21 C45 27 39 31 33 32 C30 28 29 24 31 21Z" fill="#fbdcc6"/><path d="M34 60 C28 50 34 42 44 46 C60 54 74 66 90 84 C104 100 100 124 84 118 C66 108 46 82 34 60Z" fill="#e2a47c"/><path d="M34 60 C28 50 34 42 44 46 C54 51 62 57 70 64 C58 64 46 62 34 60Z" fill="#f1bd99"/></svg></div>
+  </div>
+  <div class="strip"><div class="demo" data-v="0" aria-label="הדגמה: מה עושים עם סיכום ישיבה">
+      <div class="say"><p class="chalk"><mark>דנה שולחת הצעה עד חמישי</mark>, <mark>יוסי בודק תקציב</mark>, ואה! <mark>לקבוע פגישה עם הספק</mark></p><p class="ex">דוגמה. לחצו על השלבים וראו מה AI עושה מהערה אחת.</p></div>
+      <div class="res"><div class="tabs" role="tablist" aria-label="שלבים">
+        <button role="tab" id="tb0" aria-controls="o0" aria-selected="true">סיכום ישיבה</button>
+        <button role="tab" id="tb1" aria-controls="o1" aria-selected="false" tabindex="-1">חילוץ משימות</button>
         <button role="tab" id="tb2" aria-controls="o2" aria-selected="false" tabindex="-1">אוטומציה</button>
       </div>
       <div class="outs">
-        <div role="tabpanel" id="o0" aria-labelledby="tb0"><div class="sum"><b>סוכם בישיבה</b>ההצעה יוצאת ללקוח השבוע. לפני כן בודקים תקציב ומתאמים פגישה עם הספק.</div></div>
-        <div role="tabpanel" id="o1" aria-labelledby="tb1" class="on"><div class="notes"><div><b>דנה</b>לשלוח הצעה<small>עד חמישי</small></div><div><b>יוסי</b>לבדוק תקציב<small>חסר תאריך</small></div><div><b>מי?</b>לקבוע פגישה עם הספק<small>חסר אחראי</small></div></div></div>
+        <div role="tabpanel" id="o0" aria-labelledby="tb0" class="on"><div class="sum"><b>סוכם בישיבה</b>ההצעה יוצאת ללקוח השבוע. לפני כן בודקים תקציב ומתאמים פגישה עם הספק.</div></div>
+        <div role="tabpanel" id="o1" aria-labelledby="tb1"><div class="notes"><div><b>דנה</b>לשלוח הצעה<small>עד חמישי</small></div><div><b>יוסי</b>לבדוק תקציב<small>חסר תאריך</small></div><div><b>מי?</b>לקבוע פגישה עם הספק<small>חסר אחראי</small></div></div></div>
         <div role="tabpanel" id="o2" aria-labelledby="tb2"><div class="auto"><div>סיכום חדש נשמר</div><svg viewBox="0 0 34 20" aria-hidden="true"><path d="M32 10H3m8-7-8 7 8 7"/></svg><div>המשימות נכנסות לטבלה</div><svg viewBox="0 0 34 20" aria-hidden="true"><path d="M32 10H3m8-7-8 7 8 7"/></svg><div>כל אחד מקבל תזכורת</div></div></div>
       </div>
-      <p class="ex">דוגמה. לחצו על השלבים וראו מה AI עושה מהערה אחת.</p>
-    </div>
+      
+    </div></div>
   </div>
   <aside class="next" aria-label="המחזור הקרוב">
     <div><h3>המחזור הקרוב</h3><span class="when">ינואר 2027 · ראש העין</span></div>
@@ -230,6 +261,8 @@ footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15
   </aside>
   </div></div>
 </section>
+
+<div class="band" aria-hidden="true"><div><span>כרטיס ״מה כן ומה לא״ אישי וחשבונות פעילים</span><span>מפת כלים אישית</span><span>מאגר אישי של 10 פרומפטים</span><span>ערכת כתיבה: 3 תבניות בסגנון שלי</span><span>דף מחקר מבוסס מקורות</span><span>מחברת ידע שעונה מתוך המסמכים שלי</span><span>סיכום נתונים עם גרף אחד ומסקנה</span><span>מצגת של 6 שקופיות</span><span>תמונה וסרטון של 30 שניות עם כתוביות</span><span>עוזר אישי עובד עם כרטיס הוראות</span><span>אוטומציה אחת: טופס, טבלה והתראה</span><span>פרויקט מוצג ותוכנית ל־30 יום</span><span>כרטיס ״מה כן ומה לא״ אישי וחשבונות פעילים</span><span>מפת כלים אישית</span><span>מאגר אישי של 10 פרומפטים</span><span>ערכת כתיבה: 3 תבניות בסגנון שלי</span><span>דף מחקר מבוסס מקורות</span><span>מחברת ידע שעונה מתוך המסמכים שלי</span><span>סיכום נתונים עם גרף אחד ומסקנה</span><span>מצגת של 6 שקופיות</span><span>תמונה וסרטון של 30 שניות עם כתוביות</span><span>עוזר אישי עובד עם כרטיס הוראות</span><span>אוטומציה אחת: טופס, טבלה והתראה</span><span>פרויקט מוצג ותוכנית ל־30 יום</span></div></div>
 
 <section class="stats" aria-label="ניסיון במספרים">
   <div class="wrap">
@@ -260,9 +293,7 @@ footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15
     <p class="lead">מתחילים בקורס יסודות בקבוצה קטנה. בוגרי הקורס יכולים להמשיך להכשרה מקצועית, ולמשימה ממוקדת אפשר לקבוע מפגש אישי עם מדריך מהאקדמיה.</p>
     <div class="grid3">
       <article class="track hot">
-        <span class="pill">למתחילים</span>
-        <div class="ppl"><bdi dir="ltr">3–5</bdi> <small>תלמידים</small></div>
-        <h3>יסודות AI בקבוצה קטנה</h3>
+        <div class="top"><span class="pill">למתחילים</span><h3>יסודות AI בקבוצה קטנה</h3><div class="ppl"><bdi dir="ltr">3–5</bdi> <small>תלמידים</small></div></div>
         <p>ליווי צמוד. עובדים על העסק שלכם בזמן השיעור.</p>
         <ul><li>12 מפגשים שבועיים</li><li>פרויקט אישי לכל תלמיד</li><li>עבודה על משימה אישית מהעבודה או מהעסק</li></ul>
         <div class="price">7,500 ₪ <small>למשתתף</small><em>כולל מע״מ · עד 3 תשלומים</em></div>
@@ -270,16 +301,14 @@ footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15
         <a class="ask" href="#join" data-track="יסודות AI">לבקשת שיחת היכרות</a>
       </article>
       <article class="track">
-        <div class="ppl">עד 10 <small>משתתפים</small></div>
-        <h3>שלב ב׳ — הכשרה מקצועית</h3>
+        <div class="top"><h3>שלב ב׳ — הכשרה מקצועית</h3><div class="ppl">עד 10 <small>משתתפים</small></div></div>
         <p>לומדים להטמיע AI בארגון ומתרגלים על פרויקט שטח.</p>
         <ul><li>לבוגרי קורס היסודות של האקדמיה</li><li>שני ערבי לימוד קבועים בשבוע</li><li>תרגול בהנחיית צוות האקדמיה</li></ul>
         <a class="btn btn-s" href="/syllabus/implementers/">לסילבוס שלב ב׳</a>
         <a class="ask" href="#join" data-track="שלב ב׳">לבקשת שיחת היכרות</a>
       </article>
       <article class="track">
-        <div class="ppl">1:1 <small>אישי</small></div>
-        <h3>אחד על אחד</h3>
+        <div class="top"><h3>אחד על אחד</h3><div class="ppl">1:1 <small>אישי</small></div></div>
         <p>שעה עם מדריך מצוות האקדמיה. בוחרים משימה אחת ועובדים עליה יחד.</p>
         <ul><li>מפגש בודד או חבילת 3</li><li>במשרד בראש העין או בזום</li><li>למנכ״לים ומקבלי החלטות</li></ul>
         <div class="price">1,000 ₪ <small>לסשן של 60 דקות</small><em>כולל מע״מ · עד 3 תשלומים</em></div>
@@ -407,6 +436,7 @@ footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15
 <a class="wa hide" href="#join" aria-label="בקשת שיחת היכרות">שיחת היכרות</a>
 
 <script>
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches; let still=calm;
 const WA='972523898467';
 if (new URLSearchParams(location.search).get('track') === 'advanced') {
   document.querySelector('input[name="t"][value="שלב ב׳"]').checked = true;
@@ -425,12 +455,56 @@ document.getElementById('lead').addEventListener('submit',e=>{
 });
 const openLesson=()=>{const d=/^#lesson-\d+$/.test(location.hash)&&document.querySelector(location.hash);if(d){d.open=true;d.scrollIntoView()}};
 openLesson();addEventListener('hashchange',openLesson);
-{ // the board demo: plays one round by itself, stops as soon as someone touches it
+{ // things arrive as you scroll
+  document.querySelectorAll('main section:not(.hero) h2').forEach(h=>h.insertAdjacentHTML('afterend','<svg class="ul in-u" viewBox="0 0 230 14" preserveAspectRatio="none" aria-hidden="true"><path d="M227 6C170 0 120 13 70 6 45 3 22 5 3 9"/></svg>'));
+  document.querySelectorAll('.stat,.track,.month,.step,.mono,.about>div:last-child,.teach,.faq details,form').forEach(x=>{x.classList.add('in-v');x.style.setProperty('--d',[...x.parentNode.children].indexOf(x)%4*.09+'s')});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.in-v,.in-u').forEach(x=>io.observe(x));
+}
+{ // the board draws itself: chalk grain on canvas, a hand that follows the line
+  const box=document.querySelector('.draw'),cv=document.getElementById('cv'),c=cv.getContext('2d'),hand=document.getElementById('hand');
+  const W='#fffdf2',Y='#ffd45e',S='#a9dcf5',R='#ff9d86',M='#bfeed4';
+  // one picture, 600x520: an open book, an idea growing out of it, and where it goes
+  const A=[
+   [W,7,'M300 428C250 396 176 392 112 410V300C176 282 250 288 300 320'],[W,7,'M300 428C350 396 424 392 488 410V300C424 282 350 288 300 320V428'],
+   [M,4,'M146 330C186 322 224 326 262 340'],[M,4,'M146 362C186 354 224 358 262 372'],[M,4,'M338 340C376 326 414 322 454 330'],[M,4,'M338 372C376 358 414 354 454 362'],
+   [Y,8,'M272 236C270 206 232 190 232 144A68 68 0 0 1 368 144C368 190 330 206 328 236Z'],[Y,6,'M276 252H326'],[Y,6,'M282 268H320'],
+   [R,6,'M276 146C284 122 296 122 300 146S318 170 326 144'],[R,5,'M300 170V232'],
+   [Y,6,'M300 52V26'],[Y,6,'M228 80L208 60'],[Y,6,'M372 80L392 60'],[Y,6,'M200 146H172'],[Y,6,'M400 146H428'],
+   [S,6,'M222 200L152 226'],[S,6,'M152 232A18 18 0 1 1 152 231.9Z'],[S,6,'M128 215L102 160'],[S,6,'M112 143A18 18 0 1 1 112 142.9Z'],[S,6,'M106 129L144 92'],[S,6,'M174 80A17 17 0 1 1 174 79.9Z'],
+   [R,4,'M440 268C486 262 520 236 512 204S470 184 474 208 520 222 548 176'],[W,6,'M584 84L470 128L518 146L584 84L534 172L518 146']];
+  const NS='http://www.w3.org/2000/svg',P=A.map(([col,w,d])=>{const e=document.createElementNS(NS,'path');e.setAttribute('d',d);const n=e.getTotalLength(),pts=[];for(let l=0;l<=n;l+=2){const q=e.getPointAtLength(l);pts.push([q.x,q.y])}return{col,w,n,pts}});
+  let k=1,ox=0,oy=0,dpr=1,i=0,l=0,mode='draw',wait=0,pos=[470,560],dust=[],last=0,vis=true,wipe=0;
+  const X=p=>[ox+p[0]*k,oy+p[1]*k];
+  const stamp=(p,o)=>{const[x,y]=X(p),r=o.w*k*.62,n=5+o.w|0;c.fillStyle=o.col;for(let q=0;q<n*1.6;q++){const a=Math.random()*6.3,d=Math.sqrt(Math.random())*r;c.globalAlpha=.25+Math.random()*.6;const z=.7+Math.random()*1.5*k;c.fillRect(x+Math.cos(a)*d,y+Math.sin(a)*d,z,z)}c.globalAlpha=1};
+  const all=()=>P.forEach(o=>o.pts.forEach(p=>stamp(p,o)));
+  const put=()=>{const[x,y]=X(pos),z=Math.max(.62,k*.92);hand.style.transform=`translate(${x}px,${y}px) scale(${z})`};
+  hand.style.transformOrigin='0 0';
+  const size=()=>{const w=box.clientWidth,h=box.clientHeight;dpr=Math.min(devicePixelRatio||1,2);cv.width=w*dpr;cv.height=h*dpr;c.setTransform(dpr,0,0,dpr,0,0);k=Math.min(w/640,h/(w<560?450:500));ox=(w-600*k)/2;oy=(h-(w<560?440:480)*k)/2;
+    if(calm){all();hand.style.display='none';return} const n=i;for(let q=0;q<n&&mode!=='wipe';q++)P[q].pts.forEach(p=>stamp(p,P[q]));l=0;put()};
+  let sw=0;new ResizeObserver(()=>{if(Math.abs(box.clientWidth-sw)>1){sw=box.clientWidth;size()}}).observe(box);
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;last=0}).observe(box);
+  const near=(t,f)=>{pos=[pos[0]+(t[0]-pos[0])*f,pos[1]+(t[1]-pos[1])*f]};
+  const step=dt=>{
+    if(mode==='draw'){const o=P[i];
+      if(l===0&&Math.hypot(pos[0]-o.pts[0][0],pos[1]-o.pts[0][1])>5){near(o.pts[0],1-Math.exp(-dt*13));return}
+      const to=Math.min(o.pts.length,l+dt*250);for(let q=Math.floor(l);q<Math.floor(to);q++)stamp(o.pts[q],o);l=to;pos=o.pts[Math.min(o.pts.length-1,Math.floor(l))].slice();
+      if(l>=o.pts.length){l=0;if(++i===P.length){mode='rest';wait=5}}
+    }else if(mode==='rest'){near([640,600],1-Math.exp(-dt*3));if((wait-=dt)<0){mode='wipe';wipe=0}}
+    else{wipe+=dt/1.5;c.save();c.globalCompositeOperation='destination-out';c.globalAlpha=.2;const w=box.clientWidth,h=box.clientHeight,y=(Math.sin(wipe*19)*.5+.5)*h,x=w-wipe*w*1.15;c.beginPath();c.roundRect(x-70,-10,190,h+20,40);c.fill();c.restore();pos=[(x+20-ox)/k,(y-oy)/k];if(wipe>=1){c.clearRect(0,0,w,h);mode='draw';i=0;l=0}}
+  };
+  const loop=t=>{requestAnimationFrame(loop);if(still||!vis||!sw||document.hidden){last=0;return}const dt=last?Math.min((t-last)/1000,.05):.016;last=t;step(dt);put()};
+  if(!calm)requestAnimationFrame(loop);
+  window.boardFinish=()=>{ // jump to the finished picture (used for tests and for a still board)
+    c.clearRect(0,0,cv.width,cv.height);all();i=P.length;mode='rest';wait=5;pos=[430,250];put()};
+  const b=document.querySelector('.pause');b.onclick=()=>{still=!still;b.setAttribute('aria-pressed',still);b.textContent=still?'הפעלת תנועה':'עצירת תנועה';document.documentElement.classList.toggle('still',still)};
+}
+{ // board demo: one round when it comes into view, stops at the first touch
   const d=document.querySelector('.demo'),t=[...d.querySelectorAll('[role=tab]')],o=[...d.querySelectorAll('[role=tabpanel]')];
+  let free=true;
   const go=i=>{d.dataset.v=i;t.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;o[k].classList.toggle('on',k===i)})};
-  let left=matchMedia('(prefers-reduced-motion:reduce)').matches?0:3,cur=1;
-  const tick=setInterval(()=>{if(left--<=0)return clearInterval(tick);go(cur=(cur+1)%3)},3800);
-  t.forEach((b,i)=>{b.onclick=()=>{left=0;go(i)};b.onkeydown=e=>{const s=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0;if(s){e.preventDefault();left=0;const n=(i+s+3)%3;go(n);t[n].focus()}}});
+  const see=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;see.disconnect();[1,2].forEach(i=>setTimeout(()=>{if(free&&!still)go(i)},i*3600))},{threshold:.6});see.observe(d);
+  t.forEach((b,i)=>{b.onclick=()=>{free=false;go(i)};b.onkeydown=e=>{const s=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0;if(s){e.preventDefault();free=false;const n=(i+s+3)%3;go(n);t[n].focus()}}});
   const m=document.querySelector('.menu');m.querySelectorAll('a').forEach(a=>a.onclick=()=>m.open=false);
   const w=document.querySelector('.wa');const seen=new Set,io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));w.classList.toggle('hide',seen.size>0)});[document.querySelector('.hero'),document.getElementById('join')].forEach(x=>io.observe(x));
 }
