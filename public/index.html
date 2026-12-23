@@ -171,7 +171,7 @@ fieldset{border:0}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{margin
 form .btn{width:100%}.note{font-size:15px;color:var(--mute);text-align:center}
 @media(max-width:860px){.join-g{grid-template-columns:1fr}}
 
-.wa{position:fixed;bottom:18px;left:18px;z-index:30;background:var(--ink);color:#fff;font-weight:600;padding:13px 20px;border-radius:16px;box-shadow:0 10px 30px rgba(8,54,41,.3);transition:.2s}.wa.hide{opacity:0;pointer-events:none}
+.wa{position:fixed;bottom:18px;left:18px;z-index:30;background:var(--ink);color:#fff;font-weight:600;padding:13px 20px;border-radius:16px;box-shadow:0 10px 30px rgba(8,54,41,.3);transition:.2s}.wa.hide{opacity:0;visibility:hidden}
 footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15px;text-align:center}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
@@ -197,7 +197,7 @@ footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15
 /* arrives as you scroll */
 .js .in-v{opacity:0;transform:translateY(34px)}.js .in-v.seen{opacity:1;transform:none;transition:opacity .6s var(--d,0s),transform .7s cubic-bezier(.2,.9,.3,1.15) var(--d,0s)}
 .ul{display:block;width:min(230px,60%);height:14px;margin:-4px 0 16px;overflow:visible}.ul path{fill:none;stroke:var(--coral);stroke-width:6;stroke-linecap:round;stroke-dasharray:240}.js .ul path{stroke-dashoffset:240}.js .seen .ul path,.js .ul.seen path{stroke-dashoffset:0;transition:stroke-dashoffset .9s .25s}
-.still *,.still *::before,.still *::after{animation-play-state:paused!important}
+.still .band div{animation-play-state:paused}.still .outs>div,.still h1 path{animation:none}
 @media(max-width:940px){.hero-g{display:block;min-height:0}.hero-g>div:first-child{padding-block:34px 0}.draw{position:relative;inset:auto;width:calc(100% + 48px);margin-inline:-24px;height:330px}.demo{grid-template-columns:1fr}.outs{min-height:0}.pause{margin-top:8px}}
 @media(max-width:480px){.nav{height:58px}.logo i{width:40px;height:40px}.menu summary{min-height:44px;padding:9px 14px}.hero p.sub{margin:26px 0 20px}.board .cta .btn-s{box-shadow:none;min-height:44px;padding:4px;text-decoration:underline;text-underline-offset:5px;background:none;color:#fff}.pause{display:block;margin:0 auto}}
 @media(prefers-reduced-motion:reduce){.pause{display:none}.js .in-v{opacity:1;transform:none}.js .ul path{stroke-dashoffset:0}}
