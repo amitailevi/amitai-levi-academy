@@ -102,7 +102,7 @@ for i, x in enumerate(L, 1):
   <section><h2>שאלות מנחות</h2>{qa(x['q'], 'כיוון: ')}</section>
   <section><h2>בקשה מוכנה לתרגול</h2><blockquote id="prompt">{e(PROMPTS[i-1])}</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
   <section><h2>קשיים צפויים ואיך עוזרים</h2>{qa(x['hard'])}</section>
-  <section><h2>התאמה לתלמידים</h2>{qa([['מתקדם מהר', x['adv']], ['כיתה גדולה, עד 10', 'תרגול בזוגות. חלק מהתוצרים מוצגים.'], ['כיתה קטנה, 3–5', 'כל אחד עובד על המשימה שלו ומקבל תיקון אישי.'], ['אחד על אחד', 'מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.']])}</section>
+  <section><h2>התאמה לתלמידים</h2>{qa([['מתקדם מהר', x['adv']], ['קבוצה ארגונית, עד 10', 'תרגול בזוגות. חלק מהתוצרים מוצגים.'], ['קבוצת יסודות, 4–6', 'כל אחד עובד על המשימה שלו ומקבל תיקון אישי.'], ['אחד על אחד', 'מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.']])}</section>
   <section><h2>הערכה</h2><p class="pre">המורה מסמן לכל תלמיד בסוף המפגש.</p>{rub}</section>
   <section class="apx">{appendix(x)}</section>
   <section class="sheet"><h2>דף עבודה {i} לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p>{sheet}</section>
@@ -178,13 +178,13 @@ for u, (name, sub) in A['units'].items():
 main = f'''  <section><span class="tag">סילבוס · קורס המשך</span><h1>{e(A['name'])}<small class="after">{e(A['sub'])}</small></h1><p class="lead">{e(A['why'])}</p>
     <dl class="facts">{''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in A['facts'])}</dl>
     <button class="btn btn-s sm print" type="button">להדפסה או שמירה כ־PDF</button></section>
-  <section><h2>10 המפגשים במבט אחד</h2><ol class="jump">{jump}</ol></section>
+  <section><h2>10 נושאי הלימוד במבט אחד</h2><ol class="jump">{jump}</ol></section>
   <section><h2>בסוף הקורס כל משתתף:</h2>{ul(A['outcomes'])}</section>
   <section class="three two"><div><h3>למי זה מתאים</h3>{ul(A['who'])}</div><div><h3>איך לומדים</h3>{ul(A['method'])}</div></section>
   {secs}
   <section><h2>ציון ותנאי סיום</h2>{row(A['grade'])}<p class="pre" style="margin-top:12px"><b>כדי לסיים:</b> {e(A['done'])}</p></section>
   <section><h2>מתי יוצאים לארגון לבד</h2><p class="pre">סיום הקורס לא מספיק. צריך גם:</p>{ul(A['gate'])}</section>
-  <div class="end"><a class="btn btn-s" href="/syllabus/">לקורס היסודות</a><a class="btn btn-p" href="/#join">להשאיר פרטים</a></div>'''
+  <div class="end"><a class="btn btn-s" href="/syllabus/">לקורס היסודות</a><a class="btn btn-p" href="/?track=advanced#join">לבקשת שיחת היכרות לשלב ב׳</a></div>'''
 (root/'public/syllabus/implementers').mkdir(exist_ok=True)
-(root/'public/syllabus/implementers/index.html').write_text(shell('סילבוס: מטמיעי AI לארגונים', 'קורס המשך: 10 מפגשים, 30 שעות אקדמיות ועבודת שטח בארגון אמיתי.', ('/syllabus/', 'לקורס היסודות'), main), 'utf-8')
+(root/'public/syllabus/implementers/index.html').write_text(shell('סילבוס: מטמיעי AI לארגונים', 'הכשרה מקצועית לבוגרי קורס היסודות, בשני ערבים בשבוע ועם עבודת שטח בארגון.', ('/syllabus/', 'לקורס היסודות'), main), 'utf-8')
 print('built', N, '+', len(A['L']))
