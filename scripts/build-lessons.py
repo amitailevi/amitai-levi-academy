@@ -24,8 +24,8 @@ def shell(title, desc, back, main, script=''):
 {icon}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Gveret+Levin&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/lessons/lesson.css?v=6">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -102,7 +102,7 @@ for i, x in enumerate(L, 1):
   <section><h2>שאלות מנחות</h2>{qa(x['q'], 'כיוון: ')}</section>
   <section><h2>בקשה מוכנה לתרגול</h2><blockquote id="prompt">{e(PROMPTS[i-1])}</blockquote><button class="btn btn-s sm copy" data-for="prompt" type="button">להעתיק את הבקשה</button></section>
   <section><h2>קשיים צפויים ואיך עוזרים</h2>{qa(x['hard'])}</section>
-  <section><h2>התאמה לתלמידים</h2>{qa([['מתקדם מהר', x['adv']], ['קבוצה ארגונית, עד 10', 'תרגול בזוגות. חלק מהתוצרים מוצגים.'], ['קבוצת יסודות, 4–6', 'כל אחד עובד על המשימה שלו ומקבל תיקון אישי.'], ['אחד על אחד', 'מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.']])}</section>
+  <section><h2>התאמה לתלמידים</h2>{qa([['מתקדם מהר', x['adv']], ['קבוצה ארגונית, עד 10', 'תרגול בזוגות. חלק מהתוצרים מוצגים.'], ['קבוצת יסודות, 3–5', 'כל אחד עובד על המשימה שלו ומקבל תיקון אישי.'], ['אחד על אחד', 'מדלגים על מה שכבר ידוע. הזמן הולך לתרגול.']])}</section>
   <section><h2>הערכה</h2><p class="pre">המורה מסמן לכל תלמיד בסוף המפגש.</p>{rub}</section>
   <section class="apx">{appendix(x)}</section>
   <section class="sheet"><h2>דף עבודה {i} לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p>{sheet}</section>
