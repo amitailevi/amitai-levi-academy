@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__ | קורס דיגיטלי | ללמוד וללמד</title>
+<meta name="description" content="__DESC__">
+<link rel="canonical" href="https://amitai-levi-academy.web.app/kurs/__ID__/">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="__TITLE__: קורס דיגיטלי">
+<meta property="og:description" content="__DESC__">
+<meta property="og:image" content="https://amitai-levi-academy.web.app/og.png">
+__HEAD__
+<link rel="stylesheet" href="/kurs/kurs.css">
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a><a class="btn btn-s sm" href="/kurs/">כל הקורסים</a></div></header>
+<main class="wrap">
+<section><span class="tag">קורס דיגיטלי · לומדים לבד, מתי שנוח</span><h1>__TITLE__</h1><p class="lead">__LEAD__</p>
+<div class="cta" id="hero"><a class="btn sun" id="buy1" href="__PAY__">לקורס המלא · __PRICE__ ₪</a><a class="btn ghost" href="#lesson">שיעור ראשון, בחינם</a></div></section>
+<p class="ok" id="msg" role="status" hidden></p>
+<section id="lesson"><nav class="steps" id="steps" aria-label="שיעורי הקורס"></nav><article id="view"></article></section>
+<section id="about"><h2>מה מקבלים</h2><ul><li>6 שיעורים קצרים, כ־15 דקות כל אחד</li><li>18 בקשות מוכנות להעתקה</li><li>תרגול ובדיקה קצרה בכל שיעור</li><li>דף סיום אישי להדפסה (לא תעודה רשמית)</li></ul><p class="for"><b>למי זה מתאים?</b> __FOR__</p>
+<div class="buy" id="buybox"><b>__PRICE__ ₪</b><span>תשלום חד־פעמי, כולל מע״מ. הקורס נפתח מיד אחרי התשלום.</span><a class="btn btn-p" id="buy2" href="__PAY__">לתשלום מאובטח ב־iCredit</a><small>הקורס לא נפתח? <a href="https://wa.me/972523898467">כתבו לנו בוואטסאפ</a> ונתקן, או נחזיר את הכסף. <a href="/kurs/#terms">תנאים</a></small></div></section>
+</main>
+<footer><div class="wrap">© 2027 אמיתי לוי יזמות בע״מ · <a href="/kurs/#terms">תנאים</a></div></footer>
+<script id="free" type="application/json">__FREE__</script>
+<script>
+(async()=>{
+const ID='__ID__',TITLES=__TITLES__,LOCK='__LOCK__',TITLE='__TITLE__',$=s=>document.querySelector(s);
+const st={get(k){try{return JSON.parse(localStorage.getItem('lv.'+ID+'.'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('lv.'+ID+'.'+k,JSON.stringify(v))}catch(e){}}};
+const lessons=[JSON.parse($('#free').textContent)];let open=false,cur=0,done=new Set(st.get('done')||[]);
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function unlock(code){try{const d=b64(LOCK),key=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',new TextEncoder().encode(code)),'AES-GCM',false,['decrypt']);
+ lessons.push(...JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},key,d.slice(12)))));return true}catch(e){return false}}
+const q=(new URLSearchParams(location.search).get('k')||'').split(/[?&]/)[0].replace(/\/+$/,''),code=q||st.get('code');
+if(code){open=await unlock(code);
+ if(open){st.set('code',code);if(q)history.replaceState(null,'',location.pathname);const link=location.origin+location.pathname+'?k='+code;
+  const m=$('#msg');m.hidden=false;m.textContent=q?'תודה! הקורס המלא פתוח. שמרו את הקישור האישי, כדי לפתוח אותו גם במכשיר אחר. ':'הקורס המלא פתוח. ';
+  const b=document.createElement('button');b.className='btn btn-s sm';b.textContent='העתקת הקישור האישי';b.onclick=()=>navigator.clipboard.writeText(link).then(()=>b.textContent='הועתק ✓',()=>b.textContent=link);m.append(b);
+  $('#hero').hidden=true;$('#buybox').hidden=true}
+ else if(q){const m=$('#msg');m.hidden=false;m.textContent='הקישור לא נפתח. כתבו לנו בוואטסאפ 052-389-8467 ונעזור.'}}
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+function steps(){const n=$('#steps');n.replaceChildren(...TITLES.map((t,i)=>{const b=el('button',(i===cur?'on ':'')+(done.has(i)?'done':''));b.type='button';b.setAttribute('aria-current',i===cur);b.append(el('i','',done.has(i)?'✓':open||!i?i+1:'🔒'),el('span','',t));b.onclick=()=>go(i);return b}))}
+function go(i){cur=i;steps();show();$('#lesson').scrollIntoView()}
+function show(){const v=$('#view'),l=lessons[cur];v.replaceChildren();
+ if(!l){v.append(el('h2','',TITLES[cur]),el('p','','השיעור הזה נמצא בקורס המלא.'));const a=el('a','btn btn-p','לקורס המלא · __PRICE__ ₪');a.href=$('#buy2').href;v.append(a);return}
+ v.append(el('small','num',`שיעור ${cur+1} מתוך ${TITLES.length}`),el('h2','',l.title),el('p','goal',l.goal));l.learn.forEach(p=>v.append(el('p','',p)));
+ v.append(el('h3','','דוגמה'));const x=el('div','ex');[['פחות טוב',l.example.bad,'bad'],['טוב יותר',l.example.good,'good']].forEach(([h,t,c])=>{const d=el('div',c);d.append(el('b','',h),el('p','',t));x.append(d)});v.append(x,el('p','why',l.example.why));
+ v.append(el('h3','','בקשות מוכנות'));l.prompts.forEach(p=>{const d=el('div','prompt');d.append(el('b','',p.name),el('p','',p.text));const b=el('button','btn btn-s sm','העתקה');b.type='button';b.onclick=()=>navigator.clipboard.writeText(p.text).then(()=>{b.textContent='הועתק ✓';setTimeout(()=>b.textContent='העתקה',1800)});d.append(b);v.append(d)});
+ v.append(el('h3','','עכשיו אתם'));const o=el('ol','do');l.practice.forEach(t=>o.append(el('li','',t)));v.append(o,el('h3','','בדיקה קצרה'));
+ const right=new Set;l.check.forEach((c,n)=>{const f=el('fieldset','q');f.append(el('legend','',c.q));const out=el('p','ans');out.setAttribute('role','status');c.options.forEach((t,k)=>{const b=el('button','',t);b.type='button';b.onclick=()=>{[...f.querySelectorAll('button')].forEach(z=>z.className='');b.className=k===c.answer?'yes':'no';out.textContent=(k===c.answer?'נכון. ':'לא בדיוק, נסו שוב. ')+(k===c.answer?c.explain:'');if(k===c.answer){right.add(n);if(right.size===l.check.length&&!done.has(cur)){done.add(cur);st.set('done',[...done]);steps();fin()}}};f.append(b)});f.append(out);v.append(f)});
+ const e=el('div','end');v.append(e);function fin(){e.replaceChildren();if(cur+1<TITLES.length){const b=el('button','btn btn-p',open?'לשיעור הבא':'להמשיך לקורס המלא');b.type='button';b.onclick=()=>open?go(cur+1):location.href=$('#buy2').href;e.append(b)}
+  if(open&&done.size===TITLES.length)finish(e)}fin()}
+function finish(e){const f=el('div','fin'),i=el('input');i.placeholder='השם שלכם';i.maxLength=40;i.setAttribute('aria-label','השם שלכם');const b=el('button','btn btn-s','דף סיום להדפסה');b.type='button';b.onclick=()=>{const c=$('#cert')||document.body.appendChild(el('div','cert'));c.id='cert';c.replaceChildren(el('small','','אמיתי לוי · ללמוד וללמד'),el('h1','','כל הכבוד!'),el('h2','',i.value.trim()||'________________'),el('p','','סיימת את הקורס הדיגיטלי'),el('h3','',TITLE),el('p','',new Date().toLocaleDateString('he-IL')),el('small','','דף סיום אישי. אינו תעודה רשמית.'));print()};f.append(el('h3','','סיימתם את כל השיעורים!'),i,b);e.append(f)}
+steps();show();
+})();
+</script>
+</body></html>

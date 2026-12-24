@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הכיתה הדיגיטלית | יסודות AI | ללמוד וללמד</title><meta name="description" content="הכיתה הדיגיטלית של קורס יסודות AI: 12 שיעורים, דפי עבודה שנשמרים ותיק תוצרים אישי. שיעור ראשון פתוח."><meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://amitai-levi-academy.web.app/kita/"><meta property="og:title" content="הכיתה הדיגיטלית: יסודות AI"><meta property="og:image" content="https://amitai-levi-academy.web.app/og.png">
+__HEAD__<link rel="stylesheet" href="/kurs/kurs.css"></head><body>
+<header><div class="wrap nav"><a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a><a class="btn btn-s sm" href="/#tracks">לקורס</a></div></header>
+<main class="wrap"><section><span class="tag">הכיתה הדיגיטלית · יסודות AI</span><h1>12 שיעורים. תיק תוצרים אחד.</h1><p class="lead">לתלמידי קורס היסודות: כל שיעור עם הסבר, תרגול, דף עבודה שנשמר ומשימה. בסוף מורידים את התיק.</p></section>
+<p class="ok" id="msg" role="status" hidden></p>
+<section id="lesson"><nav class="steps" id="steps" aria-label="שיעורי הקורס"></nav><article id="view"></article></section></main>
+<footer><div class="wrap">© 2027 אמיתי לוי יזמות בע״מ · <a href="/kurs/#terms">תנאים</a> · מה שאתם כותבים נשמר רק בדפדפן הזה. הורידו את התיק כדי לשמור עותק.</div></footer>
+<script id="free" type="application/json">__FREE__</script><script>
+(async()=>{const TITLES=__TITLES__,LOCK='__LOCK__',$=s=>document.querySelector(s);
+const get=k=>{try{return JSON.parse(localStorage.getItem('lv.kita.'+k))}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem('lv.kita.'+k,JSON.stringify(v))}catch(e){}};
+const lessons=[JSON.parse($('#free').textContent)],notes=get('notes')||{},done=new Set(get('done')||[]);let open=false,cur=Math.min(get('cur')||0,11);
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const q=(new URLSearchParams(location.search).get('k')||'').split(/[?&]/)[0].replace(/\/+$/,''),code=q||get('code'),m=$('#msg');
+if(code){try{const d=b64(LOCK),key=await crypto.subtle.importKey('raw',await crypto.subtle.digest('SHA-256',new TextEncoder().encode(code)),'AES-GCM',false,['decrypt']);lessons.push(...JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},key,d.slice(12)))));open=true}catch(e){}
+ m.hidden=false;if(open){set('code',code);if(q)history.replaceState(null,'',location.pathname);m.textContent='הכיתה פתוחה. שמרו את הקישור האישי, כדי להיכנס גם ממכשיר אחר. ';const b=document.createElement('button');b.className='btn btn-s sm';b.textContent='העתקת הקישור האישי';const u=location.origin+'/kita/?k='+code;b.onclick=()=>navigator.clipboard.writeText(u).then(()=>b.textContent='הועתק ✓',()=>b.textContent=u);m.append(b)}else m.textContent='הקישור לא נפתח. כתבו לנו בוואטסאפ 052-389-8467 ונעזור.'}
+if(!open)cur=0;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e},ul=(a,t='ul',c='')=>{const u=el(t,c);a.forEach(x=>u.append(el('li','',x)));return u};
+const steps=()=>$('#steps').replaceChildren(...TITLES.map((t,i)=>{const b=el('button',(i===cur?'on ':'')+(done.has(i)?'done':''));b.type='button';b.append(el('i','',done.has(i)?'✓':open||!i?i+1:'🔒'),el('span','',t));b.onclick=()=>go(i);return b}));
+const go=i=>{cur=i;set('cur',i);steps();show();$('#lesson').scrollIntoView()};
+function file(){let t='תיק התוצרים שלי: יסודות AI\nללמוד וללמד\n';TITLES.forEach((h,i)=>{const l=lessons[i];if(!l)return;const r=l.sheet.map((s,k)=>[s,notes[i+'.'+k]]).filter(x=>x[1]);if(r.length)t+=`\n=== ${i+1}. ${h} ===\n`+r.map(([a,b])=>`${a}:\n${b}\n`).join('\n')});const a=el('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+t],{type:'text/plain;charset=utf-8'}));a.download='tik-totzarim.txt';document.body.append(a);a.click();a.remove()}
+function show(){const v=$('#view'),l=lessons[cur];v.replaceChildren();
+ if(!l){v.append(el('h2','',TITLES[cur]),el('p','','השיעור הזה פתוח לתלמידי קורס היסודות.'));const a=el('a','btn btn-p','לפרטי הקורס');a.href='/#tracks';v.append(a);return}
+ v.append(el('small','num',`שיעור ${cur+1} מתוך 12`),el('h2','',l.title),el('p','goal',l.goal),el('p','','בסוף השיעור יש לכם: '+l.out+'.'));
+ v.append(el('h3','','מה תדעו לעשות'),ul(l.goals),el('h3','','מה להכין'),ul(l.bring),el('h3','','מילים חשובות'));const g=el('dl','words');l.terms.forEach(([a,b])=>{const d=el('div');d.append(el('dt','',a),el('dd','',b));g.append(d)});v.append(g);
+ l.parts.forEach((p,i)=>{const s=el('section','part k'+({'הקניה':1,'הדגמה':2}[p.kind]||3));s.append(el('small','',`${i+1}. ${({'הקניה':'לומדים','הדגמה':'רואים'}[p.kind]||'מתרגלים')}`),el('h3','',p.title),ul(p.items,p.kind==='הקניה'?'ul':'ol',p.kind==='הקניה'?'':'do'));if(p.ok)s.append(el('p','why','איך יודעים שהצלחתם? '+p.ok));v.append(s)});
+ v.append(el('h3','','בקשה מוכנה'));const pr=el('div','prompt');pr.append(el('p','',l.prompt));const cb=el('button','btn btn-s sm','העתקה');cb.type='button';cb.onclick=()=>navigator.clipboard.writeText(l.prompt).then(()=>cb.textContent='הועתק ✓');pr.append(cb);v.append(pr);
+ if(l.apx){v.append(el('h3','',l.apx.title));if(l.apx.rows.length){const w=el('div','tw'),t=el('table');l.apx.rows.forEach((r,i)=>{const tr=el('tr');r.forEach(c=>tr.append(el(i?'td':'th','',c)));t.append(tr)});w.append(t);v.append(w)}else v.append(ul(l.apx.items))}
+ v.append(el('h3','','שאלות לחשוב עליהן'));l.ask.forEach(([a,b])=>{const d=el('details');d.append(el('summary','',a),el('p','',b));v.append(d)});
+ v.append(el('h3','','דף העבודה שלי'));l.sheet.forEach((h,k)=>{const x=el('label','sheet');x.append(el('b','',h));const a=el('textarea');a.rows=2;a.value=notes[cur+'.'+k]||'';const id=cur+'.'+k;a.oninput=()=>{notes[id]=a.value;set('notes',notes)};x.append(a);v.append(x)});
+ v.append(el('h3','','בודקים את עצמנו'),ul(l.rub),el('h3','','משימה לשבוע'),el('p','goal',l.home));
+ const e=el('div','cta'),b=el('button','btn btn-p',done.has(cur)?'סיימתי ✓':'סיימתי את השיעור');b.type='button';b.onclick=()=>{done.add(cur);set('done',[...done]);if(open&&cur<11)go(cur+1);else{steps();show()}};const f=el('button','btn btn-s','הורדת תיק התוצרים');f.type='button';f.onclick=file;e.append(b,f);v.append(e)}
+steps();show()})();
+</script></body></html>
