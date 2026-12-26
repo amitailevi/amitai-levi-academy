@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the 12 lesson plans, the syllabus page, the home-page cards and docs/course-syllabus.md from scripts/course.py.
+"""Builds the 12 lesson plans, the syllabus page, the home-page syllabus table and docs/course-syllabus.md from scripts/course.py.
 Run: python3 scripts/build-lessons.py"""
 import re, sys, pathlib
 from html import escape as e
@@ -8,7 +8,7 @@ sys.path.insert(0, str(root/'scripts')); sys.dont_write_bytecode = True
 from course import COURSE as C, L, FRAME, FINAL, BREAK_AFTER, PROMPTS
 N = len(L)
 home = (root/'public/index.html').read_text('utf-8')
-icon = re.search(r'<link rel="icon"[^\n]*', home).group(0)
+icon = '<meta name="theme-color" content="#ffffff">\n<link rel="icon" href="/icon.svg" type="image/svg+xml">'
 ul = lambda xs, k='': f'<ul{f" class={k}" if k else ""}>' + ''.join(f'<li>{e(x)}</li>' for x in xs) + '</ul>'
 ol = lambda xs: '<ol class="steps">' + ''.join(f'<li>{e(x)}</li>' for x in xs) + '</ol>'
 unit = lambda u: f'יחידה {u} · {C["units"][u][0]}'
@@ -24,8 +24,8 @@ def shell(title, desc, back, main, script=''):
 {icon}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gveret+Levin&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/lessons/lesson.css?v=7">
 </head>
 <body>
 <header><div class="wrap nav">
@@ -65,7 +65,6 @@ def appendix(x):
     if key: body += f'<details><summary>תשובות למורה</summary><p>{e(key[0][7:])}</p></details>'
     return f'<h2>נספח: {e(title)}</h2>{body}'
 
-cards = {}
 for i, x in enumerate(L, 1):
     rows, t0, clock = '', 0, []
     for key, mins, label in (FINAL if i == N else FRAME):
@@ -81,8 +80,8 @@ for i, x in enumerate(L, 1):
     sheet = ''.join(f'<div class="ln"><b>{e(q)}</b><i></i></div>' for q in x['sheet'])
     nextline = f'במפגש הבא: {L[i]["t"]}. להביא: {"; ".join(L[i]["prep"])}.' if i < N else 'תודה על הדרך. נמשיך ללמוד וללמד.'
     mail = f'שלום לכולם,\nתודה על מפגש {i}: {x["t"]}.\nיצאנו עם: {x["out"]}.\nהמשימה לבית: {x["home"]}\n{nextline}\nנתקעתם? כתבו לי.\nאמיתי'
-    prev = f'<a class="btn btn-s" href="/lessons/{i-1}/">→ מפגש {i-1}</a>' if i > 1 else '<span></span>'
-    nxt = f'<a class="btn btn-s" href="/lessons/{i+1}/">מפגש {i+1} ←</a>' if i < N else '<span></span>'
+    prev = f'<a class="btn btn-s" href="/lessons/{i-1}/">הקודם: מפגש {i-1}</a>' if i > 1 else '<span></span>'
+    nxt = f'<a class="btn btn-s" href="/lessons/{i+1}/">הבא: מפגש {i+1}</a>' if i < N else '<span></span>'
     main = f'''  <section>
     <span class="tag">{unit(x['unit'])}</span>
     <h1><small>מערך שיעור {i} מתוך {N}</small>{e(x['t'])}</h1>
@@ -107,21 +106,18 @@ for i, x in enumerate(L, 1):
   <section class="apx">{appendix(x)}</section>
   <section class="sheet"><h2>דף עבודה {i} לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p>{sheet}</section>
   <section><h2>מייל לתלמידים אחרי המפגש</h2><blockquote id="mail">{e(mail)}</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
+  <section><h2>רוצים ללמוד לבד?</h2><p class="pre">שלושה קורסים דיגיטליים קצרים. השיעור הראשון בכל אחד בחינם.</p><a class="btn btn-p" href="/kurs/">לקורסים הדיגיטליים</a></section>
   <div class="end">{prev}<a class="btn btn-p" href="/syllabus/#lesson-{i}">לסילבוס</a>{nxt}</div>'''
     d = root/f'public/lessons/{i}'; d.mkdir(parents=True, exist_ok=True)
     (d/'index.html').write_text(shell(f'מערך שיעור {i}: {x["t"]}', x['about'], (f'/syllabus/#lesson-{i}', 'לסילבוס המלא'), main), 'utf-8')
-    cards[i] = (f'<details class="les" id="lesson-{i}"><summary><i>{i}</i><div><b>{e(x["t"])}</b><span>{e(x["s"])}</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary>'
-      f'<div class="in"><p>{e(x["about"])}</p><b>מה לומדים</b>{ul(x["topics"])}<p><b>יוצאים עם:</b> {e(x["out"])}</p>'
-      f'<a class="btn btn-p" href="/lessons/{i}/">למערך השיעור המלא</a></div></details>')
 
-# home page: cards and unit titles
-home, n = re.subn(r'<(a|details) class="les".*?</\1>', lambda m, c=iter(range(1, N+1)): cards[next(c)], home, flags=re.S); assert n == N, n
-us = iter(C['units'].items())
-def month(m):
-    u, (name, sub, _) = next(us); return f'<div class="month">\n        <h3>{unit(u)}</h3><h4>{e(sub)}</h4>'
-home, n = re.subn(r'<div class="month">\s*<h3>.*?</h3><h4>.*?</h4>', month, home, flags=re.S); assert n == 3, n
-outs = iter(v[2] for v in C['units'].values())
-home, n = re.subn(r'<div class="out">.*?</div>', lambda m: f'<div class="out"><b>התוצר:</b> {e(next(outs))}</div>', home); assert n == 3, n
+# home page: the syllabus table, between the two markers
+rows = ''
+for u, (name, _, _) in C['units'].items():
+    rows += f'<tbody><tr class="u"><th colspan="3" scope="rowgroup">{e(name)}</th></tr>'
+    rows += ''.join(f'<tr id="lesson-{i}"><td>{i}</td><td><a href="/lessons/{i}/">{e(x["t"])}</a></td><td>{e(x["out"])}</td></tr>' for i, x in enumerate(L, 1) if x['unit'] == u)
+    rows += '</tbody>\n'
+home, n = re.subn(r'(<!-- syllabus:start -->).*?(<!-- syllabus:end -->)', lambda m: m[1] + '\n' + rows + m[2], home, flags=re.S); assert n == 1, n
 (root/'public/index.html').write_text(home, 'utf-8')
 
 # the full syllabus
@@ -134,7 +130,7 @@ for u, (name, sub, out) in C['units'].items():
             secs += (f'<article id="lesson-{i}"><h3><i>{i}</i><a href="/lessons/{i}/">{e(x["t"])}</a></h3><p>{e(x["about"])}</p>'
               f'<div class="cols"><div><b>נושאים</b>{ul(x["topics"])}</div><div><b>בסוף המפגש התלמיד ידע</b>{ul(x["goals"])}</div></div>'
               f'<dl class="line"><div><dt>מתרגלים</dt><dd>{e(x["p1"][0])} · {e(x["p2"][0])}</dd></div><div><dt>כלים</dt><dd>{e(", ".join(x["soft"]))}</dd></div><div><dt>תוצר</dt><dd>{e(x["out"])}</dd></div><div><dt>משימה לבית</dt><dd>{e(x["home"])}</dd></div></dl>'
-              f'<a class="btn btn-p sm" href="/lessons/{i}/" aria-label="למערך השיעור: {e(x["t"])}">למערך השיעור המלא ←</a></article>')
+              f'<a class="btn btn-p sm" href="/lessons/{i}/" aria-label="למערך השיעור: {e(x["t"])}">למערך השיעור המלא</a></article>')
     secs += '</section>'
 row = lambda xs: '<div class="scroll"><table>' + ''.join(f'<tr><th>{e(a)}</th><td>{e(b)}</td></tr>' for a, b in xs) + '</table></div>'
 PROJ = 'כל תלמיד בוחר משימה אמיתית אחת ובונה לה פתרון: עוזר אישי, מחברת ידע, ערכת תוכן, ניתוח נתונים או אוטומציה קטנה. בוחרים רעיון במפגש 10, מתכננים במפגש 11 ומציגים ב־4 דקות במפגש 12.'

@@ -9,15 +9,15 @@
 <meta name="referrer" content="no-referrer">
 <meta property="og:title" content="__TITLE__: קורס דיגיטלי">
 <meta property="og:description" content="__DESC__">
-<meta property="og:image" content="https://amitai-levi-academy.web.app/og.png">
+<meta property="og:image" content="https://amitai-levi-academy.web.app/__OG__">
 __HEAD__
-<link rel="stylesheet" href="/kurs/kurs.css">
+<link rel="stylesheet" href="/kurs/kurs.css?v=7">
 </head>
 <body>
 <header><div class="wrap nav"><a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a><a class="btn btn-s sm" href="/kurs/">כל הקורסים</a></div></header>
 <main class="wrap">
-<section><span class="tag">קורס דיגיטלי · לומדים לבד, מתי שנוח</span><h1>__TITLE__</h1><p class="lead">__LEAD__</p>
-<div class="cta" id="hero"><a class="btn sun" id="buy1" href="__PAY__">לקורס המלא · __PRICE__ ₪</a><a class="btn ghost" href="#lesson">שיעור ראשון, בחינם</a></div></section>
+<section><span class="tag">קורס דיגיטלי. לומדים לבד, מתי שנוח.</span><h1>__TITLE__</h1><p class="lead">__LEAD__</p>
+<div class="cta" id="hero"><a class="btn sun" id="buy1" href="__PAY__">לקורס המלא, __PRICE__ ₪</a><a class="btn ghost" href="#lesson">שיעור ראשון, בחינם</a></div></section>
 <p class="ok" id="msg" role="status" hidden></p>
 <section id="lesson"><nav class="steps" id="steps" aria-label="שיעורי הקורס"></nav><article id="view"></article></section>
 <section id="about"><h2>מה מקבלים</h2><ul><li>6 שיעורים קצרים, כ־15 דקות כל אחד</li><li>18 בקשות מוכנות להעתקה</li><li>תרגול ובדיקה קצרה בכל שיעור</li><li>דף סיום אישי להדפסה (לא תעודה רשמית)</li></ul><p class="for"><b>למי זה מתאים?</b> __FOR__</p>
@@ -41,10 +41,10 @@ if(code){open=await unlock(code);
   $('#hero').hidden=true;$('#buybox').hidden=true}
  else if(q){const m=$('#msg');m.hidden=false;m.textContent='הקישור לא נפתח. כתבו לנו בוואטסאפ 052-389-8467 ונעזור.'}}
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-function steps(){const n=$('#steps');n.replaceChildren(...TITLES.map((t,i)=>{const b=el('button',(i===cur?'on ':'')+(done.has(i)?'done':''));b.type='button';b.setAttribute('aria-current',i===cur);b.append(el('i','',done.has(i)?'✓':open||!i?i+1:'🔒'),el('span','',t));b.onclick=()=>go(i);return b}))}
+function steps(){const n=$('#steps');n.replaceChildren(...TITLES.map((t,i)=>{const b=el('button',(i===cur?'on ':'')+(done.has(i)?'done ':'')+(open||!i?'':'shut'));b.type='button';b.setAttribute('aria-current',i===cur);if(!open&&i)b.title='בקורס המלא';b.append(el('i','',done.has(i)?'✓':i+1),el('span','',t));b.onclick=()=>go(i);return b}))}
 function go(i){cur=i;steps();show();$('#lesson').scrollIntoView()}
 function show(){const v=$('#view'),l=lessons[cur];v.replaceChildren();
- if(!l){v.append(el('h2','',TITLES[cur]),el('p','','השיעור הזה נמצא בקורס המלא.'));const a=el('a','btn btn-p','לקורס המלא · __PRICE__ ₪');a.href=$('#buy2').href;v.append(a);return}
+ if(!l){v.append(el('h2','',TITLES[cur]),el('p','','השיעור הזה נמצא בקורס המלא.'));const a=el('a','btn btn-p','לקורס המלא, __PRICE__ ₪');a.href=$('#buy2').href;v.append(a);return}
  v.append(el('small','num',`שיעור ${cur+1} מתוך ${TITLES.length}`),el('h2','',l.title),el('p','goal',l.goal));l.learn.forEach(p=>v.append(el('p','',p)));
  v.append(el('h3','','דוגמה'));const x=el('div','ex');[['פחות טוב',l.example.bad,'bad'],['טוב יותר',l.example.good,'good']].forEach(([h,t,c])=>{const d=el('div',c);d.append(el('b','',h),el('p','',t));x.append(d)});v.append(x,el('p','why',l.example.why));
  v.append(el('h3','','בקשות מוכנות'));l.prompts.forEach(p=>{const d=el('div','prompt');d.append(el('b','',p.name),el('p','',p.text));const b=el('button','btn btn-s sm','העתקה');b.type='button';b.onclick=()=>navigator.clipboard.writeText(p.text).then(()=>{b.textContent='הועתק ✓';setTimeout(()=>b.textContent='העתקה',1800)});d.append(b);v.append(d)});

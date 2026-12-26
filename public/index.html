@@ -3,521 +3,305 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>אמיתי לוי | ללמוד וללמד – אקדמיה למקצועות העתיד</title>
-<meta name="description" content="אקדמיה למקצועות העתיד: לומדים AI ואוטומציה בצורה מעשית – קבוצת יסודות, הכשרה מקצועית לבוגרים והדרכות לצוותים. מחזור ינואר 2027, ראש העין.">
-<meta property="og:title" content="אמיתי לוי | ללמוד וללמד">
-<meta property="og:description" content="אקדמיה למקצועות העתיד. AI שעובד בשטח, לא רק על הנייר.">
-<meta name="theme-color" content="#0d4a3a">
+<title>קורס AI מעשי בראש העין | אמיתי לוי, ללמוד וללמד</title>
+<meta name="description" content="קורס AI למתחילים בראש העין: 12 מפגשים, 3 עד 5 משתתפים. וגם קורסים דיגיטליים למורים, לעסקים ולמתחילים, מ־49 ₪. השיעור הראשון בחינם.">
+<link rel="canonical" href="https://amitai-levi-academy.web.app/">
+<meta property="og:title" content="קורס AI מעשי, בקבוצה קטנה, בראש העין">
+<meta property="og:description" content="למורים, לעסקים ולמתחילים. וגם קורסים דיגיטליים, השיעור הראשון בחינם.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://amitai-levi-academy.web.app/">
 <meta property="og:image" content="https://amitai-levi-academy.web.app/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230d4a3a'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23ffd45e'%3Eל%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gveret+Levin&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"אמיתי לוי | ללמוד וללמד","legalName":"אמיתי לוי יזמות בע״מ","url":"https://amitai-levi-academy.web.app/","telephone":"+972-52-389-8467","address":{"@type":"PostalAddress","streetAddress":"המלאכה 16","addressLocality":"ראש העין","addressCountry":"IL"}}</script>
 <style>
-/* Chalkboard, but modern: one deep green board, warm paper, and the colours of a box of chalk. */
-:root{--board:#0d4a3a;--board-d:#083629;--board-l:#17614d;--green:#0b6b50;--paper:#fffdf7;--card:#fff;
- --sun:#ffd45e;--coral:#ff8266;--sky:#a9dcf5;--mint:#bfeed4;--ink:#10261f;--mute:#51655d;--line:#e6e4d8;--r:26px;
- --chalk:"Gveret Levin","Rubik",cursive}
+/* White, flag blue, one small pink. Pink has a job: it marks what a person still has to check. */
+:root{color-scheme:light;--ink:#0b1930;--mute:#50607a;--line:#d5ddea;--mist:#f3f6fc;--blue:#1b50c8;--blue-d:#143f9f;--night:#040f24;--pink:#f285b5;--mark:#fcdcea;--font:"IBM Plex Sans Hebrew",Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{font:400 17px/1.6 "Rubik",system-ui,Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{font:400 18px/1.6 var(--font);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-section{padding:clamp(64px,8vw,108px) 0}
-h1,h2,h3{line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(32px,4.6vw,52px);font-weight:800;margin-bottom:14px}
-.lead{color:var(--mute);font-size:19px;max-width:62ch}
-.tag{display:inline-block;font-weight:600;font-size:16px;color:var(--green);margin-bottom:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 17px/1.2 "Rubik",Arial,sans-serif;min-height:52px;padding:14px 26px;border-radius:16px;border:0;cursor:pointer;transition:transform .18s,background .18s}
-.btn-p{background:var(--board);color:#fff}.btn-p:hover{background:var(--board-d);transform:translateY(-2px)}
-.btn-s{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn-s:hover{background:var(--ink);color:#fff}
-:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+ul,ol{list-style:none}
+.wrap{max-width:1208px;margin:0 auto;padding:0 24px}
+.band{padding:104px 0}
+.mist{background:var(--mist)}
+h1,h2,h3{font-weight:600;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,78px);line-height:1.08;letter-spacing:-.015em}
+h2{font-size:clamp(32px,3.7vw,48px);line-height:1.15;letter-spacing:-.01em}
+h3{font-size:26px;line-height:1.3}
+.lead{font-size:20px;color:var(--mute);max-width:38em;margin-top:14px;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 28px;border-radius:6px;border:1px solid var(--blue);background:var(--blue);color:#fff;font:600 18px/1.25 var(--font);cursor:pointer;text-align:center}
+.btn:hover{background:var(--blue-d);border-color:var(--blue-d)}
+.link{color:var(--blue);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.link:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;inset-inline-start:-999px;top:0;background:#fff;padding:12px 18px;z-index:20}.skip:focus{inset-inline-start:12px}
 
-header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
-.logo{display:flex;align-items:center;gap:11px;font-weight:700;font-size:19px;line-height:1.2}
-.logo i{width:44px;height:44px;border-radius:14px;background:var(--board);color:var(--sun);display:grid;place-items:center;font:800 25px/1 "Rubik",Arial,sans-serif;padding-bottom:3px}
-.logo small{display:block;font-weight:400;color:var(--mute);font-size:14px}
-.nav nav{display:flex;gap:4px;font-weight:500}
-.nav nav a{padding:10px 14px;border-radius:12px}.nav nav a:hover{background:var(--mint)}
-.nav .btn{min-height:46px;padding:10px 20px;font-size:16px}
-.menu{display:none;position:relative}.menu summary{list-style:none;cursor:pointer;min-height:46px;padding:10px 16px;border-radius:14px;background:var(--mint);font-weight:600}.menu summary::-webkit-details-marker{display:none}
-.menu div{position:absolute;inset-inline-end:0;top:54px;background:#fff;border-radius:18px;padding:8px;width:210px;box-shadow:0 18px 50px rgba(8,54,41,.22)}.menu div a{display:block;padding:12px 14px;border-radius:12px;font-weight:500}.menu div a:hover{background:var(--mint)}
-@media(max-width:940px){.nav nav{display:none}.menu{display:block;margin-inline-start:auto}}
-@media(max-width:560px){.nav .btn{display:none}}
+.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:28px;min-height:76px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;line-height:1.2}
+.logo small{display:block;font-weight:400;font-size:15px;color:var(--mute)}
+.logo i{position:relative;flex:none;width:46px;height:46px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:700 27px/1 var(--font);padding-bottom:4px}
+.logo i::after{content:"";position:absolute;inset-inline-end:-1px;bottom:1px;width:13px;height:13px;border-radius:50%;background:var(--pink);border:2px solid #fff}
+.nav{display:flex;gap:26px;margin-inline-start:auto;font-size:17px}
+.nav a{padding:10px 0;border-bottom:2px solid transparent}.nav a:hover{border-color:var(--blue)}
+.bar .btn{min-height:46px;padding:8px 20px;font-size:17px}.bar .btn,.logo span{white-space:nowrap}
+.menu{display:none;position:relative}
+.menu summary{list-style:none;display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;inset-inline-end:0;top:58px;width:236px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:8px 0;box-shadow:0 20px 40px rgba(11,25,48,.14)}
+.menu div a{display:block;padding:13px 20px;font-weight:500}.menu div a:hover{background:var(--mist)}
 
-/* hero: the board is a real surface with something working on it */
-.hero{padding:0 16px}
-.board{max-width:1400px;margin:0 auto;border-radius:36px;color:#fff;overflow:hidden;position:relative;background:radial-gradient(60% 80% at 18% 20%,#1d7058,transparent 70%),radial-gradient(50% 70% at 90% 100%,#12604a,transparent 70%),var(--board)}
-.hero-g{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(28px,4vw,64px);align-items:center;padding-block:clamp(44px,6vw,84px)}
-h1{font-size:clamp(60px,8.4vw,116px);font-weight:800;line-height:.98}
-h1 em,h1 span{font-style:normal;display:block}
-h1 span{color:var(--sun);position:relative;width:max-content}
-h1 svg{position:absolute;inset-inline:0;bottom:-.2em;width:100%;height:.24em;overflow:visible}
-h1 path{fill:none;stroke:var(--coral);stroke-width:7;stroke-linecap:round;stroke-dasharray:420;animation:draw 1.1s .3s ease-out both}
-@keyframes draw{from{stroke-dashoffset:420}to{stroke-dashoffset:0}}
-.hero .tag{color:var(--mint)}
-.hero p.sub{font-size:clamp(18px,1.6vw,21px);color:#dcefe6;margin:34px 0 28px;max-width:46ch}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.board .btn-p{background:var(--sun);color:var(--ink)}.board .btn-p:hover{background:#ffe08a}
-.board .btn-s{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}.board .btn-s:hover{background:#fff;color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) min(43vw,660px);min-height:min(660px,calc(100vh - 76px))}
+.say{align-self:center;padding:64px 24px 64px 56px;padding-inline-start:max(24px,calc((100vw - 1160px)/2))}
+.say p{font-size:22px;line-height:1.55;color:var(--mute);margin:26px 0 36px;max-width:27em;text-wrap:pretty}
+.acts{display:flex;align-items:center;gap:18px 30px;flex-wrap:wrap}
+.face{position:relative;background:var(--night);overflow:hidden}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.face figcaption{position:absolute;inset-inline:0;bottom:0;padding:90px 32px 26px;background:linear-gradient(transparent,rgba(4,15,36,.92));color:#fff;font-size:17px;line-height:1.4}
+.face b{display:block;font-size:22px;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.facts div{padding:30px 28px 32px;border-inline-start:1px solid var(--line)}
+.facts div:first-child{border:0;padding-inline-start:0}
+.facts dt{font-weight:600;font-size:22px}.facts dd{color:var(--mute);font-size:17px}
 
-.demo{display:grid;gap:18px}
-.tabs{display:flex;gap:6px;background:rgba(0,0,0,.2);padding:6px;border-radius:18px}
-.tabs button{flex:1;font:600 16px/1.2 "Rubik",Arial,sans-serif;color:#dcefe6;background:none;border:0;border-radius:13px;min-height:46px;padding:8px 6px;cursor:pointer}
-.tabs button[aria-selected=true]{background:#fff;color:var(--ink)}
-.chalk{font:400 clamp(25px,2.5vw,33px)/1.35 var(--chalk);color:#fff;min-height:4.1em}
-.chalk mark{background:none;color:inherit;transition:color .4s}
-.demo[data-v="1"] .chalk mark:nth-of-type(1),.demo[data-v="2"] .chalk mark:nth-of-type(1){color:var(--sun)}
-.demo[data-v="1"] .chalk mark:nth-of-type(2),.demo[data-v="2"] .chalk mark:nth-of-type(2){color:var(--sky)}
-.demo[data-v="1"] .chalk mark:nth-of-type(3),.demo[data-v="2"] .chalk mark:nth-of-type(3){color:#ffb3a1}
-.outs{display:grid}.outs>div{grid-area:1/1;visibility:hidden;opacity:0;transform:translateY(14px);transition:.35s;align-self:start}
-.outs>div.on{visibility:visible;opacity:1;transform:none}
-.sum{background:#fff;color:var(--ink);border-radius:22px;padding:22px 24px;font-size:18px}.sum b{display:block;font-size:20px;margin-bottom:4px}
-.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.notes div{color:var(--ink);border-radius:18px;padding:16px;min-height:132px;display:flex;flex-direction:column;gap:4px;line-height:1.35}
-.notes div:nth-child(1){background:var(--sun);rotate:1.5deg}.notes div:nth-child(2){background:var(--sky);rotate:-1deg}.notes div:nth-child(3){background:#ffb3a1;rotate:1deg}
-.notes b{font-size:18px}.notes small{margin-top:auto;font-size:14px;font-weight:600}
-.auto{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center}
-.auto div{background:#fff;color:var(--ink);border-radius:18px;padding:18px 12px;text-align:center;font-weight:600;line-height:1.3;min-height:92px;display:grid;place-items:center}
-.auto svg{width:34px;height:20px;overflow:visible}.auto path{fill:none;stroke:var(--sun);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
-.demo .ex{font-size:14px;color:#bfd9ce}
-.next{border-top:1px solid rgba(255,255,255,.18);display:grid;grid-template-columns:1.15fr repeat(4,1fr);gap:20px;padding-block:24px 28px}
-.next h3{font-size:20px;font-weight:700}.next b{display:block;font-weight:600}.next span,.next .when{color:#bfd9ce;font-size:15px}
-@media(max-width:940px){.hero{padding:0 10px}.board{border-radius:28px}.hero-g{grid-template-columns:1fr}.next{grid-template-columns:1fr 1fr}.next>div:first-child{grid-column:1/-1}}
-@media(max-width:480px){.notes{grid-template-columns:1fr}.notes{gap:8px}.notes div{min-height:0;rotate:none!important;padding:12px 14px;display:block}.notes b{margin-inline-end:8px}.notes small{display:block;margin:0}.auto div{padding:12px 6px;font-size:15px}.auto svg{width:20px}.tabs button{font-size:15px}.cta .btn{width:100%}}
+mark{background:var(--mark);color:var(--ink);padding:3px 10px;border-radius:4px;white-space:nowrap}
+.doc .yours{background:var(--mark);border-radius:4px;padding:13px 18px;margin:20px 0 0}.yours b{font-weight:600}
+.case{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:center;padding:60px 0;border-top:1px solid var(--line);scroll-margin-top:76px}
+.cases{margin-top:52px}.case:last-child{padding-bottom:0}
+.case p{margin:14px 0 22px;color:var(--mute);max-width:30em;text-wrap:pretty}
+.case .link{display:block;width:fit-content;padding:5px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:30px 34px 34px;font-size:18px}
+.doc h4{font-size:18px;font-weight:600;padding-bottom:14px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.doc p{color:var(--ink);margin:0 0 14px;max-width:none}.doc p:last-child{margin:0}
+.doc .who{color:var(--mute);font-size:16px;margin-bottom:2px}
+.doc ol{list-style:decimal;padding-inline-start:24px;margin-bottom:20px}.doc li{padding:4px 0 4px 0;padding-inline-start:4px}
+.fr{display:inline-block;direction:ltr;unicode-bidi:isolate;font-weight:600}
 
-.stats{padding:clamp(44px,5vw,68px) 0 0}
-.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.stat b{display:block;font-size:clamp(38px,4.6vw,60px);font-weight:800;line-height:1.1;letter-spacing:-.03em}
-.stat span{color:var(--mute)}
-.stat::before{content:"";display:block;width:46px;height:9px;border-radius:9px;background:var(--c);margin-bottom:14px;rotate:-3deg}
-.stat:nth-child(1){--c:var(--sun)}.stat:nth-child(2){--c:var(--coral)}.stat:nth-child(3){--c:#6cc3ec}.stat:nth-child(4){--c:#5ccf96}
-@media(max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr}}
+.course{display:grid;grid-template-columns:minmax(0,1fr) 348px;gap:72px;align-items:start;margin-top:48px}
+table{width:100%;border-collapse:collapse}
+.syl th,.syl td{text-align:start;vertical-align:baseline;padding:15px 0;border-bottom:1px solid var(--line)}
+.syl thead th{font-weight:500;color:var(--mute);font-size:16px;padding-top:0;border-color:var(--ink)}
+.syl .u th{font-weight:600;font-size:20px;padding-top:34px;border-color:var(--ink)}
+.syl tbody:first-of-type .u th{padding-top:22px}
+.syl tr{scroll-margin-top:96px}
+.syl td:first-child{width:44px;color:var(--mute);font-variant-numeric:tabular-nums}
+.syl td:nth-child(2){font-weight:500;width:46%;padding-inline-end:28px}
+.syl td:nth-child(3){color:var(--mute)}
+.syl td a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:5px}
+.syl tr:target td{background:var(--mark)}
+.deal{position:sticky;top:104px;background:var(--night);color:#fff;padding:34px 32px 32px;border-radius:6px}
+.price{font-size:46px;font-weight:600;line-height:1.1;letter-spacing:-.01em}
+.deal .per{color:#b9c6de;font-size:17px;margin:6px 0 22px}
+.deal dl{margin-bottom:26px}.deal dl div{padding:13px 0;border-top:1px solid rgba(255,255,255,.18)}
+.deal dt{color:#b9c6de;font-size:16px}.deal dd{font-weight:500}
+.deal .btn{width:100%;background:#fff;border-color:#fff;color:var(--ink)}.deal .btn:hover{background:#e6ecf8}
+.deal small{display:block;margin-top:14px;font-size:16px;line-height:1.5;color:#b9c6de}
 
-.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,5vw,80px);align-items:center}
-.mono{aspect-ratio:1;border-radius:36px;background:repeating-linear-gradient(transparent 0 calc(12.5% - 2px),rgba(16,38,31,.1) calc(12.5% - 2px) 12.5%),var(--sun);display:grid;place-items:center;position:relative;overflow:hidden}
-.mono b{font:400 clamp(84px,9.4vw,128px)/1.18 var(--chalk);color:var(--board);rotate:-5deg}
-.about p{font-size:19px;color:var(--mute);margin-bottom:14px}.about p strong{color:var(--ink);font-weight:600}
-@media(max-width:860px){.about{grid-template-columns:1fr}.mono{aspect-ratio:1.6}.mono b{font-size:min(23vw,110px)}}
+.shop{margin-top:44px;border-top:1px solid var(--ink)}
+.shop li{display:grid;grid-template-columns:minmax(0,1fr) auto 210px;gap:8px 40px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.shop h3{font-size:24px}.shop p{color:var(--mute)}
+.nb{white-space:nowrap}
+.shop b{font-size:30px;font-weight:600;white-space:nowrap;letter-spacing:-.01em}
+.shop .btn{min-height:50px;padding:10px 18px;font-size:17px;background:#fff;color:var(--blue)}.shop .btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.free{display:grid;grid-template-columns:auto 1fr 1fr;gap:10px 56px;margin-top:40px}
+.free h3{font-size:20px}.free li{padding:4px 0}
 
-.soft{background:#f3f7ee}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
-.track{border-radius:32px;padding:30px;display:flex;flex-direction:column;background:var(--c);transition:transform .2s}
-.track:nth-child(1){--c:var(--sun)}.track:nth-child(2){--c:var(--sky)}.track:nth-child(3){--c:#ffc2b3}
-.track:hover{transform:translateY(-5px)}
-.ppl{font-size:56px;font-weight:800;line-height:1.05;letter-spacing:-.03em}.ppl small{font-size:18px;font-weight:500;letter-spacing:0}
-.track h3{font-size:26px;font-weight:700;margin:14px 0 8px}
-.track ul{list-style:none;margin-block:18px 24px}
-.track li,.les li{padding:6px 0;padding-inline-start:30px;position:relative}
-.track li::before,.les li::before{content:"";position:absolute;inset-inline-start:2px;top:.95em;width:14px;height:7px;border:solid var(--board);border-width:0 0 3px 3px;transform:rotate(-45deg);transform-origin:center}
-.price{margin-top:auto;font-weight:800;font-size:28px;margin-bottom:16px}.price small{font-weight:500;font-size:15px}.price em{display:block;font-style:normal;font-weight:400;font-size:15px}
-.track>.btn-s{margin-top:auto}.track .price+.btn-s{margin-top:0}
-.ask{text-align:center;margin-top:8px;padding:10px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
-.pill{align-self:flex-start;background:var(--board);color:#fff;font-weight:600;font-size:14px;padding:5px 14px;border-radius:99px;margin-bottom:12px}
-@media(max-width:940px){.grid3{grid-template-columns:1fr}}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:0 72px;margin-top:44px}
+.more article{padding:34px 0 38px;border-top:1px solid var(--line)}
+.more p{color:var(--mute);margin:10px 0 18px;text-wrap:pretty}
+.more .link+.link{margin-inline-start:26px}
 
-.months{display:grid;align-items:start;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
-.month{background:var(--card);border-radius:32px;padding:26px;border:2px solid var(--line);--c:var(--sun)}
-.month:nth-child(2){--c:var(--sky)}.month:nth-child(3){--c:#ffc2b3}
-.month h3{font-size:15px;font-weight:600;letter-spacing:0;background:var(--c);display:inline-block;padding:6px 14px;border-radius:99px}
-.month h4{font-size:23px;font-weight:700;line-height:1.25;margin:14px 0 14px;min-height:2.5em}
-.les{border-top:1px solid var(--line);scroll-margin-top:96px}
-.les summary{cursor:pointer;list-style:none;display:flex;gap:14px;padding:14px 0}
-.les summary::-webkit-details-marker,.faq summary::-webkit-details-marker{display:none}
-.les i{flex:none;width:38px;height:38px;border-radius:12px;background:var(--c);font-style:normal;font-weight:700;display:grid;place-items:center}
-.les summary b{display:block;font-weight:600;line-height:1.35}.les summary span{color:var(--mute);font-size:15px}
-.les summary em{display:block;font-style:normal;font-weight:600;font-size:14px;color:var(--green)}.les[open] summary em{display:none}
-.les[open] i{background:var(--board);color:#fff}
-.les .in{background:#f3f7ee;border-radius:20px;padding:18px;margin-bottom:14px;display:grid;gap:10px;font-size:16px}
-.les ul{list-style:none}.les .in .btn{font-size:16px;margin-top:4px;padding:12px 16px}
-.out{margin-top:16px;background:var(--c);border-radius:18px;padding:14px 16px;font-size:16px}
-@media(max-width:940px){.months{grid-template-columns:1fr}.month h4{min-height:0}}
+.me{display:grid;grid-template-columns:5fr 6fr;gap:72px}
+.me p+p{margin-top:16px}
+.me dl{display:grid;grid-template-columns:repeat(4,auto);gap:20px 34px;margin-top:38px;padding-top:28px;border-top:1px solid var(--line);justify-content:space-between}
+.me dt{font-size:30px;font-weight:600;line-height:1.2}.me dd{color:var(--mute);font-size:16px}
 
-#org{background:var(--sky)}#org .tag,#org .lead{color:var(--ink)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;counter-reset:s}
-.step{counter-increment:s;padding-inline-end:32px;position:relative}
-.step::before{content:counter(s);display:grid;place-items:center;width:64px;height:64px;border-radius:20px;background:var(--board);color:var(--sun);font:400 42px/1 var(--chalk);margin-bottom:20px;position:relative;z-index:1}
-.step:not(:last-child)::after{content:"";position:absolute;top:30px;inset-inline:80px 16px;border-top:4px dotted var(--board)}
-.step h3{font-size:25px;font-weight:700;margin-bottom:8px}
-@media(max-width:860px){.steps{grid-template-columns:1fr;gap:28px}.step{padding:0;padding-inline-start:84px}.step::before{position:absolute;inset-inline-start:0}.step:not(:last-child)::after{display:none}}
+.join{background:var(--night);color:#fff}
+.join .wrap{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:start}
+.join .lead{color:#c3cfe4}.join .lead a{text-decoration:underline;text-underline-offset:5px;color:#fff}
+form{background:#fff;color:var(--ink);padding:34px 36px 32px;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+form .full{grid-column:1/-1}
+label{display:block;font-weight:500;margin-bottom:7px}
+input,select{width:100%;min-height:54px;font:400 18px/1.3 var(--font);color:var(--ink);background-color:#fff;border:1px solid #8a97ad;border-radius:6px;padding:10px 14px}
+select{appearance:none;-webkit-appearance:none;padding-inline-end:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%230b1930' stroke-width='2'%3E%3Cpath d='M1 1l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 16px center}
+input[aria-invalid=true]{border:2px solid #b3261e}
+form .btn{width:100%}
+#msg{font-size:16px;color:var(--mute)}#msg.bad{color:#b3261e;font-weight:500}
+.foot{padding:34px 0 44px;font-size:16px;color:var(--mute)}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap}
+.foot a{text-decoration:underline;text-underline-offset:4px;margin-inline-start:22px}
 
-.teach{background:var(--board);color:#fff;border-radius:36px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
-.teach .tag{color:var(--mint)}.teach p{color:#dcefe6;font-size:19px;margin-bottom:26px}
-.teach .btn-p{background:var(--sun);color:var(--ink)}.teach .btn-p:hover{background:#ffe08a}
-.t4>div{padding:18px 0;border-top:1px solid rgba(255,255,255,.2);display:flex;gap:18px;align-items:center}.t4>div:first-child{border:0}
-.t4 i{font:400 44px/1 var(--chalk);color:var(--sun);width:34px;text-align:center}
-.t4 b{display:block;font-weight:600;font-size:19px}.t4 span{color:#bfd9ce}
-@media(max-width:860px){.teach{grid-template-columns:1fr}}
-
-.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,80px)}
-.faq details{border-bottom:2px solid var(--line);padding:6px 0}
-.faq summary{cursor:pointer;font-weight:600;font-size:20px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
-.faq summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:12px;background:var(--mint);display:grid;place-items:center;font-size:24px}
-.faq details[open] summary::after{content:"–";background:var(--sun)}
-.faq details p{color:var(--mute);padding-bottom:18px;max-width:60ch}
-@media(max-width:860px){.faq{grid-template-columns:1fr}}
-
-.join{background:var(--sun)}.join .tag,.join .lead{color:var(--ink)}
-.join-g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}
-form{background:#fff;border-radius:32px;padding:clamp(22px,3vw,36px);display:grid;gap:20px}
-form label,legend{font-weight:600;margin-bottom:8px;display:block}
-input[type=text],input[type=tel]{width:100%;font:inherit;min-height:54px;padding:12px 16px;border:2px solid var(--line);border-radius:16px;background:#fff;color:var(--ink)}
-input:focus{border-color:var(--green);outline:none}
-fieldset{border:0}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{margin:0;cursor:pointer;position:relative}
-.chips input{position:absolute;opacity:0}
-.chips span{display:block;padding:11px 16px;border-radius:14px;background:#f3f7ee;font-weight:500}
-.chips input:checked+span{background:var(--board);color:#fff}.chips input:focus-visible+span{outline:3px solid var(--coral);outline-offset:2px}
-form .btn{width:100%}.note{font-size:15px;color:var(--mute);text-align:center}
-@media(max-width:860px){.join-g{grid-template-columns:1fr}}
-
-.wa{position:fixed;bottom:18px;left:18px;z-index:30;background:var(--ink);color:#fff;font-weight:600;padding:13px 20px;border-radius:16px;box-shadow:0 10px 30px rgba(8,54,41,.3);transition:.2s}.wa.hide{opacity:0;visibility:hidden}
-footer{padding:40px 0 100px;background:var(--board-d);color:#bfd9ce;font-size:15px;text-align:center}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-
-/* living board */
-.nav{height:68px}.hero-g{grid-template-columns:.95fr 1.05fr;padding-block:0;min-height:min(680px,78vh);position:relative}
-.hero-g>div:first-child{padding-block:52px;position:relative;z-index:2}
-.draw{position:absolute;inset-block:0;inset-inline-end:calc(-1*max(24px,(min(100vw - 32px,1400px) - 1180px)/2 + 24px));width:62%;z-index:1;overflow:hidden}
-.draw canvas{position:absolute;inset:0;width:100%;height:100%}
-#hand{position:absolute;left:0;top:0;width:10px;height:10px;overflow:visible;will-change:transform;filter:none}
-.pause{margin-top:18px;background:none;border:0;color:#bfd9ce;font:500 15px "Rubik",Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;min-height:44px;cursor:pointer}
-.strip{border-top:1px solid rgba(255,255,255,.18);padding-block:36px 40px}
-.demo{grid-template-columns:.85fr 1.15fr;gap:clamp(24px,4vw,64px);align-items:center}.demo .chalk{min-height:0;font-size:clamp(28px,3vw,40px)}.demo .ex{margin-top:12px;font-size:15px}
-.res{display:grid;gap:16px}.outs{min-height:150px;align-items:center}.outs>div{display:none;transition:none}.outs>div.on{display:block;animation:pop .4s ease-out}
-@keyframes pop{from{opacity:0;transform:translateY(14px)}}
-.demo[data-v="0"] .chalk mark{color:#fff}
-.band{overflow:hidden;padding:34px 0 4px}.band div{display:flex;width:max-content;animation:run 70s linear infinite}
-.band span{font-size:clamp(22px,2.6vw,34px);font-weight:700;letter-spacing:-.02em;white-space:nowrap;padding-inline:22px;display:flex;align-items:center;gap:44px}
-.band span::after{content:"";width:34px;height:10px;border-radius:9px;rotate:-8deg;background:var(--coral)}.band span:nth-child(3n+2)::after{background:#6cc3ec}.band span:nth-child(3n)::after{background:var(--sun)}
-@keyframes run{to{transform:translateX(50%)}}
-.track{background:#fff;padding:0 0 26px;overflow:hidden}.track>*{margin-inline:28px}.track .top{margin:0;padding:26px 28px 24px;background:var(--c);display:flex;flex-direction:column;align-items:flex-start;min-height:184px}
-.track .top h3{font-size:clamp(28px,2.5vw,34px);font-weight:800;margin:0 0 12px;line-height:1.1}.track .ppl{font-size:19px;font-weight:600;letter-spacing:0;margin-top:auto}.track .ppl small{font-size:inherit}
-.track .top+p{margin-top:20px}@media(max-width:940px){.track .top{min-height:0}.track .ppl{margin-top:6px}}.track>.btn{margin-inline:28px}
-/* arrives as you scroll */
-.js .in-v{opacity:0;transform:translateY(34px)}.js .in-v.seen{opacity:1;transform:none;transition:opacity .6s var(--d,0s),transform .7s cubic-bezier(.2,.9,.3,1.15) var(--d,0s)}
-.ul{display:block;width:min(230px,60%);height:14px;margin:-4px 0 16px;overflow:visible}.ul path{fill:none;stroke:var(--coral);stroke-width:6;stroke-linecap:round;stroke-dasharray:240}.js .ul path{stroke-dashoffset:240}.js .seen .ul path,.js .ul.seen path{stroke-dashoffset:0;transition:stroke-dashoffset .9s .25s}
-.still .band div{animation-play-state:paused}.still .outs>div,.still h1 path{animation:none}
-@media(max-width:940px){.hero-g{display:block;min-height:0}.hero-g>div:first-child{padding-block:34px 0}.draw{position:relative;inset:auto;width:calc(100% + 48px);margin-inline:-24px;height:330px}.demo{grid-template-columns:1fr}.outs{min-height:0}.pause{margin-top:8px}}
-@media(max-width:480px){.nav{height:58px}.logo i{width:40px;height:40px}.menu summary{min-height:44px;padding:9px 14px}.hero p.sub{margin:26px 0 20px}.board .cta .btn-s{box-shadow:none;min-height:44px;padding:4px;text-decoration:underline;text-underline-offset:5px;background:none;color:#fff}.pause{display:block;margin:0 auto}}
-@media(prefers-reduced-motion:reduce){.pause{display:none}.js .in-v{opacity:1;transform:none}.js .ul path{stroke-dashoffset:0}}
+@media(max-width:1080px){.nav{display:none}.menu{display:block}.bar{gap:12px}.bar .btn{margin-inline-start:auto}
+ .course{grid-template-columns:1fr;gap:44px}.deal{position:static;order:-1}.deal dl{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}.case,.me,.join .wrap{gap:44px}}
+@media(max-width:820px){body{font-size:17px}.band{padding:68px 0}html{scroll-padding-top:80px}
+ .bar{min-height:68px}
+ .hero{grid-template-columns:1fr;min-height:0}.say{padding:44px 24px 40px}.say p{font-size:19px;margin:18px 0 28px}
+ .face{height:min(104vw,480px);background:linear-gradient(#03091a,#040f24)}.face img{object-fit:contain}.face figcaption{padding:70px 24px 20px}
+ .facts{grid-template-columns:1fr 1fr}.facts div{padding:20px 0;border:0;border-top:1px solid var(--line)}.facts div:nth-child(-n+2){border-top:0}.facts div:nth-child(even){padding-inline-start:20px;border-inline-start:1px solid var(--line)}.facts dt{font-size:20px}.facts dd{font-size:16px}
+ .cases{margin-top:36px}.case,.me,.join .wrap,.more,.free{grid-template-columns:1fr;gap:28px}.case{padding:40px 0}.doc{padding:22px 22px 26px}
+ .more{gap:0}.free{gap:12px}
+ .syl thead{display:none}.syl tbody:first-of-type .u th{padding-top:0}
+ .syl tr:not(.u){display:grid;grid-template-columns:34px 1fr;border-bottom:1px solid var(--line);padding:13px 0}.syl tr:not(.u) td{border:0;padding:0;width:auto}.syl td:nth-child(3){grid-column:2}
+ .deal{padding:28px 24px}.deal dl{grid-template-columns:1fr}
+ .shop li{grid-template-columns:1fr auto;gap:6px 20px;padding:22px 0}.shop h3{align-self:end}.shop .btn{grid-column:1/-1;margin-top:8px;width:100%}
+ .me dl{grid-template-columns:1fr 1fr}
+ form{grid-template-columns:1fr;padding:26px 22px}.foot a{margin:0;margin-inline-end:22px}}
+@media(max-width:560px){.acts .btn{width:100%}.bar{gap:10px}.logo{gap:10px;font-size:18px}.bar .btn{padding:8px 14px;font-size:16px}}
+@media(max-width:380px){.bar{gap:8px}.logo{gap:8px;font-size:17px}.logo i{width:40px;height:40px}.menu summary{width:44px}.bar .btn{padding:8px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.top,.join form,.menu{display:none}.deal,.join,.face{background:none;color:#000}}
 </style>
 </head>
-<body><script>document.documentElement.classList.add("js")</script>
-
-<header>
-  <div class="wrap nav">
-    <a class="logo" href="#top"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
-    <nav>
-      <a href="#digital">לומדים לבד</a>
-      <a href="#tracks">לומדים איתנו</a>
-      <a href="#teachers">לחדר מורים</a>
-      <a href="#org">לארגונים</a>
-      <a href="#syllabus">סילבוס</a>
-      <a href="#about">מי אני</a>
-    </nav>
-    <details class="menu"><summary>תפריט</summary><div><a href="#digital">לומדים לבד</a><a href="#tracks">לומדים איתנו</a><a href="#teachers">לחדר מורים</a><a href="#org">לארגונים</a><a href="#syllabus">סילבוס</a><a href="#about">מי אני</a><a href="#join">לשיחת היכרות</a></div></details>
-    <a class="btn btn-p" href="#join">לשיחת היכרות</a>
-  </div>
-</header>
+<body>
+<a class="skip" href="#top">דילוג לתוכן</a>
+<header class="top"><div class="wrap bar">
+  <a class="logo" href="/"><i aria-hidden="true">ל</i><span>אמיתי לוי<small>ללמוד וללמד</small></span></a>
+  <nav class="nav" aria-label="ראשי"><a href="#who">למי זה מתאים</a><a href="#course">הקורס</a><a href="#digital">קורסים דיגיטליים</a><a href="#teachers">לבתי ספר ולארגונים</a><a href="#about">מי אני</a></nav>
+  <a class="btn" href="#join">שיחת היכרות</a>
+  <details class="menu"><summary aria-label="תפריט"><svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 1h22M0 8h22M0 15h22"/></svg></summary><div><a href="#who">למי זה מתאים</a><a href="#course">הקורס</a><a href="#digital">קורסים דיגיטליים</a><a href="#teachers">לבתי ספר ולארגונים</a><a href="#about">מי אני</a></div></details>
+</div></header>
 
 <main id="top">
 <section class="hero">
-  <div class="board"><div class="wrap">
-  <div class="hero-g">
-    <div>
-      <span class="tag">אקדמיה למקצועות העתיד · מחזור ינואר 2027</span>
-      <h1><em>ללמוד</em><span>וללמד.<svg viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M396 12C300 2 210 20 120 9 80 5 40 8 5 14"/></svg></span></h1>
-      <p class="sub">קורס יסודות AI למתחילים. לומדים לבקש נכון, לבדוק, ליצור ולבנות עוזר אישי ואוטומציה ראשונה. בקבוצת יסודות של 3 עד 5 משתתפים, עם ליווי בזמן התרגול.</p>
-      <div class="cta">
-        <a class="btn btn-p" href="#tracks">אני רוצה ללמוד AI</a>
-        <a class="btn btn-s" href="#org">אני רוצה הכשרה לצוות</a>
-      </div>
-      <button class="pause" type="button" aria-pressed="false">עצירת תנועה</button>
-    </div>
-    <div class="draw" aria-hidden="true"><canvas id="cv"></canvas>
-      <svg id="hand" viewBox="0 0 10 10"><path d="M150 196 C190 176 236 190 254 222 L470 650 L196 700 Z" fill="#ff8266"/><path d="M150 196 C166 188 176 186 188 186 L310 690 L196 700 Z" fill="#e4674c"/><path d="M139 205 C160 180 226 172 252 204 C260 214 258 228 248 234 C222 216 184 222 164 240 C152 246 132 222 139 205Z" fill="#ffb3a1"/><path d="M92 92 C122 72 168 82 190 116 C206 142 220 168 232 196 C206 186 176 194 156 216 C140 190 116 176 96 162 C74 146 70 110 92 92Z" fill="#d99a72"/><path d="M70 118 C76 146 116 176 156 216 C160 210 166 205 173 201 C150 178 112 152 96 122 C88 108 74 104 70 118Z" fill="#b97a55"/><path d="M66 104 C54 112 54 128 66 136 C82 146 100 150 112 142 C122 134 116 120 102 116 Z" fill="#c98a63"/><path d="M60 86 C46 94 46 112 60 119 C78 128 104 134 116 124 C126 114 116 100 100 97 Z" fill="#d39369"/><g transform="rotate(46)"><rect x="0" y="-7.5" width="86" height="15" rx="4" fill="#fffdf2"/><rect x="0" y="1.5" width="86" height="6" rx="3" fill="#ddd8c4"/></g><path d="M44 62 C34 68 34 82 44 90 C62 104 96 116 114 106 C126 98 120 84 106 80 C86 76 66 66 58 60 C53 57 48 58 44 62Z" fill="#dea079"/><path d="M30 22 C38 14 50 16 56 24 C70 44 92 56 122 70 C148 82 150 108 128 112 C100 112 66 84 46 58 C36 46 24 32 30 22Z" fill="#e8ae88"/><path d="M30 22 C38 14 50 16 56 24 C64 36 74 45 88 53 C74 52 56 40 46 28 C41 22 35 19 30 22Z" fill="#f6c6a4"/><path d="M31 21 C36 15 44 16 48 21 C45 27 39 31 33 32 C30 28 29 24 31 21Z" fill="#fbdcc6"/><path d="M34 60 C28 50 34 42 44 46 C60 54 74 66 90 84 C104 100 100 124 84 118 C66 108 46 82 34 60Z" fill="#e2a47c"/><path d="M34 60 C28 50 34 42 44 46 C54 51 62 57 70 64 C58 64 46 62 34 60Z" fill="#f1bd99"/></svg></div>
+  <div class="say">
+    <h1>קורס AI מעשי, בקבוצה קטנה, בראש העין.</h1>
+    <p>12 מפגשים למתחילים. עובדים על המשימות שלכם, ובסוף כל מפגש יש תוצר אחד ביד.</p>
+    <div class="acts"><a class="btn" href="#course">לפרטי הקורס</a><a class="link" href="#digital">קורסים דיגיטליים, מ־49 ₪</a></div>
   </div>
-  <div class="strip"><div class="demo" data-v="0" aria-label="הדגמה: מה עושים עם סיכום ישיבה">
-      <div class="say"><p class="chalk"><mark>דנה שולחת הצעה עד חמישי</mark>, <mark>יוסי בודק תקציב</mark>, ואה! <mark>לקבוע פגישה עם הספק</mark></p><p class="ex">דוגמה. לחצו על השלבים וראו מה AI עושה מהערה אחת.</p></div>
-      <div class="res"><div class="tabs" role="tablist" aria-label="שלבים">
-        <button role="tab" id="tb0" aria-controls="o0" aria-selected="true">סיכום ישיבה</button>
-        <button role="tab" id="tb1" aria-controls="o1" aria-selected="false" tabindex="-1">חילוץ משימות</button>
-        <button role="tab" id="tb2" aria-controls="o2" aria-selected="false" tabindex="-1">אוטומציה</button>
-      </div>
-      <div class="outs">
-        <div role="tabpanel" id="o0" aria-labelledby="tb0" class="on"><div class="sum"><b>סוכם בישיבה</b>ההצעה יוצאת ללקוח השבוע. לפני כן בודקים תקציב ומתאמים פגישה עם הספק.</div></div>
-        <div role="tabpanel" id="o1" aria-labelledby="tb1"><div class="notes"><div><b>דנה</b>לשלוח הצעה<small>עד חמישי</small></div><div><b>יוסי</b>לבדוק תקציב<small>חסר תאריך</small></div><div><b>מי?</b>לקבוע פגישה עם הספק<small>חסר אחראי</small></div></div></div>
-        <div role="tabpanel" id="o2" aria-labelledby="tb2"><div class="auto"><div>סיכום חדש נשמר</div><svg viewBox="0 0 34 20" aria-hidden="true"><path d="M32 10H3m8-7-8 7 8 7"/></svg><div>המשימות נכנסות לטבלה</div><svg viewBox="0 0 34 20" aria-hidden="true"><path d="M32 10H3m8-7-8 7 8 7"/></svg><div>כל אחד מקבל תזכורת</div></div></div>
-      </div>
-      
-    </div></div>
+  <figure class="face"><img src="/amitai-levi.webp" width="960" height="1080" alt="אמיתי לוי" fetchpriority="high"><figcaption><b>אמיתי לוי</b>מייסד האקדמיה</figcaption></figure>
+</section>
+<div class="wrap"><dl class="facts">
+  <div><dt>12 מפגשים</dt><dd>פעם בשבוע, 3 שעות אקדמיות</dd></div>
+  <div><dt>3 עד 5 משתתפים</dt><dd>ליווי צמוד בזמן התרגול</dd></div>
+  <div><dt>ראש העין</dt><dd>Brain Embassy, המלאכה 16</dd></div>
+  <div><dt>למתחילים</dt><dd>בלי ידע מוקדם</dd></div>
+</dl></div>
+
+<section class="band" id="who"><div class="wrap">
+  <h2>קורס אחד. כל אחד עובד על המשימה שלו.</h2>
+  <p class="lead">שלוש דוגמאות למה שעושים. <mark>בוורוד: מה שנשאר לכם.</mark></p>
+  <div class="cases">
+    <article class="case" id="morim">
+      <div><h3>מורים: דף עבודה לשיעור של מחר</h3>
+        <p>ה־AI מכין טיוטה. אתם פותרים אותה לבד, מתקנים ומתאימים לכיתה. לא מכניסים פרטים של תלמידים.</p>
+        <a class="link" href="/kurs/teachers/">AI למורים, קורס דיגיטלי ב־99 ₪</a><a class="link" href="#teachers">סדנה אצלכם בחדר המורים</a></div>
+      <div class="doc"><h4>דף עבודה: שברים, כיתה ד׳</h4>
+        <ol><li>דני אכל <span class="fr">2/8</span> מהפיצה ונועה אכלה <span class="fr">3/8</span>. איזה חלק אכלו יחד?</li><li>מה גדול יותר, <span class="fr">1/3</span> או <span class="fr">1/5</span>? הסבירו.</li><li>כתבו שבר ששווה ל־<span class="fr">1/2</span>.</li></ol>
+        <p class="who">מפתח תשובות</p><p><span class="fr">5/8</span>, <span class="fr">1/3</span>, למשל <span class="fr">2/4</span></p>
+        <p class="yours"><b>נשאר לכם:</b> לפתור לבד ולוודא שהמפתח נכון.</p></div>
+    </article>
+    <article class="case" id="asakim">
+      <div><h3>בעלי עסקים: מהודעה של לקוח להצעת מחיר</h3>
+        <p>ה־AI מנסח תשובה ושואל מה חסר. את המחיר ואת המועד קובעים אתם.</p>
+        <a class="link" href="/kurs/business/">AI לעסק קטן, קורס דיגיטלי ב־99 ₪</a></div>
+      <div class="doc"><h4>טיוטת תשובה ללקוחה</h4>
+        <p class="who">רונית כתבה</p><p>שלום, כמה עולה לצבוע דירת 3 חדרים? אפשר עד סוף החודש?</p>
+        <p class="who">הטיוטה</p><p>שלום רונית, תודה שפנית. כדי לתת מחיר מדויק: כמה מטרים הדירה? יש קירות שצריך לתקן? לבן או צבע אחר?</p>
+        <p class="yours"><b>נשאר לכם:</b> לקבוע מחיר ומועד.</p></div>
+    </article>
+    <article class="case" id="mathilim">
+      <div><h3>מתחילים: משימה אחת מהיום־יום</h3>
+        <p>מתחילים ממשהו קטן שצריך ממילא, ולומדים לבקש, לבדוק ולתקן.</p>
+        <a class="link" href="/kurs/basics/">AI מאפס, קורס דיגיטלי ב־49 ₪</a></div>
+      <div class="doc"><h4>הודעה לוועד הבית</h4>
+        <p class="who">הבקשה</p><p>כתוב הודעה קצרה ומנומסת לוועד הבית: האור בחדר המדרגות בקומה 2 לא עובד.</p>
+        <p class="who">התשובה</p><p>שלום, האור בחדר המדרגות בקומה 2 לא עובד. אפשר לטפל בזה השבוע? תודה רבה.</p>
+        <p class="yours"><b>נשאר לכם:</b> לוודא שהקומה נכונה ושהטון מתאים.</p></div>
+    </article>
   </div>
-  <aside class="next" aria-label="המחזור הקרוב">
-    <div><h3>המחזור הקרוב</h3><span class="when">ינואר 2027 · ראש העין</span></div>
-    <div><b>12 מפגשים</b><span>3 שעות אקדמיות, פעם בשבוע</span></div>
-    <div><b>למתחילים</b><span>בלי ידע מוקדם</span></div>
-    <div><b><bdi dir="ltr">3–5</bdi> משתתפים</b><span>בקבוצת יסודות</span></div>
-    <div><b>תיק תוצרים ופרויקט</b><span>בסיום</span></div>
-  </aside>
-  </div></div>
-</section>
+</div></section>
 
-<div class="band" aria-hidden="true"><div><span>כרטיס ״מה כן ומה לא״ אישי וחשבונות פעילים</span><span>מפת כלים אישית</span><span>מאגר אישי של 10 פרומפטים</span><span>ערכת כתיבה: 3 תבניות בסגנון שלי</span><span>דף מחקר מבוסס מקורות</span><span>מחברת ידע שעונה מתוך המסמכים שלי</span><span>סיכום נתונים עם גרף אחד ומסקנה</span><span>מצגת של 6 שקופיות</span><span>תמונה וסרטון של 30 שניות עם כתוביות</span><span>עוזר אישי עובד עם כרטיס הוראות</span><span>אוטומציה אחת: טופס, טבלה והתראה</span><span>פרויקט מוצג ותוכנית ל־30 יום</span><span>כרטיס ״מה כן ומה לא״ אישי וחשבונות פעילים</span><span>מפת כלים אישית</span><span>מאגר אישי של 10 פרומפטים</span><span>ערכת כתיבה: 3 תבניות בסגנון שלי</span><span>דף מחקר מבוסס מקורות</span><span>מחברת ידע שעונה מתוך המסמכים שלי</span><span>סיכום נתונים עם גרף אחד ומסקנה</span><span>מצגת של 6 שקופיות</span><span>תמונה וסרטון של 30 שניות עם כתוביות</span><span>עוזר אישי עובד עם כרטיס הוראות</span><span>אוטומציה אחת: טופס, טבלה והתראה</span><span>פרויקט מוצג ותוכנית ל־30 יום</span></div></div>
-
-<section class="stats" aria-label="ניסיון במספרים">
-  <div class="wrap">
-    <div class="stat"><b><bdi dir="ltr">12+</bdi></b><span>שנים בהוראה והדרכה</span></div>
-    <div class="stat"><b><bdi dir="ltr">350+</bdi></b><span>מסגרות חינוך שהוקמו</span></div>
-    <div class="stat"><b>12</b><span>רשויות מקומיות</span></div>
-    <div class="stat"><b><bdi dir="ltr">10,000+</bdi></b><span>משתתפים</span></div>
+<section class="band mist" id="course"><div class="wrap" id="tracks">
+  <h2>הקורס בראש העין</h2>
+  <p class="lead">36 שעות אקדמיות של יסודות AI, מהצעד הראשון ועד פרויקט אישי.</p>
+  <div class="course">
+    <table class="syl" id="syllabus">
+      <thead><tr><th></th><th scope="col">מה לומדים</th><th scope="col">עם מה יוצאים</th></tr></thead>
+      <!-- syllabus:start -->
+<tbody><tr class="u"><th colspan="3" scope="rowgroup">יסודות</th></tr><tr id="lesson-1"><td>1</td><td><a href="/lessons/1/">מבוא: מה זה AI ואיך הוא עובד</a></td><td>כרטיס ״מה כן ומה לא״ אישי וחשבונות פעילים</td></tr><tr id="lesson-2"><td>2</td><td><a href="/lessons/2/">הכלים המובילים: מי מתאים למה</a></td><td>מפת כלים אישית</td></tr><tr id="lesson-3"><td>3</td><td><a href="/lessons/3/">כתיבת פרומפטים: לבקש ולקבל</a></td><td>מאגר אישי של 10 פרומפטים</td></tr><tr id="lesson-4"><td>4</td><td><a href="/lessons/4/">כתיבה, מיילים וסיכומים</a></td><td>ערכת כתיבה: 3 תבניות בסגנון שלי</td></tr></tbody>
+<tbody><tr class="u"><th colspan="3" scope="rowgroup">עבודה חכמה</th></tr><tr id="lesson-5"><td>5</td><td><a href="/lessons/5/">חיפוש, מחקר ובדיקת עובדות</a></td><td>דף מחקר מבוסס מקורות</td></tr><tr id="lesson-6"><td>6</td><td><a href="/lessons/6/">עבודה עם מסמכים ובסיס ידע</a></td><td>מחברת ידע שעונה מתוך המסמכים שלי</td></tr><tr id="lesson-7"><td>7</td><td><a href="/lessons/7/">טבלאות ונתונים בלי פחד</a></td><td>סיכום נתונים עם גרף אחד ומסקנה</td></tr><tr id="lesson-8"><td>8</td><td><a href="/lessons/8/">מצגות ועיצוב</a></td><td>מצגת של 6 שקופיות</td></tr></tbody>
+<tbody><tr class="u"><th colspan="3" scope="rowgroup">יצירה ובנייה</th></tr><tr id="lesson-9"><td>9</td><td><a href="/lessons/9/">תמונה, קול ווידאו</a></td><td>תמונה וסרטון של 30 שניות עם כתוביות</td></tr><tr id="lesson-10"><td>10</td><td><a href="/lessons/10/">בונים עוזר אישי</a></td><td>עוזר אישי עובד עם כרטיס הוראות</td></tr><tr id="lesson-11"><td>11</td><td><a href="/lessons/11/">אוטומציה ראשונה</a></td><td>אוטומציה אחת: טופס, טבלה והתראה</td></tr><tr id="lesson-12"><td>12</td><td><a href="/lessons/12/">פרויקט גמר והצגה</a></td><td>פרויקט מוצג ותוכנית ל־30 יום</td></tr></tbody>
+<!-- syllabus:end -->
+    </table>
+    <aside class="deal" aria-label="מחיר ופרטים">
+      <p class="price">7,500 ₪</p><p class="per">למשתתף, כולל מע״מ. עד 3 תשלומים.</p>
+      <dl><div><dt>פתיחה</dt><dd>התאריך יפורסם כאן</dd></div><div><dt>מקום</dt><dd>Brain Embassy, המלאכה 16, ראש העין</dd></div><div><dt>כלול במחיר</dt><dd>גם הקורס הדיגיטלי המלא</dd></div></dl>
+      <a class="btn" href="#join" data-track="הקורס בראש העין">עדכנו אותי כשייפתח מחזור</a>
+      <small>ההרשמה והתשלום ייפתחו יחד עם התאריך.</small>
+    </aside>
   </div>
-</section>
-<section id="doors" aria-label="שתי דרכים ללמוד"><div class="wrap"><style>.dr{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}.dr a{border-radius:var(--r);padding:30px;display:grid;gap:8px;align-content:start}.dr h2{margin:0;font-size:clamp(28px,5vw,38px)}.dr p{margin:0;font-size:19px}.dr b{margin-top:8px;text-decoration:underline}.dr .d1{background:#ffd45e;color:#10261f}.dr .d2{background:#0d4a3a;color:#fff}.dr .d2 h2{color:#fff}</style>
-<div class="dr"><a class="d1" href="#digital"><h2>לומדים לבד</h2><p>קורס דיגיטלי. נפתח מיד, מתי שנוח לכם. מ־49 ₪.</p><b>לקורסים הדיגיטליים</b></a><a class="d2" href="#tracks"><h2>לומדים איתנו</h2><p>פנים אל פנים: סדנה לחדר מורים, קבוצה קטנה, אחד על אחד או צוות שלם.</p><b>לקורסים הפרונטליים</b></a></div></div></section>
+  <p style="margin-top:36px"><a class="link" href="/syllabus/">הסילבוס המלא ומערכי השיעור</a></p>
+</div></section>
 
-<section id="about">
-  <div class="wrap about">
-    <div class="mono"><b>ללמוד<br>וללמד</b></div>
-    <div>
-      <span class="tag">מי אני</span>
-      <h2>אמיתי לוי. קודם כל מורה.</h2>
-      <p><strong>מלמד מאז 2014.</strong> הקמתי וניהלתי רשתות חינוך עם מאות מסגרות, אלפי ילדים ועשרות אנשי צוות.</p>
-      <p><strong>היום אני מלמד את מה שאני עושה כל יום:</strong> בונה אתרים, מערכות ואוטומציות עם AI — ומראה לאנשים איך לעשות את זה בעצמם.</p>
-      <p><strong>למה ״ללמוד וללמד״?</strong> כי בעולם שמשתנה כל שבוע, מי שמלמד חייב להמשיך ללמוד.</p>
-    </div>
+<section class="band" id="digital"><div class="wrap">
+  <h2>קורסים דיגיטליים</h2>
+  <p class="lead">לומדים לבד, מתי שנוח. השיעור הראשון בכל קורס בחינם, והשאר נפתח מיד אחרי התשלום.</p>
+  <ul class="shop">
+    <li><div><h3>יסודות AI, הקורס המלא</h3><p>12 שיעורים, מבחנים קצרים ודפי עבודה שנשמרים</p></div><b>149 ₪</b><a class="btn" href="/kita/">לשיעור הראשון</a></li>
+    <li><div><h3>AI למורים</h3><p>שיעורים, דפי עבודה, משוב והודעות להורים</p></div><b>99 ₪</b><a class="btn" href="/kurs/teachers/">לשיעור הראשון</a></li>
+    <li><div><h3>AI לעסק קטן</h3><p>לקוחות, פוסטים, הצעות מחיר ומספרים</p></div><b>99 ₪</b><a class="btn" href="/kurs/business/">לשיעור הראשון</a></li>
+    <li><div><h3>AI מאפס</h3><p>לבקש, לתקן ולבדוק. שישה שיעורים קצרים</p></div><b>49 ₪</b><a class="btn" href="/kurs/basics/">לשיעור הראשון</a></li>
+    <li><div><h3>שלושת הקורסים הקצרים יחד</h3><p>18 שיעורים ו־54 בקשות מוכנות. בנפרד: 247 ₪</p></div><b>179 ₪</b><a class="btn" href="/kurs/#all">לפרטי החבילה</a></li>
+  </ul>
+  <div class="free"><h3>בחינם, בלי הרשמה</h3>
+    <ul><li><a class="link" href="/free/prompts-teachers/">10 בקשות מוכנות למורים</a></li><li><a class="link" href="/free/prompts-business/">10 בקשות מוכנות לעסקים</a></li><li><a class="link" href="/free/chatgpt-beginners/">10 בקשות ראשונות למתחילים</a></li></ul>
+    <ul><li><a class="link" href="/free/guides/10-prompts-for-teachers.pdf">שבוע של שיעורים, מדריך PDF</a></li><li><a class="link" href="/free/guides/ai-tutor-for-parents.pdf">AI בבית, מדריך PDF להורים</a></li><li><a class="link" href="/free/guides/two-robots-method.pdf">שיטת שני הרובוטים, מדריך PDF</a></li></ul></div>
+</div></section>
+
+<section class="band mist" id="teachers"><div class="wrap" id="org">
+  <h2>עוד דרכים ללמוד איתנו</h2>
+  <div class="more">
+    <article><h3>סדנה לחדר המורים</h3><p>שעתיים, אצלכם בבית הספר. כל מורה מגיע עם נושא שהוא מלמד מחר, ויוצא עם דף עבודה ומפתח תשובות שבדק בעצמו. אפשר גם סדרה של 4 מפגשים, הרצאה למנהלים או ערב הורים.</p><a class="link" href="#join" data-track="סדנה לחדר מורים">להזמין לחדר המורים</a></article>
+    <article><h3>הכשרת צוות בארגון</h3><p>עד 10 משתתפים מארגון אחד, אצלכם או בראש העין. מתחילים בפגישת אבחון, וממשיכים בהרצאה לצוות או ב־10 מפגשי הטמעה.</p><a class="link" href="#join" data-track="הכשרה לארגון">לתאם שיחה</a></article>
+    <article><h3>אחד על אחד</h3><p>60 דקות על משימה אחת שלכם, במשרד בראש העין או בזום. 1,000 ₪ כולל מע״מ, עד 3 תשלומים.</p><a class="link" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=a8399ba4-72b0-4e1b-824a-028e2c706e9d">לתשלום ושריון מקום</a><a class="link" href="#join" data-track="אחד על אחד">קודם לדבר</a></article>
+    <article><h3>שלב ב׳, לבוגרי הקורס</h3><p>הכשרה של מטמיעי AI לארגונים. עד 10 משתתפים, שני ערבים קבועים בשבוע ופרויקט שטח.</p><a class="link" href="/syllabus/implementers/">לסילבוס שלב ב׳</a></article>
   </div>
-</section>
+</div></section>
 
-<section id="digital"><div class="wrap"><span class="tag">לומדים לבד · קורסים דיגיטליים</span><h2>להתחיל עכשיו</h2><p class="lead">השיעור הראשון בכל קורס בחינם, והשאר נפתח מיד אחרי התשלום.</p>
-<style>.dg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:26px}.dg a{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:8px}.dg a:hover{border-color:var(--green)}.dg h3{font-size:26px}.dg b{font-size:32px}</style>
-<div class="dg"><a href="/kita/"><h3>יסודות AI: הקורס המלא</h3><p>12 שיעורים, מבחנים ודפי עבודה שנשמרים.</p><b>149 ₪</b></a><a href="/kurs/basics/"><h3>AI מאפס</h3><p>למתחילים. לבקש, לתקן ולבדוק.</p><b>49 ₪</b></a><a href="/kurs/business/"><h3>AI לעסק קטן</h3><p>לקוחות, פוסטים, הצעות מחיר ומספרים.</p><b>99 ₪</b></a><a href="/kurs/teachers/"><h3>AI למורים</h3><p>שיעורים, דפי עבודה, משוב והורים.</p><b>99 ₪</b></a></div><p style="margin-top:22px;font-size:20px"><a href="/kurs/#all" style="text-decoration:underline;font-weight:700">חבילה: שלושת הקורסים הקצרים ב־179 ₪</a></p><p style="margin-top:8px;font-size:18px">בחינם: <a href="/free/prompts-teachers/" style="text-decoration:underline">10 פרומפטים למורים</a> · <a href="/free/prompts-business/" style="text-decoration:underline">10 לעסקים</a> · <a href="/free/chatgpt-beginners/" style="text-decoration:underline">10 למתחילים</a><br>מדריכים להורדה: <a href="/free/guides/10-prompts-for-teachers.pdf" style="text-decoration:underline">שבוע של שיעורים</a> · <a href="/free/guides/ai-tutor-for-parents.pdf" style="text-decoration:underline">AI בבית, להורים</a> · <a href="/free/guides/two-robots-method.pdf" style="text-decoration:underline">שיטת שני הרובוטים</a></p></div></section>
-<section id="tracks" class="soft">
-  <div class="wrap">
-    <span class="tag">לומדים איתנו · קורסים פרונטליים</span>
-    <h2>פנים אל פנים</h2>
-    <p class="lead">מתחילים בקורס יסודות בקבוצה קטנה. בוגרי הקורס יכולים להמשיך להכשרה מקצועית, ולמשימה ממוקדת אפשר לקבוע מפגש אישי עם מדריך מהאקדמיה.</p>
-    <div class="grid3">
-      <article class="track hot">
-        <div class="top"><span class="pill">למתחילים</span><h3>יסודות AI בקבוצה קטנה</h3><div class="ppl"><bdi dir="ltr">3–5</bdi> <small>תלמידים</small></div></div>
-        <p>ליווי צמוד. עובדים על העסק שלכם בזמן השיעור.</p>
-        <ul><li>12 מפגשים שבועיים</li><li>גישה לקורס הדיגיטלי המלא</li><li>פרויקט אישי לכל תלמיד</li><li>עבודה על משימה אישית מהעבודה או מהעסק</li></ul>
-        <div class="price">7,500 ₪ <small>למשתתף</small><em>כולל מע״מ · עד 3 תשלומים</em></div>
-        <a class="btn btn-p" href="#join" data-track="יסודות AI">עדכנו אותי כשייפתח מחזור</a>
-        <a class="ask" href="#join" data-track="יסודות AI">לבקשת שיחת היכרות</a>
-      </article>
-      <article class="track">
-        <div class="top"><h3>שלב ב׳ — הכשרה מקצועית</h3><div class="ppl">עד 10 <small>משתתפים</small></div></div>
-        <p>לומדים להטמיע AI בארגון ומתרגלים על פרויקט שטח.</p>
-        <ul><li>לבוגרי קורס היסודות של האקדמיה</li><li>שני ערבי לימוד קבועים בשבוע</li><li>תרגול בהנחיית צוות האקדמיה</li></ul>
-        <a class="btn btn-s" href="/syllabus/implementers/">לסילבוס שלב ב׳</a>
-        <a class="ask" href="#join" data-track="שלב ב׳">לבקשת שיחת היכרות</a>
-      </article>
-      <article class="track">
-        <div class="top"><h3>אחד על אחד</h3><div class="ppl">1:1 <small>אישי</small></div></div>
-        <p>שעה עם מדריך מצוות האקדמיה. בוחרים משימה אחת ועובדים עליה יחד.</p>
-        <ul><li>מפגש בודד או חבילת 3</li><li>במשרד בראש העין או בזום</li><li>למנכ״לים ומקבלי החלטות</li></ul>
-        <div class="price">1,000 ₪ <small>לסשן של 60 דקות</small><em>כולל מע״מ · עד 3 תשלומים</em></div>
-        <a class="btn btn-s" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=a8399ba4-72b0-4e1b-824a-028e2c706e9d" target="_blank" rel="noopener">לתשלום ושריון מקום</a>
-        <a class="ask" href="#join" data-track="1 על 1">קודם רוצה לדבר</a>
-      </article>
-    </div>
+<section class="band" id="about"><div class="wrap me">
+  <h2>אמיתי לוי. קודם כל מורה.</h2>
+  <div>
+    <p>מלמד מאז 2014. הקמתי וניהלתי רשתות חינוך עם מאות מסגרות, אלפי ילדים ועשרות אנשי צוות.</p>
+    <p>היום אני מלמד את מה שאני עושה כל יום: בונה אתרים, מערכות ואוטומציות עם AI, ומראה לאנשים איך לעשות את זה בעצמם.</p>
+    <p>למה ״ללמוד וללמד״? כי בעולם שמשתנה כל שבוע, מי שמלמד חייב להמשיך ללמוד.</p>
+    <dl><div><dt><bdi dir="ltr">350+</bdi></dt><dd>מסגרות חינוך</dd></div><div><dt>12</dt><dd>רשויות מקומיות</dd></div><div><dt><bdi dir="ltr">10,000+</bdi></dt><dd>משתתפים</dd></div><div><dt><bdi dir="ltr">12+</bdi></dt><dd>שנים בהוראה</dd></div></dl>
   </div>
-</section>
-<section id="teachers">
-  <div class="wrap">
-    <div class="teach">
-      <div>
-        <span class="tag">למורים ולחדרי מורים</span>
-        <h2>המורה החדש בעידן ה־AI</h2>
-        <p>סדנה מעשית של שעתיים, אצלכם בבית הספר. כל מורה מגיע עם נושא שהוא מלמד מחר, ויוצא עם דף עבודה ומפתח תשובות שבדק בעצמו.</p><p>אפשר גם סדרה של 4 מפגשים, הרצאה למנהלים או ערב הורים.</p>
-        <a class="btn btn-p" href="#join" data-track="חדר מורים">להזמין לחדר המורים</a>
-      </div>
-      <div class="t4">
-        <div><i>1</i><div><b>AI בהוראה יומיומית</b><span>מערכי שיעור, משימות ושאלונים</span></div></div>
-        <div><i>2</i><div><b>הערכה ומשוב</b><span>הערות לתעודה ותקשורת עם הורים</span></div></div>
-        <div><i>3</i><div><b>המחשה בכיתה</b><span>מצגות, תרשימים וסיפורים לפי גיל</span></div></div>
-        <div><i>4</i><div><b>אתיקה ופרטיות</b><span>כללי שימוש ותוכנית פיילוט לצוות</span></div></div>
-      </div>
-    </div>
-  </div>
-</section>
+</div></section>
 
-<section id="syllabus">
-  <div class="wrap">
-    <span class="tag">הסילבוס</span>
-    <h2>12 מפגשים. בכל מפגש יוצאים עם משהו ביד.</h2>
-    <p class="lead">קורס בסיס למתחילים, 36 שעות אקדמיות. מהצעד הראשון ועד פרויקט אישי. לוחצים על מפגש כדי לראות את התוכן.</p>
-    <a class="btn btn-p" style="margin-top:22px" href="/syllabus/">לסילבוס המלא ולמערכי השיעור</a>
-    <div class="months">
-      <div class="month">
-        <h3>יחידה 1 · יסודות</h3><h4>מבינים את הכלי ומדברים איתו נכון</h4>
-        <details class="les" id="lesson-1"><summary><i>1</i><div><b>מבוא: מה זה AI ואיך הוא עובד</b><span>מודל שפה, יכולות, מגבלות ופרטיות</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>המפגש שמסדר את הראש. מבינים מה קורה מאחורי הצ׳אט, למה הוא מרשים ולמה הוא טועה, ופותחים את הכלים בצורה בטוחה.</p><b>מה לומדים</b><ul><li>מהי בינה מלאכותית ומהי בינה מלאכותית יוצרת</li><li>איך מודל שפה בונה תשובה: מילה אחרי מילה</li><li>למה AI ״ממציא״ ומה זה הזיה</li><li>מה מותר ומה אסור להכניס לצ׳אט</li><li>פתיחת חשבונות והגדרות פרטיות</li></ul><p><b>יוצאים עם:</b> כרטיס ״מה כן ומה לא״ אישי וחשבונות פעילים</p><a class="btn btn-p" href="/lessons/1/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-2"><summary><i>2</i><div><b>הכלים המובילים: מי מתאים למה</b><span>ChatGPT, Claude, Gemini ו־Copilot</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>מכירים את ארבעת הכלים הגדולים מבפנים: מה יש בכל מסך, מה מקבלים בחינם, ואיך בוחרים בלי ללכת לאיבוד.</p><b>מה לומדים</b><ul><li>סיור במסך: שיחות, קבצים, קול, תמונה וזיכרון</li><li>השוואה בין ארבעת הכלים על אותה משימה</li><li>בחינם מול בתשלום: מתי זה מצדיק את עצמו</li><li>הוראות קבועות: ללמד את הכלי מי אני</li><li>סדר בשיחות: שמות, פרויקטים וחיפוש</li></ul><p><b>יוצאים עם:</b> מפת כלים אישית</p><a class="btn btn-p" href="/lessons/2/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-3"><summary><i>3</i><div><b>כתיבת פרומפטים: לבקש ולקבל</b><span>תפקיד, הקשר, משימה, פורמט ושיפור</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>הלב של הקורס. לומדים מבנה פשוט לבקשה טובה, ואיך לתקן תשובה בכמה סבבים עד שהיא שימושית.</p><b>מה לומדים</b><ul><li>ארבעת החלקים: תפקיד, הקשר, משימה, פורמט</li><li>דוגמה אחת שווה אלף הסברים</li><li>שיפור בסבבים במקום להתחיל מחדש</li><li>לבקש מהכלי לשאול אותנו שאלות</li><li>תבניות לשימוש חוזר</li></ul><p><b>יוצאים עם:</b> מאגר אישי של 10 פרומפטים</p><a class="btn btn-p" href="/lessons/3/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-4"><summary><i>4</i><div><b>כתיבה, מיילים וסיכומים</b><span>לכתוב בקול שלי ולקצר בלי לאבד עיקר</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>השימוש היומיומי ביותר. לומדים לכתוב מהר ועדיין להישמע כמו עצמנו, ולסכם חומר ארוך בלי לפספס את החשוב.</p><b>מה לומדים</b><ul><li>מטיוטה מבולגנת לטקסט נקי</li><li>שמירה על הקול האישי</li><li>מייל קשה: תלונה, סירוב, בקשה</li><li>סיכום לפי מטרה וקהל</li><li>סיכום פגישה: החלטות ומשימות</li></ul><p><b>יוצאים עם:</b> ערכת כתיבה: 3 תבניות בסגנון שלי</p><a class="btn btn-p" href="/lessons/4/">למערך השיעור המלא</a></div></details>
-        <div class="out"><b>התוצר:</b> מאגר פרומפטים ותבניות כתיבה</div>
-      </div>
-      <div class="month">
-        <h3>יחידה 2 · עבודה חכמה</h3><h4>מחקר, מסמכים, נתונים ומצגות</h4>
-        <details class="les" id="lesson-5"><summary><i>5</i><div><b>חיפוש, מחקר ובדיקת עובדות</b><span>Perplexity, מחקר מעמיק והצלבת מקורות</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>עוברים מ״שאלתי את הצ׳אט״ ל״בדקתי״. לומדים לחקור נושא מהר, ולדעת על מה אפשר לסמוך.</p><b>מה לומדים</b><ul><li>צ׳אט, חיפוש ומחקר מעמיק: מה ההבדל</li><li>לנסח שאלת מחקר</li><li>לקרוא מקור: מי כתב, מתי ולמה</li><li>הצלבה ושיטת הרמזור</li><li>להציג ממצאים עם מקורות</li></ul><p><b>יוצאים עם:</b> דף מחקר מבוסס מקורות</p><a class="btn btn-p" href="/lessons/5/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-6"><summary><i>6</i><div><b>עבודה עם מסמכים ובסיס ידע</b><span>NotebookLM ופרויקטים: לשאול את החומר שלי</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>במקום לחפש בעשרה קבצים, שואלים אותם. בונים מחברת שעונה רק מתוך החומר שלכם ומראה מאיפה.</p><b>מה לומדים</b><ul><li>להעלות PDF, מסמך וקישור</li><li>לשאול שאלות ולקבל הפניה למקור</li><li>להשוות בין מסמכים</li><li>להפוך חומר למדריך, שאלות או תרגול</li><li>מה מותר להעלות ועם מי משתפים</li></ul><p><b>יוצאים עם:</b> מחברת ידע שעונה מתוך המסמכים שלי</p><a class="btn btn-p" href="/lessons/6/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-7"><summary><i>7</i><div><b>טבלאות ונתונים בלי פחד</b><span>לנקות, לשאול, לחשב ולהציג</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>לא צריך להיות אנשי אקסל. לומדים לתת ל־AI טבלה, לנקות אותה, לשאול שאלה ולבדוק שהמספר נכון.</p><b>מה לומדים</b><ul><li>איך נראית טבלה טובה</li><li>ניקוי: כפילויות, תאריכים, תאים ריקים וחריגים</li><li>לשאול שאלה עסקית במילים</li><li>לבחור גרף מתאים</li><li>בדיקה ידנית של מספר אחד</li></ul><p><b>יוצאים עם:</b> סיכום נתונים עם גרף אחד ומסקנה</p><a class="btn btn-p" href="/lessons/7/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-8"><summary><i>8</i><div><b>מצגות ועיצוב</b><span>Gamma ו־Canva: מרעיון למצגת שמדברת</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>הופכים את דף המחקר או את הנתונים למצגת קצרה וברורה, ולומדים מה AI עושה טוב בעיצוב ומה נשאר לנו.</p><b>מה לומדים</b><ul><li>סיפור לפני עיצוב: מבנה של 6 שקופיות</li><li>שלד טקסט בצ׳אט</li><li>הפקה ב־Gamma או ב־Canva</li><li>עקרונות עיצוב למי שאינו מעצב</li><li>עברית מימין לשמאל והערות למרצה</li></ul><p><b>יוצאים עם:</b> מצגת של 6 שקופיות</p><a class="btn btn-p" href="/lessons/8/">למערך השיעור המלא</a></div></details>
-        <div class="out"><b>התוצר:</b> מחקר, ניתוח נתונים ומצגת</div>
-      </div>
-      <div class="month">
-        <h3>יחידה 3 · יצירה ובנייה</h3><h4>תמונה, וידאו, עוזר אישי ואוטומציה</h4>
-        <details class="les" id="lesson-9"><summary><i>9</i><div><b>תמונה, קול ווידאו</b><span>ליצור תוכן ויזואלי באחריות</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>יוצרים תמונה מתיאור וסרטון קצר עם כתוביות, ולומדים איפה עובר הגבול: זכויות, הסכמה וזיופים.</p><b>מה לומדים</b><ul><li>איך מתארים תמונה: נושא, סגנון, אור, זווית</li><li>תיקון ועריכה של תמונה</li><li>תסריט של 30 שניות</li><li>עריכה וכתוביות בטלפון</li><li>זכויות יוצרים, הסכמה וזיהוי דיפ־פייק</li></ul><p><b>יוצאים עם:</b> תמונה וסרטון של 30 שניות עם כתוביות</p><a class="btn btn-p" href="/lessons/9/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-10"><summary><i>10</i><div><b>בונים עוזר אישי</b><span>GPT, Gem או פרויקט למשימה שחוזרת</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>במקום לכתוב את אותה בקשה כל פעם, בונים עוזר קבוע שמכיר את המשימה, את הסגנון ואת הגבולות.</p><b>מה לומדים</b><ul><li>ההבדל בין צ׳אט, עוזר וסוכן</li><li>לבחור משימה מתאימה</li><li>כרטיס הוראות: מטרה, צעדים, דוגמה, גבולות</li><li>לצרף ידע</li><li>בדיקה ושיפור</li></ul><p><b>יוצאים עם:</b> עוזר אישי עובד עם כרטיס הוראות</p><a class="btn btn-p" href="/lessons/10/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-11"><summary><i>11</i><div><b>אוטומציה ראשונה</b><span>כשקורה משהו, משהו אחר קורה לבד</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>מחברים שני כלים בלי תכנות: אדם ממלא טופס, הפרטים נשמרים בטבלה ואתם מקבלים הודעה. מבינים מתי כדאי ומתי לא.</p><b>מה לומדים</b><ul><li>טריגר, תנאי ופעולה</li><li>למפות תהליך על נייר</li><li>טופס, גיליון ומייל</li><li>להוסיף צעד של AI</li><li>תקלות, הרשאות ואישור אנושי</li></ul><p><b>יוצאים עם:</b> אוטומציה אחת: טופס, טבלה והתראה</p><a class="btn btn-p" href="/lessons/11/">למערך השיעור המלא</a></div></details>
-        <details class="les" id="lesson-12"><summary><i>12</i><div><b>פרויקט גמר והצגה</b><span>מציגים פתרון אחד שעובד</span><em>לחצו לתוכן ולמערך השיעור</em></div></summary><div class="in"><p>כל תלמיד מציג פתרון למשימה אמיתית שלו, מקבל משוב ויוצא עם תוכנית המשך.</p><b>מה לומדים</b><ul><li>מבנה הצגה של 4 דקות</li><li>הדגמה חיה וגיבוי</li><li>מחוון הערכה ומשוב</li><li>תוכנית אישית ל־30 יום</li><li>איך ממשיכים ללמוד כשהכלים משתנים</li></ul><p><b>יוצאים עם:</b> פרויקט מוצג ותוכנית ל־30 יום</p><a class="btn btn-p" href="/lessons/12/">למערך השיעור המלא</a></div></details>
-        <div class="out"><b>התוצר:</b> עוזר אישי, אוטומציה ופרויקט גמר</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="org" class="soft">
-  <div class="wrap">
-    <span class="tag">לעסקים וארגונים</span>
-    <h2>הכשרת AI לצוות שלכם</h2>
-    <p class="lead">קבוצה של עד 10 משתתפים מטעם ארגון אחד, אצלכם או באקדמיה בראש העין. מתאימים את התרגול ואת תדירות המפגשים לצוותי חינוך, רפואה, שירות ומִנהל.</p>
-    <div class="steps">
-      <div class="step"><h3>אבחון</h3><p>אמיתי מגיע לפגישה אחת. מבינים מה כואב ומה שווה לפתור קודם.</p></div>
-      <div class="step"><h3>הרצאה לצוות</h3><p>אמיתי מעביר סדנה חיה לעובדים. כולם מבינים מה AI יכול לעשות בשבילם.</p></div>
-      <div class="step"><h3>הטמעה ב־10 מפגשים</h3><p>נציג מטעמנו מגיע אליכם, בונה, מחבר ומלמד את הצוות לעבוד.</p></div>
-    </div>
-    <div class="cta" style="margin-top:32px"><a class="btn btn-p" href="#join" data-track="הדרכה לארגון">לתיאום שיחת אפיון לצוות</a></div>
-  </div>
-</section>
-
-
-<section id="faq">
-  <div class="wrap faq">
-    <div><span class="tag">שאלות נפוצות</span>
-    <h2>מה שכולם שואלים</h2></div><div>
-    <details><summary>צריך ידע קודם בתכנות?</summary><p>לא. מתחילים מאפס. אם אתם יודעים לכתוב הודעת וואטסאפ — אתם יכולים ללמוד.</p></details>
-    <details><summary>איפה לומדים?</summary><p>ב־Brain Embassy, המלאכה 16, ראש העין. מפגשי 1 על 1 אפשר גם בזום.</p></details>
-    <details><summary>באיזה מסלול מתחילים?</summary><p>קורס היסודות נלמד בקבוצה של 3 עד 5 משתתפים. אחרי שמסיימים אותו אפשר להמשיך לשלב ב׳, הכשרה מקצועית של עד 10 משתתפים בשני ערבים קבועים בשבוע.</p></details>
-    <details><summary>אתם מגיעים גם לארגון או לבית ספר?</summary><p>כן. הרצאה, סדנה או תהליך הטמעה מלא של 10 מפגשים אצלכם.</p></details>
-    <details><summary>מה עוד בדרך?</summary><p><a href="/syllabus/implementers/" style="text-decoration:underline">קורס המשך למטמיעי AI בארגונים</a>, וקורסים על ביטקוין ושוק ההון.</p></details>
-  </div></div>
-</section>
-
-<section id="join" class="join">
-  <div class="wrap join-g">
-    <div>
-      <span class="tag">שיחת היכרות</span>
-      <h2>איזה מסלול מתאים לכם?</h2>
-      <p class="lead">ספרו לנו מה תרצו ללמוד. צוות האקדמיה יחזור אליכם לשיחה על הרמה, המועדים והמחיר.</p>
-    </div>
-    <form id="lead" novalidate>
-      <div><label for="n">שם מלא</label><input id="n" type="text" autocomplete="name" required></div>
-      <div><label for="p">טלפון</label><input id="p" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" style="text-align:right" required></div>
-      <fieldset><legend>מה מעניין אותי</legend>
-        <div class="chips" id="tr">
-          <label><input type="radio" name="t" value="יסודות AI" checked><span>יסודות AI</span></label>
-          <label><input type="radio" name="t" value="שלב ב׳"><span>שלב ב׳</span></label>
-          <label><input type="radio" name="t" value="1 על 1"><span>1 על 1</span></label>
-          <label><input type="radio" name="t" value="הדרכה לארגון"><span>הדרכה לארגון</span></label>
-          <label><input type="radio" name="t" value="חדר מורים"><span>חדר מורים</span></label>
-        </div>
-      </fieldset>
-      <fieldset><legend>הניסיון שלי עם AI</legend>
-        <div class="chips">
-          <label><input type="radio" name="l" value="מתחיל" checked><span>מתחיל</span></label>
-          <label><input type="radio" name="l" value="משתמש לפעמים"><span>משתמש לפעמים</span></label>
-          <label><input type="radio" name="l" value="משתמש כל יום"><span>משתמש כל יום</span></label>
-        </div>
-      </fieldset>
-      <button class="btn btn-p" type="submit">פתיחת הודעה בוואטסאפ</button>
-      <p class="note" id="msg" role="status">ייפתח וואטסאפ עם הודעה מוכנה. לחצו שם על שליחה כדי שהבקשה לשיחת היכרות תגיע אלינו.</p>
-    </form>
-  </div>
-</section>
+<section class="band join" id="join"><div class="wrap">
+  <div><h2>נדבר ונבדוק מה מתאים לכם</h2>
+    <p class="lead">ממלאים שם וטלפון, ונפתחת הודעת וואטסאפ מוכנה. שולחים אותה, ואנחנו חוזרים אליכם. מעדיפים לכתוב לבד? <a class="nb" href="https://wa.me/972523898467" dir="ltr">052-389-8467</a></p></div>
+  <form id="lead" novalidate>
+    <div><label for="n">שם מלא</label><input id="n" type="text" autocomplete="name" required></div>
+    <div><label for="p">טלפון</label><input id="p" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" style="text-align:right" required></div>
+    <div><label for="t">מה מעניין אתכם</label><select id="t"><option>הקורס בראש העין</option><option>קורס דיגיטלי</option><option>סדנה לחדר מורים</option><option>הכשרה לארגון</option><option>אחד על אחד</option><option>שלב ב׳</option></select></div>
+    <div><label for="l">ניסיון עם AI</label><select id="l"><option>מתחיל</option><option>משתמש לפעמים</option><option>משתמש כל יום</option></select></div>
+    <div class="full"><button class="btn" type="submit">פתיחת הודעה בוואטסאפ</button></div>
+    <p class="full" id="msg" role="status">האתר לא שומר את הפרטים. הם מגיעים אלינו רק כשתשלחו את ההודעה.</p>
+  </form>
+</div></section>
 </main>
 
-<footer><div class="wrap"><p><a href="https://levi-ai-teaching-studio.axl396.chatgpt.site" style="text-decoration:underline">מחברת המורה · כניסה לצוות ההוראה</a></p>© 2027 אמיתי לוי יזמות בע״מ · ללמוד וללמד · אקדמיה למקצועות העתיד · ראש העין</div></footer>
-<a class="wa hide" href="#join" aria-label="בקשת שיחת היכרות">שיחת היכרות</a>
+<footer class="foot"><div class="wrap"><p>האקדמיה מופעלת על ידי אמיתי לוי יזמות בע״מ, ח.פ 516498417. המלאכה 16, ראש העין.</p><p><a href="/kurs/#terms">תנאי רכישה</a><a href="/syllabus/">סילבוס</a></p></div></footer>
 
 <script>
-const calm=matchMedia('(prefers-reduced-motion:reduce)').matches; let still=calm;
-const WA='972523898467';
-if (new URLSearchParams(location.search).get('track') === 'advanced') {
-  document.querySelector('input[name="t"][value="שלב ב׳"]').checked = true;
-}
-document.querySelectorAll('[data-track]').forEach(a=>a.addEventListener('click',()=>{
-  const r=document.querySelector('input[name=t][value="'+a.dataset.track+'"]'); if(r) r.checked=true;
-}));
-document.getElementById('lead').addEventListener('submit',e=>{
-  e.preventDefault();
-  const n=document.getElementById('n').value.trim(), p=document.getElementById('p').value.trim(), m=document.getElementById('msg');
-  if(!n||p.replace(/\D/g,'').length<9){m.textContent='חסר שם או טלפון תקין.';m.style.color='#b3261e';return;}
-  const t=document.querySelector('input[name=t]:checked').value, l=document.querySelector('input[name=l]:checked').value;
-  const text='היי אמיתי, הגעתי מהאתר של ללמוד וללמד.\nשם: '+n+'\nטלפון: '+p+'\nמעניין אותי: '+t+'\nניסיון עם AI: '+l;
-  m.textContent='פותח וואטסאפ…';m.style.color='';
-  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank','noopener');
-});
-const openLesson=()=>{const d=/^#lesson-\d+$/.test(location.hash)&&document.querySelector(location.hash);if(d){d.open=true;d.scrollIntoView()}};
-openLesson();addEventListener('hashchange',openLesson);
-{ // things arrive as you scroll
-  document.querySelectorAll('main section:not(.hero) h2').forEach(h=>h.insertAdjacentHTML('afterend','<svg class="ul in-u" viewBox="0 0 230 14" preserveAspectRatio="none" aria-hidden="true"><path d="M227 6C170 0 120 13 70 6 45 3 22 5 3 9"/></svg>'));
-  document.querySelectorAll('.stat,.track,.month,.step,.mono,.about>div:last-child,.teach,.faq details,form').forEach(x=>{x.classList.add('in-v');x.style.setProperty('--d',[...x.parentNode.children].indexOf(x)%4*.09+'s')});
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.in-v,.in-u').forEach(x=>io.observe(x));
-}
-{ // the board draws itself: chalk grain on canvas, a hand that follows the line
-  const box=document.querySelector('.draw'),cv=document.getElementById('cv'),c=cv.getContext('2d'),hand=document.getElementById('hand');
-  const W='#fffdf2',Y='#ffd45e',S='#a9dcf5',R='#ff9d86',M='#bfeed4';
-  // one picture, 600x520: an open book, an idea growing out of it, and where it goes
-  const A=[
-   [W,7,'M300 428C250 396 176 392 112 410V300C176 282 250 288 300 320'],[W,7,'M300 428C350 396 424 392 488 410V300C424 282 350 288 300 320V428'],
-   [M,4,'M146 330C186 322 224 326 262 340'],[M,4,'M146 362C186 354 224 358 262 372'],[M,4,'M338 340C376 326 414 322 454 330'],[M,4,'M338 372C376 358 414 354 454 362'],
-   [Y,8,'M272 236C270 206 232 190 232 144A68 68 0 0 1 368 144C368 190 330 206 328 236Z'],[Y,6,'M276 252H326'],[Y,6,'M282 268H320'],
-   [R,6,'M276 146C284 122 296 122 300 146S318 170 326 144'],[R,5,'M300 170V232'],
-   [Y,6,'M300 52V26'],[Y,6,'M228 80L208 60'],[Y,6,'M372 80L392 60'],[Y,6,'M200 146H172'],[Y,6,'M400 146H428'],
-   [S,6,'M222 200L152 226'],[S,6,'M152 232A18 18 0 1 1 152 231.9Z'],[S,6,'M128 215L102 160'],[S,6,'M112 143A18 18 0 1 1 112 142.9Z'],[S,6,'M106 129L144 92'],[S,6,'M174 80A17 17 0 1 1 174 79.9Z'],
-   [R,4,'M440 268C486 262 520 236 512 204S470 184 474 208 520 222 548 176'],[W,6,'M584 84L470 128L518 146L584 84L534 172L518 146']];
-  const NS='http://www.w3.org/2000/svg',P=A.map(([col,w,d])=>{const e=document.createElementNS(NS,'path');e.setAttribute('d',d);const n=e.getTotalLength(),pts=[];for(let l=0;l<=n;l+=2){const q=e.getPointAtLength(l);pts.push([q.x,q.y])}return{col,w,n,pts}});
-  let k=1,ox=0,oy=0,dpr=1,i=0,l=0,mode='draw',wait=0,pos=[470,560],dust=[],last=0,vis=true,wipe=0;
-  const X=p=>[ox+p[0]*k,oy+p[1]*k];
-  const stamp=(p,o)=>{const[x,y]=X(p),r=o.w*k*.62,n=5+o.w|0;c.fillStyle=o.col;for(let q=0;q<n*1.6;q++){const a=Math.random()*6.3,d=Math.sqrt(Math.random())*r;c.globalAlpha=.25+Math.random()*.6;const z=.7+Math.random()*1.5*k;c.fillRect(x+Math.cos(a)*d,y+Math.sin(a)*d,z,z)}c.globalAlpha=1};
-  const all=()=>P.forEach(o=>o.pts.forEach(p=>stamp(p,o)));
-  const put=()=>{const[x,y]=X(pos),z=Math.max(.62,k*.92);hand.style.transform=`translate(${x}px,${y}px) scale(${z})`};
-  hand.style.transformOrigin='0 0';
-  const size=()=>{const w=box.clientWidth,h=box.clientHeight;dpr=Math.min(devicePixelRatio||1,2);cv.width=w*dpr;cv.height=h*dpr;c.setTransform(dpr,0,0,dpr,0,0);k=Math.min(w/640,h/(w<560?450:500));ox=(w-600*k)/2;oy=(h-(w<560?440:480)*k)/2;
-    if(calm){all();hand.style.display='none';return} const n=i;for(let q=0;q<n&&mode!=='wipe';q++)P[q].pts.forEach(p=>stamp(p,P[q]));l=0;put()};
-  let sw=0;new ResizeObserver(()=>{if(Math.abs(box.clientWidth-sw)>1){sw=box.clientWidth;size()}}).observe(box);
-  new IntersectionObserver(e=>{vis=e[0].isIntersecting;last=0}).observe(box);
-  const near=(t,f)=>{pos=[pos[0]+(t[0]-pos[0])*f,pos[1]+(t[1]-pos[1])*f]};
-  const step=dt=>{
-    if(mode==='draw'){const o=P[i];
-      if(l===0&&Math.hypot(pos[0]-o.pts[0][0],pos[1]-o.pts[0][1])>5){near(o.pts[0],1-Math.exp(-dt*13));return}
-      const to=Math.min(o.pts.length,l+dt*250);for(let q=Math.floor(l);q<Math.floor(to);q++)stamp(o.pts[q],o);l=to;pos=o.pts[Math.min(o.pts.length-1,Math.floor(l))].slice();
-      if(l>=o.pts.length){l=0;if(++i===P.length){mode='rest';wait=5}}
-    }else if(mode==='rest'){near([640,600],1-Math.exp(-dt*3));if((wait-=dt)<0){mode='wipe';wipe=0}}
-    else{wipe+=dt/1.5;c.save();c.globalCompositeOperation='destination-out';c.globalAlpha=.2;const w=box.clientWidth,h=box.clientHeight,y=(Math.sin(wipe*19)*.5+.5)*h,x=w-wipe*w*1.15;c.beginPath();c.roundRect(x-70,-10,190,h+20,40);c.fill();c.restore();pos=[(x+20-ox)/k,(y-oy)/k];if(wipe>=1){c.clearRect(0,0,w,h);mode='draw';i=0;l=0}}
-  };
-  const loop=t=>{requestAnimationFrame(loop);if(still||!vis||!sw||document.hidden){last=0;return}const dt=last?Math.min((t-last)/1000,.05):.016;last=t;step(dt);put()};
-  if(!calm)requestAnimationFrame(loop);
-  window.boardFinish=()=>{ // jump to the finished picture (used for tests and for a still board)
-    c.clearRect(0,0,cv.width,cv.height);all();i=P.length;mode='rest';wait=5;pos=[430,250];put()};
-  const b=document.querySelector('.pause');b.onclick=()=>{still=!still;b.setAttribute('aria-pressed',still);b.textContent=still?'הפעלת תנועה':'עצירת תנועה';document.documentElement.classList.toggle('still',still)};
-}
-{ // board demo: one round when it comes into view, stops at the first touch
-  const d=document.querySelector('.demo'),t=[...d.querySelectorAll('[role=tab]')],o=[...d.querySelectorAll('[role=tabpanel]')];
-  let free=true;
-  const go=i=>{d.dataset.v=i;t.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;o[k].classList.toggle('on',k===i)})};
-  const see=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;see.disconnect();[1,2].forEach(i=>setTimeout(()=>{if(free&&!still)go(i)},i*3600))},{threshold:.6});see.observe(d);
-  t.forEach((b,i)=>{b.onclick=()=>{free=false;go(i)};b.onkeydown=e=>{const s=e.key==='ArrowLeft'?1:e.key==='ArrowRight'?-1:0;if(s){e.preventDefault();free=false;const n=(i+s+3)%3;go(n);t[n].focus()}}});
-  const m=document.querySelector('.menu');m.querySelectorAll('a').forEach(a=>a.onclick=()=>m.open=false);
-  const w=document.querySelector('.wa');const seen=new Set,io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));w.classList.toggle('hide',seen.size>0)});[document.querySelector('.hero'),document.getElementById('join')].forEach(x=>io.observe(x));
-}
+const $=i=>document.getElementById(i),pick=v=>{for(const o of $('t').options)if(o.text===v)$('t').value=v};
+if(new URLSearchParams(location.search).get('track')==='advanced')pick('שלב ב׳');
+document.querySelectorAll('[data-track]').forEach(a=>a.addEventListener('click',()=>pick(a.dataset.track)));
+document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+$('lead').addEventListener('submit',e=>{e.preventDefault();
+  const n=$('n').value.trim(),p=$('p').value.trim(),okN=!!n,okP=p.replace(/\D/g,'').length>=9,m=$('msg');
+  $('n').setAttribute('aria-invalid',!okN);$('p').setAttribute('aria-invalid',!okP);m.className='full'+(okN&&okP?'':' bad');
+  if(!okN||!okP){m.textContent=!okN?'כתבו שם מלא כדי להמשיך.':'כתבו מספר טלפון מלא, 9 או 10 ספרות.';(okN?$('p'):$('n')).focus();return}
+  const text='היי אמיתי, הגעתי מהאתר של ללמוד וללמד.\nשם: '+n+'\nטלפון: '+p+'\nמעניין אותי: '+$('t').value+'\nניסיון עם AI: '+$('l').value;
+  m.textContent='נפתחה הודעה בוואטסאפ. לחצו שם על שליחה כדי שנקבל אותה.';
+  window.open('https://wa.me/972523898467?text='+encodeURIComponent(text),'_blank','noopener')});
 </script>
 </body>
 </html>
