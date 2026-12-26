@@ -15,6 +15,13 @@
           }
         ]
       }
+    ],
+    "redirects": [
+      {
+        "source": "/syllabus/implementers{,/**}",
+        "destination": "/syllabus/",
+        "type": 302
+      }
     ]
   }
 }

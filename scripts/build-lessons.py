@@ -25,11 +25,11 @@ def shell(title, desc, back, main, script=''):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/lessons/lesson.css?v=7">
+<link rel="stylesheet" href="/lessons/lesson.css?v=8">
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="logo" href="/"><i>ל</i><div>אמיתי לוי<small>ללמוד וללמד</small></div></a>
+  <a class="logo" href="/"><i>ל</i><div>אמיתי לוי אקדמיה<small>ללמוד וללמד</small></div></a>
   <a class="btn btn-s sm" href="{back[0]}">{back[1]}</a>
 </div></header>
 <main class="wrap">
@@ -106,17 +106,15 @@ for i, x in enumerate(L, 1):
   <section class="apx">{appendix(x)}</section>
   <section class="sheet"><h2>דף עבודה {i} לתלמיד</h2><p class="pre">שם: ____________________ תאריך: ____________</p>{sheet}</section>
   <section><h2>מייל לתלמידים אחרי המפגש</h2><blockquote id="mail">{e(mail)}</blockquote><button class="btn btn-s sm copy" data-for="mail" type="button">להעתיק את המייל</button></section>
-  <section><h2>רוצים ללמוד לבד?</h2><p class="pre">שלושה קורסים דיגיטליים קצרים. השיעור הראשון בכל אחד בחינם.</p><a class="btn btn-p" href="/kurs/">לקורסים הדיגיטליים</a></section>
+  <section><h2>רוצים ללמוד לבד?</h2><p class="pre">הקורס הדיגיטלי: 30 שיעורים קצרים, מתי שנוח לכם. השיעור הראשון בחינם.</p><a class="btn btn-p" href="/kurs/">לקורס הדיגיטלי</a></section>
   <div class="end">{prev}<a class="btn btn-p" href="/syllabus/#lesson-{i}">לסילבוס</a>{nxt}</div>'''
     d = root/f'public/lessons/{i}'; d.mkdir(parents=True, exist_ok=True)
     (d/'index.html').write_text(shell(f'מערך שיעור {i}: {x["t"]}', x['about'], (f'/syllabus/#lesson-{i}', 'לסילבוס המלא'), main), 'utf-8')
 
-# home page: the syllabus table, between the two markers
+# home page: the 12 meetings in three short lists, between the two markers
 rows = ''
 for u, (name, _, _) in C['units'].items():
-    rows += f'<tbody><tr class="u"><th colspan="3" scope="rowgroup">{e(name)}</th></tr>'
-    rows += ''.join(f'<tr id="lesson-{i}"><td>{i}</td><td><a href="/lessons/{i}/">{e(x["t"])}</a></td><td>{e(x["out"])}</td></tr>' for i, x in enumerate(L, 1) if x['unit'] == u)
-    rows += '</tbody>\n'
+    rows += f'<div><h3>{e(name)}</h3><ul>' + ''.join(f'<li id="lesson-{i}"><i>{i}</i><a href="/lessons/{i}/">{e(x["t"])}</a></li>' for i, x in enumerate(L, 1) if x['unit'] == u) + '</ul></div>\n'
 home, n = re.subn(r'(<!-- syllabus:start -->).*?(<!-- syllabus:end -->)', lambda m: m[1] + '\n' + rows + m[2], home, flags=re.S); assert n == 1, n
 (root/'public/index.html').write_text(home, 'utf-8')
 
@@ -145,7 +143,6 @@ main = f'''  <section><span class="tag">סילבוס</span><h1>{e(C['name'].spli
   <section><h2>פרויקט הגמר</h2><p>{PROJ}</p></section>
   <section><h2>ציון ותנאי סיום</h2>{row(C['grade'])}<p class="pre" style="margin-top:12px"><b>כדי לסיים:</b> {DONE}</p></section>
   <section><h2>הכלים בקורס</h2>{row(C['tools'])}<p class="pre" style="margin-top:12px">מתחילים בגרסאות חינמיות. כלים משתנים, ולכן הרשימה מתעדכנת לפני כל מחזור.</p></section>
-  <section class="three two"><div><h3>ומה אחר כך?</h3><p>קורס המשך למי שרוצה להטמיע AI בארגונים.</p></div><div><h3>מטמיעי AI לארגונים</h3><p><a class="btn btn-s sm" href="/syllabus/implementers/">לסילבוס קורס ההמשך</a></p></div></section>
   <div class="end"><span></span><a class="btn btn-p" href="/#join">להרשמה</a><span></span></div>'''
 (root/'public/syllabus').mkdir(exist_ok=True)
 (root/'public/syllabus/index.html').write_text(shell('הסילבוס המלא: יסודות הבינה המלאכותית', 'קורס בסיס למתחילים: 12 מפגשים, 36 שעות אקדמיות. נושאים, מטרות, תוצרים ומערך שיעור לכל מפגש.', ('/#syllabus', 'לדף הבית'), main), 'utf-8')
@@ -159,7 +156,9 @@ for i, x in enumerate(L, 1):
 md += f"\n## פרויקט גמר\n{PROJ}\n\n## ציון\n" + b(f'{a}: {t}' for a, t in C['grade']) + f'\n\nתנאי סיום: {DONE}\n'
 (root/'docs/course-syllabus.md').write_text(md, 'utf-8')
 
-# follow-up course for implementers
+print('built', N)
+# The follow-up course for implementers is kept aside (not on the site). To build its page: python3 scripts/build-lessons.py --advanced
+if '--advanced' not in sys.argv: sys.exit()
 from course_advanced import A
 jump = ''.join(f'<li><a href="#s{i}"><i>{i}</i>{e(x["t"])}</a></li>' for i, x in enumerate(A['L'], 1))
 secs = ''
@@ -183,4 +182,4 @@ main = f'''  <section><span class="tag">סילבוס · קורס המשך</span>
   <div class="end"><a class="btn btn-s" href="/syllabus/">לקורס היסודות</a><a class="btn btn-p" href="/?track=advanced#join">לבקשת שיחת היכרות לשלב ב׳</a></div>'''
 (root/'public/syllabus/implementers').mkdir(exist_ok=True)
 (root/'public/syllabus/implementers/index.html').write_text(shell('סילבוס: מטמיעי AI לארגונים', 'הכשרה מקצועית לבוגרי קורס היסודות, בשני ערבים בשבוע ועם עבודת שטח בארגון.', ('/syllabus/', 'לקורס היסודות'), main), 'utf-8')
-print('built', N, '+', len(A['L']))
+print('+', len(A['L']))
